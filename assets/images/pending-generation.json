@@ -6,7 +6,7 @@
     {
       "recipeId": 1,
       "recipeName": "Arbi Masala with Soy-Tofu Crumble",
-      "stagedFilename": "recipe_001_publish.webp",
+      "stagedFilename": "recipe_001.webp",
       "generationId": "839a6514-c2c1-4012-8b19-3263d8f66e33",
       "generatedOn": "2026-11-29",
       "status": "approved-awaiting-repository-upload",
@@ -16,7 +16,7 @@
     {
       "recipeId": 2,
       "recipeName": "UP Matar Nimona with Tofu and Soy",
-      "stagedFilename": "recipe_002_publish.webp",
+      "stagedFilename": "recipe_002.webp",
       "generationId": "8107782e-f08d-4b40-afa6-8c9b48ce0d53",
       "generatedOn": "2026-11-29",
       "status": "approved-awaiting-repository-upload",
