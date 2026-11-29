@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-11-27",
+  "updatedOn": "2026-11-29",
   "policy": "Every prior external image reference is retained here for audit. Only unique exact images with complete creator, source and licence metadata remain active on the site. filePath null means the image has not been mirrored locally.",
   "summary": {
     "recipeCount": 302,
@@ -13,14 +13,16 @@
     "metadataIncompleteRecords": 4,
     "recipesWithNoImageReferenceBeforeCleanup": 70,
     "pendingRecipesAfterCleanup": 143,
-    "generatedThisRun": 0,
-    "sourcedAndIndividuallyVerifiedThisRun": 5,
+    "generatedThisRun": 5,
+    "sourcedAndIndividuallyVerifiedThisRun": 0,
     "validatedThisRun": 5,
-    "localFilesAddedThisRun": 5,
-    "note": "Five individually verified Wikimedia Commons images were mirrored to local WebP assets: four exact recipe matches and one similar pumpkin-curry base image explicitly labelled as a similar reference because the recipe's chana dal and soy granules are not visible. Original creators, source pages and licence links are retained. No AI-generated images are claimed in this run.",
-    "lastRunDate": "2026-11-28",
+    "localFilesAddedThisRun": 0,
+    "note": "Five AI-generated candidates were reviewed. Two exact single-dish candidates for recipes 001 and 002 passed visual review and local WebP validation but could not be transferred into the GitHub repository during this run; three candidates were held because key ingredients were absent or the image was derived from a multi-panel render. No generated image is marked active on the website.",
+    "lastRunDate": "2026-11-29",
     "exactLocalFilesAddedThisRun": 4,
-    "similarLocalFilesAddedThisRun": 1
+    "similarLocalFilesAddedThisRun": 1,
+    "acceptedGeneratedAwaitingUpload": 2,
+    "heldOrRejectedGeneratedCandidates": 3
   },
   "records": [
     {
@@ -3341,6 +3343,36 @@
       "duplicateSourceRecipeIds": [],
       "status": "active-exact-metadata-present-not-reverified-this-run",
       "activeOnSite": true
+    },
+    {
+      "recipeId": 1,
+      "filePath": null,
+      "creator": "AI-generated with OpenAI image generation",
+      "sourceUrl": null,
+      "licenseName": null,
+      "licenseUrl": null,
+      "match": "exact",
+      "status": "generated-pending-upload",
+      "activeOnSite": false,
+      "generatedOn": "2026-11-29",
+      "generationId": "839a6514-c2c1-4012-8b19-3263d8f66e33",
+      "stagedFilename": "recipe_001_publish.webp",
+      "note": "Illustrative AI-generated image; not a photograph of an actual cooked batch. Local WebP validated, repository upload pending."
+    },
+    {
+      "recipeId": 2,
+      "filePath": null,
+      "creator": "AI-generated with OpenAI image generation",
+      "sourceUrl": null,
+      "licenseName": null,
+      "licenseUrl": null,
+      "match": "exact",
+      "status": "generated-pending-upload",
+      "activeOnSite": false,
+      "generatedOn": "2026-11-29",
+      "generationId": "8107782e-f08d-4b40-afa6-8c9b48ce0d53",
+      "stagedFilename": "recipe_002_publish.webp",
+      "note": "Illustrative AI-generated image; not a photograph of an actual cooked batch. Local WebP validated, repository upload pending."
     }
   ]
 }

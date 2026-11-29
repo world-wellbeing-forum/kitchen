@@ -52,5 +52,7 @@
     }
   ],
   "editorialStatus": "draft-requires-kitchen-testing",
-  "nutritionStatus": "estimate"
+  "nutritionStatus": "estimate",
+  "imageStatus": "sourced-external",
+  "imagePendingReason": "An existing individually licensed Commons kathal image remains active; a generated multi-panel crop was not published."
 }

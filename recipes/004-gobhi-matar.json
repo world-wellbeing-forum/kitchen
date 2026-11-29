@@ -44,5 +44,7 @@
     }
   ],
   "editorialStatus": "draft-requires-kitchen-testing",
-  "nutritionStatus": "estimate"
+  "nutritionStatus": "estimate",
+  "imageStatus": "pending-exact-image",
+  "imagePendingReason": "Generated gobhi-matar candidate included potato and did not clearly show tofu; held back rather than misrepresenting the recipe."
 }

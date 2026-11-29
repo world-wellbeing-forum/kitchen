@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "updatedOn": "2026-11-29",
+  "policy": "Only exact single-dish images are published. Candidate images are staged for review; no temporary runner path is treated as a repository asset.",
+  "candidates": [
+    {
+      "recipeId": 1,
+      "recipeName": "Arbi Masala with Soy-Tofu Crumble",
+      "stagedFilename": "recipe_001_publish.webp",
+      "generationId": "839a6514-c2c1-4012-8b19-3263d8f66e33",
+      "generatedOn": "2026-11-29",
+      "status": "approved-awaiting-repository-upload",
+      "validation": "WebP decoded successfully; 320x240; unique SHA-256 verified locally",
+      "repositoryPath": null
+    },
+    {
+      "recipeId": 2,
+      "recipeName": "UP Matar Nimona with Tofu and Soy",
+      "stagedFilename": "recipe_002_publish.webp",
+      "generationId": "8107782e-f08d-4b40-afa6-8c9b48ce0d53",
+      "generatedOn": "2026-11-29",
+      "status": "approved-awaiting-repository-upload",
+      "validation": "WebP decoded successfully; 320x213; unique SHA-256 verified locally",
+      "repositoryPath": null
+    },
+    {
+      "recipeId": 3,
+      "recipeName": "Aloo Methi with Tofu and Roasted Chana",
+      "stagedFilename": "recipe_003.webp",
+      "generationId": "344e4e08-370f-4371-9451-cd8e80a5a9db",
+      "generatedOn": "2026-11-29",
+      "status": "held-incomplete-ingredient-depiction",
+      "reason": "Tofu and roasted chana are not clearly visible."
+    },
+    {
+      "recipeId": 4,
+      "recipeName": "Gobhi Matar",
+      "stagedFilename": "recipe_004.webp",
+      "generationId": "eb47cd18-c496-4c00-8d50-5f4b4414b00a",
+      "generatedOn": "2026-11-29",
+      "status": "held-inaccurate-ingredient-depiction",
+      "reason": "The crop contains potato and does not clearly show tofu."
+    },
+    {
+      "recipeId": 5,
+      "recipeName": "Kathal Soy Masala",
+      "stagedFilename": "recipe_005.webp",
+      "generationId": "eb47cd18-c496-4c00-8d50-5f4b4414b00a",
+      "generatedOn": "2026-11-29",
+      "status": "not-published",
+      "reason": "Derived from a multi-panel render; the existing Commons reference remains preferable."
+    }
+  ]
+}
