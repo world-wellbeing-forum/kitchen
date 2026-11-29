@@ -30,8 +30,18 @@
     "Finish with garam masala and coriander."
   ],
   "note": "Adzuki beans are small and slightly sweet, and cook faster than rajma.",
-  "inspirationReferences": [],
+  "inspirationReferences": [
+    {
+      "site": "Archana's Kitchen",
+      "title": "Punjabi Rajma Masala Recipe - Rajma Chawal/Spiced Red Kidney Beans Curry",
+      "url": "https://www.archanaskitchen.com/recipe/rajma-masala-rajma-chawal-spiced-red-kidney-beans-curry",
+      "note": "Reviewed the Punjabi onion-ginger-tomato masala, whole-spice seasoning and slow simmer used for a North Indian bean curry. Adzuki beans are a deliberate non-traditional substitution; this is not presented as a traditional rajma or adzuki dish.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    }
+  ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "originalDevelopment": true
+  "originalDevelopment": true,
+  "inspirationStatus": "researched-exact-page"
 }

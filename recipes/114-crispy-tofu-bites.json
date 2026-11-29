@@ -30,8 +30,18 @@
   ],
   "note": "A baked, low-oil snack or protein topper for bowls.",
   "methodLabel": "Oven method",
-  "inspirationReferences": [],
+  "inspirationReferences": [
+    {
+      "site": "Dassana's Veg Recipes",
+      "title": "Hariyali Paneer Tikka (Stovetop & Oven)",
+      "url": "https://www.vegrecipesofindia.com/hariyali-paneer-tikka-recipe/",
+      "note": "Reviewed the explicit tofu substitution, besan or cornstarch coating options and oven/stovetop grilling technique. This informed the baked tofu format; the paprika-cumin seasoning and bite-size coating are original.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    }
+  ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "originalDevelopment": true
+  "originalDevelopment": true,
+  "inspirationStatus": "researched-exact-page"
 }

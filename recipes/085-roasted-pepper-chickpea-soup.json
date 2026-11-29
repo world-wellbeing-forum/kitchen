@@ -30,8 +30,19 @@
     "Season with lemon juice, salt and pepper."
   ],
   "note": "Roasting the peppers gives a smoky sweetness without any added sugar or cream.",
-  "inspirationReferences": [],
+  "inspirationReferences": [
+    {
+      "site": "Dassana's Veg Recipes",
+      "title": "Instant Pot Chana Masala",
+      "url": "https://www.vegrecipesofindia.com/easy-chole-recipe-chana-masala-recipe/",
+      "note": "Reviewed the chickpea soaking, aromatic onion-tomato base and simmering method. This reference informs chickpea preparation only; a directly relevant roasted-red-pepper chickpea soup page could not be opened and remains pending.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    }
+  ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "originalDevelopment": true
+  "originalDevelopment": true,
+  "inspirationStatus": "partial-pending-specific-technique",
+  "inspirationPendingReason": "A directly relevant individual page for roasting red peppers and combining them with chickpeas in soup could not be verified. Archana's Chickpea Soup and Roasted Red Pepper and Pumpkin Soup pages returned access errors when opened; only the chickpea curry preparation reference is verified."
 }

@@ -31,8 +31,18 @@
     "Finish with garam masala, lemon juice and salt."
   ],
   "note": "Canned beans work well: rinse them thoroughly to remove excess sodium.",
-  "inspirationReferences": [],
+  "inspirationReferences": [
+    {
+      "site": "Dassana's Veg Recipes",
+      "title": "Palak Paneer Recipe (Homestyle & Restaurant Style)",
+      "url": "https://www.vegrecipesofindia.com/palak-paneer/",
+      "note": "Reviewed the homestyle North Indian spinach gravy and blanch-then-purée technique for colour and a clean spinach flavour. White beans replace paneer as the protein addition in this original vegan adaptation.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    }
+  ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "originalDevelopment": true
+  "originalDevelopment": true,
+  "inspirationStatus": "researched-exact-page"
 }

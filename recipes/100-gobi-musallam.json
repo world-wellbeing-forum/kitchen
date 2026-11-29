@@ -34,9 +34,20 @@
   ],
   "note": "A showpiece dish that needs only a teaspoon of oil; the whole head can be carved at the table.",
   "methodLabel": "Stovetop and oven method",
-  "inspirationReferences": [],
+  "inspirationReferences": [
+    {
+      "site": "Dassana's Veg Recipes",
+      "title": "Gobi Masala Recipe | Cauliflower Masala Restaurant Style",
+      "url": "https://www.vegrecipesofindia.com/gobi-masala-recipe-gobi-recipes/",
+      "note": "Reviewed the North Indian onion-tomato-spice gravy, cauliflower preparation and kasuri methi finish. The page mentions whole roasted Gobi Musallam but does not give its full method; the chickpea-enriched gravy and exact whole-head method remain original and the latter source check is pending.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    }
+  ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
   "rebalanced": true,
-  "originalDevelopment": true
+  "originalDevelopment": true,
+  "inspirationStatus": "partial-pending-whole-head-method",
+  "inspirationPendingReason": "The opened Gobi Masala page mentions Gobi Musallam but does not document the full whole-cauliflower parboil/roast method. Archana's individual Traditional Whole Gobi Musallam page was found in search but returned an access error when opened."
 }

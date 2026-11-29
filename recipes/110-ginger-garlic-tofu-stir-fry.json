@@ -32,8 +32,18 @@
     "Stir in the cornflour mixture and toss for 1 minute until glossy."
   ],
   "note": "A quick weeknight stir-fry with no sesame oil or nuts.",
-  "inspirationReferences": [],
+  "inspirationReferences": [
+    {
+      "site": "Dassana's Veg Recipes",
+      "title": "Paneer Manchurian (Dry & Gravy)",
+      "url": "https://www.vegrecipesofindia.com/paneer-manchurian-dry-recipe/",
+      "note": "Reviewed the explicit firm-tofu substitution, dry surface preparation, cornstarch seasoning and pan-frying approach, alongside ginger, garlic and soy-seasoned aromatics. The vegetable combination and low-oil stir-fry proportions here are original.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    }
+  ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "originalDevelopment": true
+  "originalDevelopment": true,
+  "inspirationStatus": "researched-exact-page"
 }

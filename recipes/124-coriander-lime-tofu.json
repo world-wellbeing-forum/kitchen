@@ -29,8 +29,26 @@
     "Spoon over any remaining marinade and serve with salad."
   ],
   "note": "Bright and fresh; pair with a grain or salad for a full meal.",
-  "inspirationReferences": [],
+  "inspirationReferences": [
+    {
+      "site": "Dassana's Veg Recipes",
+      "title": "Hariyali Paneer Tikka (Stovetop & Oven)",
+      "url": "https://www.vegrecipesofindia.com/hariyali-paneer-tikka-recipe/",
+      "note": "Reviewed the North Indian green marinade of coriander, mint, ginger, garlic and green chilli, plus the note that tofu can replace paneer. This recipe uses a brighter coriander-lime-cumin profile without dairy.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    },
+    {
+      "site": "Archana's Kitchen",
+      "title": "Hariyali Paneer Tikka Masala Gravy Recipe -No Onion No Garlic Recipe",
+      "url": "https://www.archanaskitchen.com/recipe/hariyali-paneer-tikka-masala-gravy-recipe-no-onion-no-garlic-recipe",
+      "note": "Reviewed the Punjabi hariyali base built from coriander, mint, green chilli and ginger. It informed the fresh-herb direction; lime and the tofu preparation here are original.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    }
+  ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "originalDevelopment": true
+  "originalDevelopment": true,
+  "inspirationStatus": "researched-exact-page"
 }

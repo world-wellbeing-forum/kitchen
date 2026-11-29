@@ -25,13 +25,11 @@ for(const {f,r} of rs){
  if(r.fiber>r.carbs)bad.push(r.id+' fibre>carbs');
  if(/main vegetable, pulse|named in the dish|Wash and prepare the vegetables, pulses/i.test(t))bad.push(r.id+' TEMPLATE TEXT');
  if(r.mins!==r.prep+r.cook)bad.push(r.id+' mins!=prep+cook');
- if(r.id<=40||r.id>=301){
-  const refs=r.inspirationReferences;
-  if(!Array.isArray(refs)||!refs.length)bad.push(r.id+' missing inspirationReferences');
-  else for(const ref of refs){
-   if(!ref.site||!ref.title||!ref.url||!ref.note)bad.push(r.id+' incomplete inspiration reference');
-   if(/[?&]s=|\/search(?:\/|$)/i.test(ref.url||''))bad.push(r.id+' cites a search page instead of an individual recipe page');
-  }
+ const refs=r.inspirationReferences;
+ if(!Array.isArray(refs)||!refs.length)bad.push(r.id+' missing inspirationReferences');
+ else for(const ref of refs){
+  if(!ref.site||!ref.title||!ref.url||!ref.note)bad.push(r.id+' incomplete inspiration reference');
+  if(/[?&]s=|\/search(?:\/|$)/i.test(ref.url||''))bad.push(r.id+' cites a search page instead of an individual recipe page');
  }
 }
 const maxId=Math.max(...rs.map(x=>x.r.id));
@@ -40,7 +38,7 @@ console.log('recipes',rs.length,'ids',Math.min(...rs.map(x=>x.r.id)),'-',maxId);
 console.log('missing ids',miss.join(',')||'none');
 console.log(bad.length?bad.join('\n'):'NO ISSUES');
 const R=rs.map(x=>x.r);
-const inspirationPending=R.filter(r=>!Array.isArray(r.inspirationReferences)||!r.inspirationReferences.length).map(r=>r.id+' '+r.name);
+const inspirationPending=R.filter(r=>!Array.isArray(r.inspirationReferences)||!r.inspirationReferences.length||String(r.inspirationStatus||'').startsWith('partial-pending')||Boolean(r.inspirationPendingReason)).map(r=>r.id+' '+r.name+(r.inspirationPendingReason?' — '+r.inspirationPendingReason:''));
 const inspirationInvalid=R.flatMap(r=>(r.inspirationReferences||[]).filter(ref=>!ref.site||!ref.title||!ref.url||!ref.note||String(ref.url||'').includes('/search/')||/[?&]s=/i.test(String(ref.url||''))).map(ref=>r.id+' '+r.name+' -> '+(ref.url||'missing URL')));
 console.log('inspiration refs pending:',inspirationPending.length,inspirationPending.join('; ')||'none');
 console.log('invalid inspiration refs:',inspirationInvalid.length,inspirationInvalid.join('; ')||'none');

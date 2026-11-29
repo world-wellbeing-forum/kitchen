@@ -983,6 +983,184 @@
       ]
     },
     {
+      "id": "080",
+      "name": "Cauliflower Pepper Soup",
+      "inspirationReferences": [
+        {
+          "site": "Archana's Kitchen",
+          "title": "Roasted Cauliflower Soup Recipe",
+          "url": "https://www.archanaskitchen.com/recipe/cauliflower-soup-recipe",
+          "note": "Reviewed the roasting/sautéing of cauliflower with garlic and celery followed by blending to a smooth soup. This recipe adds white beans for protein and soy milk for a dairy-free finish.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "085",
+      "name": "Roasted Pepper Chickpea Soup",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Instant Pot Chana Masala",
+          "url": "https://www.vegrecipesofindia.com/easy-chole-recipe-chana-masala-recipe/",
+          "note": "Reviewed the chickpea soaking, aromatic onion-tomato base and simmering method. This reference informs chickpea preparation only; a directly relevant roasted-red-pepper chickpea soup page could not be opened and remains pending.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "partial-pending-specific-technique",
+      "inspirationPendingReason": "A directly relevant individual page for roasting red peppers and combining them with chickpeas in soup could not be verified. Archana's Chickpea Soup and Roasted Red Pepper and Pumpkin Soup pages returned access errors when opened; only the chickpea curry preparation reference is verified."
+    },
+    {
+      "id": "098",
+      "name": "Tinda Masala",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "url": "https://www.vegrecipesofindia.com/?s=tinda+masala",
+          "query": "tinda masala",
+          "relationship": "Starting search link; open an individual tinda recipe before citing."
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "url": "https://hebbarskitchen.com/?s=tinda+masala",
+          "query": "tinda masala",
+          "relationship": "Starting search link; open an individual tinda recipe before citing."
+        },
+        {
+          "site": "Archana's Kitchen",
+          "url": "https://www.archanaskitchen.com/?s=tinda+masala",
+          "query": "tinda masala",
+          "relationship": "Starting search link; the individual Khatti Meethi Tinda Masala page was opened and reviewed."
+        }
+      ]
+    },
+    {
+      "id": "100",
+      "name": "Gobi Musallam",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Gobi Masala Recipe | Cauliflower Masala Restaurant Style",
+          "url": "https://www.vegrecipesofindia.com/gobi-masala-recipe-gobi-recipes/",
+          "note": "Reviewed the North Indian onion-tomato-spice gravy, cauliflower preparation and kasuri methi finish. The page mentions whole roasted Gobi Musallam but does not give its full method; the chickpea-enriched gravy and exact whole-head method remain original and the latter source check is pending.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "partial-pending-whole-head-method",
+      "inspirationPendingReason": "The opened Gobi Masala page mentions Gobi Musallam but does not document the full whole-cauliflower parboil/roast method. Archana's individual Traditional Whole Gobi Musallam page was found in search but returned an access error when opened."
+    },
+    {
+      "id": "104",
+      "name": "Sindhi Sai Bhaji",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "url": "https://www.vegrecipesofindia.com/?s=sindhi+sai+bhaji",
+          "query": "sindhi sai bhaji",
+          "relationship": "Starting search link; no individual page was used from this site in this run."
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "url": "https://hebbarskitchen.com/?s=sai+bhaji",
+          "query": "sai bhaji",
+          "relationship": "Starting search link; no individual page was used from this site in this run."
+        },
+        {
+          "site": "Archana's Kitchen",
+          "url": "https://www.archanaskitchen.com/?s=sindhi+sai+bhaji",
+          "query": "sindhi sai bhaji",
+          "relationship": "Starting search link; the individual Sindhi Sai Bhaji page was opened and reviewed."
+        }
+      ]
+    },
+    {
+      "id": "110",
+      "name": "Ginger Garlic Tofu Stir-Fry",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Paneer Manchurian (Dry & Gravy)",
+          "url": "https://www.vegrecipesofindia.com/paneer-manchurian-dry-recipe/",
+          "note": "Reviewed the explicit firm-tofu substitution, dry surface preparation, cornstarch seasoning and pan-frying approach, alongside ginger, garlic and soy-seasoned aromatics. The vegetable combination and low-oil stir-fry proportions here are original.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "114",
+      "name": "Crispy Tofu Bites",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Hariyali Paneer Tikka (Stovetop & Oven)",
+          "url": "https://www.vegrecipesofindia.com/hariyali-paneer-tikka-recipe/",
+          "note": "Reviewed the explicit tofu substitution, besan or cornstarch coating options and oven/stovetop grilling technique. This informed the baked tofu format; the paprika-cumin seasoning and bite-size coating are original.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "124",
+      "name": "Coriander Lime Tofu",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Hariyali Paneer Tikka (Stovetop & Oven)",
+          "url": "https://www.vegrecipesofindia.com/hariyali-paneer-tikka-recipe/",
+          "note": "Reviewed the North Indian green marinade of coriander, mint, ginger, garlic and green chilli, plus the note that tofu can replace paneer. This recipe uses a brighter coriander-lime-cumin profile without dairy.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        },
+        {
+          "site": "Archana's Kitchen",
+          "title": "Hariyali Paneer Tikka Masala Gravy Recipe -No Onion No Garlic Recipe",
+          "url": "https://www.archanaskitchen.com/recipe/hariyali-paneer-tikka-masala-gravy-recipe-no-onion-no-garlic-recipe",
+          "note": "Reviewed the Punjabi hariyali base built from coriander, mint, green chilli and ginger. It informed the fresh-herb direction; lime and the tofu preparation here are original.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "131",
+      "name": "White Bean Palak Curry",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Palak Paneer Recipe (Homestyle & Restaurant Style)",
+          "url": "https://www.vegrecipesofindia.com/palak-paneer/",
+          "note": "Reviewed the homestyle North Indian spinach gravy and blanch-then-purée technique for colour and a clean spinach flavour. White beans replace paneer as the protein addition in this original vegan adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "134",
+      "name": "Adzuki Bean Curry",
+      "inspirationReferences": [
+        {
+          "site": "Archana's Kitchen",
+          "title": "Punjabi Rajma Masala Recipe - Rajma Chawal/Spiced Red Kidney Beans Curry",
+          "url": "https://www.archanaskitchen.com/recipe/rajma-masala-rajma-chawal-spiced-red-kidney-beans-curry",
+          "note": "Reviewed the Punjabi onion-ginger-tomato masala, whole-spice seasoning and slow simmer used for a North Indian bean curry. Adzuki beans are a deliberate non-traditional substitution; this is not presented as a traditional rajma or adzuki dish.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "301",
       "name": "Bathua Chana Saag with Garlic Tofu Tadka",
       "inspirationReferences": [
@@ -1027,54 +1205,6 @@
           "url": "https://www.archanaskitchen.com/?s=mooli+bhurji",
           "query": "mooli bhurji",
           "relationship": "Starting search link; the individual North Indian Mooli Bhurji page was opened and reviewed."
-        }
-      ]
-    },
-    {
-      "id": "098",
-      "name": "Tinda Masala",
-      "inspirationReferences": [
-        {
-          "site": "Dassana's Veg Recipes",
-          "url": "https://www.vegrecipesofindia.com/?s=tinda+masala",
-          "query": "tinda masala",
-          "relationship": "Starting search link; open an individual tinda recipe before citing."
-        },
-        {
-          "site": "Hebbars Kitchen",
-          "url": "https://hebbarskitchen.com/?s=tinda+masala",
-          "query": "tinda masala",
-          "relationship": "Starting search link; open an individual tinda recipe before citing."
-        },
-        {
-          "site": "Archana's Kitchen",
-          "url": "https://www.archanaskitchen.com/?s=tinda+masala",
-          "query": "tinda masala",
-          "relationship": "Starting search link; the individual Khatti Meethi Tinda Masala page was opened and reviewed."
-        }
-      ]
-    },
-    {
-      "id": "104",
-      "name": "Sindhi Sai Bhaji",
-      "inspirationReferences": [
-        {
-          "site": "Dassana's Veg Recipes",
-          "url": "https://www.vegrecipesofindia.com/?s=sindhi+sai+bhaji",
-          "query": "sindhi sai bhaji",
-          "relationship": "Starting search link; no individual page was used from this site in this run."
-        },
-        {
-          "site": "Hebbars Kitchen",
-          "url": "https://hebbarskitchen.com/?s=sai+bhaji",
-          "query": "sai bhaji",
-          "relationship": "Starting search link; no individual page was used from this site in this run."
-        },
-        {
-          "site": "Archana's Kitchen",
-          "url": "https://www.archanaskitchen.com/?s=sindhi+sai+bhaji",
-          "query": "sindhi sai bhaji",
-          "relationship": "Starting search link; the individual Sindhi Sai Bhaji page was opened and reviewed."
         }
       ]
     }

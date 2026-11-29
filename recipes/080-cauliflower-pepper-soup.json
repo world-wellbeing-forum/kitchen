@@ -32,8 +32,18 @@
     "Reheat gently and season with salt and extra pepper."
   ],
   "note": "Peppery and creamy with only about 4 g of fat per bowl.",
-  "inspirationReferences": [],
+  "inspirationReferences": [
+    {
+      "site": "Archana's Kitchen",
+      "title": "Roasted Cauliflower Soup Recipe",
+      "url": "https://www.archanaskitchen.com/recipe/cauliflower-soup-recipe",
+      "note": "Reviewed the roasting/sautéing of cauliflower with garlic and celery followed by blending to a smooth soup. This recipe adds white beans for protein and soy milk for a dairy-free finish.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    }
+  ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "originalDevelopment": true
+  "originalDevelopment": true,
+  "inspirationStatus": "researched-exact-page"
 }
