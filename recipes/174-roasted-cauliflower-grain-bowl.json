@@ -30,8 +30,18 @@
   ],
   "note": "A nut-free, tahini-free bowl; the soy yogurt-lemon dressing gives the creamy tang.",
   "methodLabel": "Oven method",
-  "inspirationReferences": [],
+  "inspirationReferences": [
+    {
+      "site": "Archana's Kitchen",
+      "title": "Roasted Cauliflower Salad With Quinoa & Garlic Yogurt Recipe",
+      "url": "https://www.archanaskitchen.com/recipe/roasted-cauliflower-salad-with-quinoa-garlic-yogurt-recipe",
+      "note": "Reviewed the roasted spiced cauliflower over a cooked-grain base and composed bowl presentation. The Kitchen version uses brown rice or barley, with its own protein and vegetable proportions.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    }
+  ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "originalDevelopment": true
+  "originalDevelopment": true,
+  "inspirationStatus": "researched-exact-page"
 }

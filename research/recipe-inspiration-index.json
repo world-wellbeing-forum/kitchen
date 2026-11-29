@@ -1018,24 +1018,15 @@
       "name": "Tinda Masala",
       "inspirationReferences": [
         {
-          "site": "Dassana's Veg Recipes",
-          "url": "https://www.vegrecipesofindia.com/?s=tinda+masala",
-          "query": "tinda masala",
-          "relationship": "Starting search link; open an individual tinda recipe before citing."
-        },
-        {
-          "site": "Hebbars Kitchen",
-          "url": "https://hebbarskitchen.com/?s=tinda+masala",
-          "query": "tinda masala",
-          "relationship": "Starting search link; open an individual tinda recipe before citing."
-        },
-        {
           "site": "Archana's Kitchen",
-          "url": "https://www.archanaskitchen.com/?s=tinda+masala",
-          "query": "tinda masala",
-          "relationship": "Starting search link; the individual Khatti Meethi Tinda Masala page was opened and reviewed."
+          "title": "Khatti Meethi Tinda Masala Recipe",
+          "url": "https://www.archanaskitchen.com/recipe/khatti-meethi-tinda-masala-recipe",
+          "note": "A North Indian one-pot tinda preparation using ajwain, ginger, tomato, green chilli, amchur and kasuri methi. It informed the sour-spice profile and pressure-cooking approach; the Kitchen recipe's measured ingredients and protein adaptation remain original.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
         }
-      ]
+      ],
+      "inspirationStatus": "researched-exact-page"
     },
     {
       "id": "100",
@@ -1058,24 +1049,15 @@
       "name": "Sindhi Sai Bhaji",
       "inspirationReferences": [
         {
-          "site": "Dassana's Veg Recipes",
-          "url": "https://www.vegrecipesofindia.com/?s=sindhi+sai+bhaji",
-          "query": "sindhi sai bhaji",
-          "relationship": "Starting search link; no individual page was used from this site in this run."
-        },
-        {
-          "site": "Hebbars Kitchen",
-          "url": "https://hebbarskitchen.com/?s=sai+bhaji",
-          "query": "sai bhaji",
-          "relationship": "Starting search link; no individual page was used from this site in this run."
-        },
-        {
           "site": "Archana's Kitchen",
-          "url": "https://www.archanaskitchen.com/?s=sindhi+sai+bhaji",
-          "query": "sindhi sai bhaji",
-          "relationship": "Starting search link; the individual Sindhi Sai Bhaji page was opened and reviewed."
+          "title": "Sindhi Sai Bhaji Recipe - Wholesome Sindhi Dal With Vegetables",
+          "url": "https://www.archanaskitchen.com/recipe/sindhi-sai-bhaji-recipe",
+          "note": "An individual Sindhi recipe page documenting sai bhaji as a one-pot combination of chana dal, green moong, leafy greens and seasonal vegetables, cooked and mashed together. It informed the dish's regional identity and greens-plus-pulses structure; the Kitchen adaptation uses its own measured quantities and oil approach.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
         }
-      ]
+      ],
+      "inspirationStatus": "researched-exact-page"
     },
     {
       "id": "110",
@@ -1161,28 +1143,134 @@
       "inspirationStatus": "researched-exact-page"
     },
     {
+      "id": "172",
+      "name": "Grilled Paneer Grain Bowl",
+      "inspirationReferences": [
+        {
+          "site": "Archana's Kitchen",
+          "title": "Grilled Paneer Mint Salad Recipe With Pickled Onions & Pomegranates",
+          "url": "https://www.archanaskitchen.com/recipe/grilled-paneer-mint-salad-recipe-with-pickled-onions-pomegranates",
+          "note": "Reviewed the cumin-pepper-lemon paneer marinade, brief high-heat grilling, mint garnish and fresh salad assembly. The Kitchen version uses a grain base and its own measured vegetable mix.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        },
+        {
+          "site": "Archana's Kitchen",
+          "title": "Roasted Cauliflower Salad With Quinoa & Garlic Yogurt Recipe",
+          "url": "https://www.archanaskitchen.com/recipe/roasted-cauliflower-salad-with-quinoa-garlic-yogurt-recipe",
+          "note": "Reviewed the roasted spiced cauliflower over a cooked-grain base and composed bowl presentation. The Kitchen version uses brown rice or barley, with its own protein and vegetable proportions.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "173",
+      "name": "Edamame Avocado Bowl",
+      "inspirationReferences": [
+        {
+          "site": "Darn Good Veggies",
+          "title": "Smashed Edamame Avocado Salad",
+          "url": "https://www.darngoodveggies.com/smashed-edamame-avocado-salad/",
+          "note": "Reviewed the edamame-avocado pairing, ginger and scallion seasoning, and fresh no-cook salad format. The Kitchen version adds a measured brown-rice base and extra crunchy vegetables.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "174",
+      "name": "Roasted Cauliflower Grain Bowl",
+      "inspirationReferences": [
+        {
+          "site": "Archana's Kitchen",
+          "title": "Roasted Cauliflower Salad With Quinoa & Garlic Yogurt Recipe",
+          "url": "https://www.archanaskitchen.com/recipe/roasted-cauliflower-salad-with-quinoa-garlic-yogurt-recipe",
+          "note": "Reviewed the roasted spiced cauliflower over a cooked-grain base and composed bowl presentation. The Kitchen version uses brown rice or barley, with its own protein and vegetable proportions.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "176",
+      "name": "Black Bean Corn Bowl",
+      "inspirationReferences": [
+        {
+          "site": "Archana's Kitchen",
+          "title": "Rajma and Corn Salad Recipe",
+          "url": "https://www.archanaskitchen.com/recipe/kidney-beans-corn-and-chickpea-salad-recipe",
+          "note": "Reviewed the cooked-bean and sweet-corn combination with mint, cumin, lemon, chilli and a lightly dressed salad format. The Kitchen version uses black beans, brown rice and avocado; it is not presented as the same regional dish.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "178",
+      "name": "Spinach Strawberry Paneer Salad",
+      "inspirationReferences": [
+        {
+          "site": "Archana's Kitchen",
+          "title": "Grilled Paneer Mint Salad Recipe With Pickled Onions & Pomegranates",
+          "url": "https://www.archanaskitchen.com/recipe/grilled-paneer-mint-salad-recipe-with-pickled-onions-pomegranates",
+          "note": "Reviewed the cumin-pepper-lemon paneer marinade, brief high-heat grilling, mint garnish and fresh salad assembly. The Kitchen version uses a grain base and its own measured vegetable mix.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        },
+        {
+          "site": "Archana's Kitchen",
+          "title": "Spinach, Fig & Tomato Salad Recipe with Red Wine Vinaigrette",
+          "url": "https://www.archanaskitchen.com/recipe/spinach-fig-cherry-tomatoes-salad-with-red-wine-vinaigrette-recipe",
+          "note": "Reviewed the fresh spinach, seasonal fruit, tomato and cucumber combination with a sharp vinaigrette. Strawberries replace figs here, while paneer and chickpeas provide the original recipe's protein components.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "301",
       "name": "Bathua Chana Saag with Garlic Tofu Tadka",
       "inspirationReferences": [
         {
-          "site": "Dassana's Veg Recipes",
-          "url": "https://www.vegrecipesofindia.com/?s=bathua+saag+recipe",
-          "query": "bathua saag recipe",
-          "relationship": "Starting search link; the individual Bathua Ka Paratha page was opened and reviewed for bathua handling."
+          "site": "Tifola Blog",
+          "title": "बथुवा दाल (सगपहिता) बनाने की विधि Bathua Dal (Sagpahita) recipe in Hindi",
+          "url": "https://tifola.com/blog.tifola.com/bathua-dal-recipe-in-hindi",
+          "note": "Documents the Purvanchal winter preparation called sagpahita, made with bathua and urad dal and finished with garlic, cumin and dried chilli. This recipe changes the pulse to chickpeas and adds tofu, so it is an original adaptation rather than a claim to reproduce sagpahita.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
         },
         {
-          "site": "Hebbars Kitchen",
-          "url": "https://hebbarskitchen.com/?s=bathua+dal+recipe",
-          "query": "bathua dal recipe",
-          "relationship": "Search checked; no relevant individual bathua dal page was found in this run. Do not cite this search page as a recipe source."
+          "site": "Sanjeev Kapoor",
+          "title": "Bathua Dal",
+          "url": "https://www.sanjeevkapoor.com/Recipe/bathua-dal-6856735",
+          "note": "The Bihari version cooks bathua with whole urad and finishes with a garlic-cumin-red-chilli tempering; this informed the greens-and-pulse simmer and aromatic finish, not the ingredient quantities.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
         },
         {
           "site": "Archana's Kitchen",
-          "url": "https://www.archanaskitchen.com/?s=bathua+chole+saag",
-          "query": "bathua chole saag",
-          "relationship": "Starting search link; the individual Sarson Chole Ka Saag page was opened and reviewed for the winter-greens and chickpea combination."
+          "title": "Sarson Chole Ka Saag Recipe - Kabuli Chana In Mustard Leaves Gravy",
+          "url": "https://www.archanaskitchen.com/recipe/sarson-chole-ka-saag-recipe-kabuli-chana-in-mustard-leaves-gravy",
+          "note": "A North Indian winter-greens preparation combines chickpeas with a cooked greens base and onion-tomato masala; this adaptation makes bathua the main green and adds tofu.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Bathua Ka Paratha (Healthy Bathua Recipe)",
+          "url": "https://www.vegrecipesofindia.com/bathua-paratha-recipe/",
+          "note": "Informed seasonal bathua handling: removing tough stems, washing thoroughly and gently cooking the leaves before combining them with the main dish.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
         }
-      ]
+      ],
+      "inspirationStatus": "researched-exact-page"
     },
     {
       "id": "302",
@@ -1190,23 +1278,30 @@
       "inspirationReferences": [
         {
           "site": "Dassana's Veg Recipes",
-          "url": "https://www.vegrecipesofindia.com/?s=mooli+bhurji",
-          "query": "mooli bhurji",
-          "relationship": "Starting search link; the individual Mooli ki Sabji / Mooli Bhurji page was opened and reviewed."
-        },
-        {
-          "site": "Hebbars Kitchen",
-          "url": "https://hebbarskitchen.com/?s=radish+leaves+recipe",
-          "query": "radish leaves recipe",
-          "relationship": "Search checked; the individual Karnataka Soppu Saaru page was reviewed as a regional comparison, not cited as a North Indian bhurji."
+          "title": "Mooli ki Sabji | Mooli Bhurji | Easy Radish Recipe",
+          "url": "https://www.vegrecipesofindia.com/mooli-ki-bhurji-punjabi-mooli-bhurji/",
+          "note": "A Punjabi-style mooli bhurji page describes tender root and leaves, mustard oil, ajwain and restrained seasoning, with the released moisture cooked off. It informed the flavour profile and dry-stir-fry texture, not the ingredient quantities.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
         },
         {
           "site": "Archana's Kitchen",
-          "url": "https://www.archanaskitchen.com/?s=mooli+bhurji",
-          "query": "mooli bhurji",
-          "relationship": "Starting search link; the individual North Indian Mooli Bhurji page was opened and reviewed."
+          "title": "Mooli Bhurji Recipe",
+          "url": "https://www.archanaskitchen.com/recipe/mooli-bhurji-recipe",
+          "note": "A North Indian winter stir-fry combines chopped radish and leaves with mustard seed, ajwain, hing and amchur. It informed the regional dish identity and use of the leaves; the soy addition and method here are original.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "soppu saaru recipe | huli soppina saru | mulangi or radish leaves saaru",
+          "url": "https://hebbarskitchen.com/SOPPU-SAARU-RECIPE-RADISH-LEAVES-SAARU/",
+          "note": "This is a distinct Karnataka radish-leaf saaru, not a North Indian bhurji. It was reviewed as a regional comparison for using radish leaves and to keep the dish's regional framing accurate.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
         }
-      ]
+      ],
+      "inspirationStatus": "researched-exact-page"
     }
   ]
 }

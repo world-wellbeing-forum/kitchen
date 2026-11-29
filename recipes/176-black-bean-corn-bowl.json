@@ -31,8 +31,18 @@
     "Top with beans, corn, tofu, tomato, onion and avocado; drizzle with dressing and finish with coriander."
   ],
   "note": "Beans and rice together form a complete protein; the large bean portion keeps fibre high.",
-  "inspirationReferences": [],
+  "inspirationReferences": [
+    {
+      "site": "Archana's Kitchen",
+      "title": "Rajma and Corn Salad Recipe",
+      "url": "https://www.archanaskitchen.com/recipe/kidney-beans-corn-and-chickpea-salad-recipe",
+      "note": "Reviewed the cooked-bean and sweet-corn combination with mint, cumin, lemon, chilli and a lightly dressed salad format. The Kitchen version uses black beans, brown rice and avocado; it is not presented as the same regional dish.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    }
+  ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "originalDevelopment": true
+  "originalDevelopment": true,
+  "inspirationStatus": "researched-exact-page"
 }

@@ -27,8 +27,26 @@
     "Top with the paneer and drizzle with the dressing."
   ],
   "note": "Fruit-sweetened with no added sugar; chickpeas bring extra protein and fibre.",
-  "inspirationReferences": [],
+  "inspirationReferences": [
+    {
+      "site": "Archana's Kitchen",
+      "title": "Grilled Paneer Mint Salad Recipe With Pickled Onions & Pomegranates",
+      "url": "https://www.archanaskitchen.com/recipe/grilled-paneer-mint-salad-recipe-with-pickled-onions-pomegranates",
+      "note": "Reviewed the cumin-pepper-lemon paneer marinade, brief high-heat grilling, mint garnish and fresh salad assembly. The Kitchen version uses a grain base and its own measured vegetable mix.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    },
+    {
+      "site": "Archana's Kitchen",
+      "title": "Spinach, Fig & Tomato Salad Recipe with Red Wine Vinaigrette",
+      "url": "https://www.archanaskitchen.com/recipe/spinach-fig-cherry-tomatoes-salad-with-red-wine-vinaigrette-recipe",
+      "note": "Reviewed the fresh spinach, seasonal fruit, tomato and cucumber combination with a sharp vinaigrette. Strawberries replace figs here, while paneer and chickpeas provide the original recipe's protein components.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    }
+  ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "originalDevelopment": true
+  "originalDevelopment": true,
+  "inspirationStatus": "researched-exact-page"
 }

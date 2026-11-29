@@ -30,8 +30,18 @@
     "Drizzle with dressing and sprinkle with chilli flakes."
   ],
   "note": "Edamame is a complete plant protein; avocado supplies mostly unsaturated fat.",
-  "inspirationReferences": [],
+  "inspirationReferences": [
+    {
+      "site": "Darn Good Veggies",
+      "title": "Smashed Edamame Avocado Salad",
+      "url": "https://www.darngoodveggies.com/smashed-edamame-avocado-salad/",
+      "note": "Reviewed the edamame-avocado pairing, ginger and scallion seasoning, and fresh no-cook salad format. The Kitchen version adds a measured brown-rice base and extra crunchy vegetables.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    }
+  ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "originalDevelopment": true
+  "originalDevelopment": true,
+  "inspirationStatus": "researched-exact-page"
 }
