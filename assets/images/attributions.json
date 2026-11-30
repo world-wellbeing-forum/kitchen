@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-11-29",
+  "updatedOn": "2026-11-30",
   "policy": "Every prior external image reference is retained here for audit. Only unique exact images with complete creator, source and licence metadata remain active on the site. filePath null means the image has not been mirrored locally.",
   "summary": {
     "recipeCount": 302,
@@ -13,16 +13,17 @@
     "metadataIncompleteRecords": 4,
     "recipesWithNoImageReferenceBeforeCleanup": 70,
     "pendingRecipesAfterCleanup": 143,
-    "generatedThisRun": 5,
+    "generatedThisRun": 0,
     "sourcedAndIndividuallyVerifiedThisRun": 0,
-    "validatedThisRun": 5,
+    "validatedThisRun": 2,
     "localFilesAddedThisRun": 0,
-    "note": "Five AI-generated candidates were reviewed. Two exact single-dish candidates for recipes 001 and 002 passed visual review and local WebP validation but could not be transferred into the GitHub repository during this run; three candidates were held because key ingredients were absent or the image was derived from a multi-panel render. No generated image is marked active on the website.",
-    "lastRunDate": "2026-11-29",
-    "exactLocalFilesAddedThisRun": 4,
-    "similarLocalFilesAddedThisRun": 1,
+    "note": "Two AI-generated illustrative WebP candidates for recipes 001 and 002 were revalidated locally, with dimensions and SHA-256 recorded. The binary files have not yet been committed, so they remain pending and are not active on the website.",
+    "lastRunDate": "2026-11-30",
+    "exactLocalFilesAddedThisRun": 0,
+    "similarLocalFilesAddedThisRun": 0,
     "acceptedGeneratedAwaitingUpload": 2,
-    "heldOrRejectedGeneratedCandidates": 3
+    "heldOrRejectedGeneratedCandidates": 3,
+    "uploadedGeneratedThisRun": 0
   },
   "records": [
     {
@@ -3347,32 +3348,44 @@
     {
       "recipeId": 1,
       "filePath": null,
-      "creator": "AI-generated with OpenAI image generation",
+      "creator": "OpenAI image generation",
       "sourceUrl": null,
       "licenseName": null,
       "licenseUrl": null,
       "match": "exact",
-      "status": "generated-pending-upload",
+      "status": "approved-awaiting-repository-upload",
       "activeOnSite": false,
       "generatedOn": "2026-11-29",
       "generationId": "839a6514-c2c1-4012-8b19-3263d8f66e33",
       "stagedFilename": "recipe_001.webp",
-      "note": "Illustrative AI-generated image; not a photograph of an actual cooked batch. Local WebP validated, repository upload pending."
+      "note": "Illustrative AI-generated image showing arbi pieces with tofu-soy crumble; not a photograph of an actual cooked batch.",
+      "imageUrl": null,
+      "width": 320,
+      "height": 240,
+      "format": "webp",
+      "fileBytes": 12578,
+      "sha256": "6dde1a385b75027bd13a98996d3d190185fe33513ee419fd08b5f2dd046280c6"
     },
     {
       "recipeId": 2,
       "filePath": null,
-      "creator": "AI-generated with OpenAI image generation",
+      "creator": "OpenAI image generation",
       "sourceUrl": null,
       "licenseName": null,
       "licenseUrl": null,
       "match": "exact",
-      "status": "generated-pending-upload",
+      "status": "approved-awaiting-repository-upload",
       "activeOnSite": false,
       "generatedOn": "2026-11-29",
       "generationId": "8107782e-f08d-4b40-afa6-8c9b48ce0d53",
       "stagedFilename": "recipe_002.webp",
-      "note": "Illustrative AI-generated image; not a photograph of an actual cooked batch. Local WebP validated, repository upload pending."
+      "note": "Illustrative AI-generated image showing coarse green-pea nimona with tofu cubes and soy granules; not a photograph of an actual cooked batch.",
+      "imageUrl": null,
+      "width": 320,
+      "height": 213,
+      "format": "webp",
+      "fileBytes": 11400,
+      "sha256": "4c77b48638c0fe7ceabde81bf10a5fe8fd1e1d226a41db373fe6c534f1406a10"
     }
   ]
 }

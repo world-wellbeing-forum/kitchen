@@ -73,7 +73,13 @@
     "generatedOn": "2026-11-29",
     "generationId": "839a6514-c2c1-4012-8b19-3263d8f66e33",
     "stagedFilename": "recipe_001.webp",
+    "width": 320,
+    "height": 240,
+    "bytes": 12578,
+    "sha256": "6dde1a385b75027bd13a98996d3d190185fe33513ee419fd08b5f2dd046280c6",
+    "note": "Illustrative AI-generated image showing arbi pieces with tofu-soy crumble; not a photograph of an actual cooked batch.",
     "repositoryPath": null,
-    "note": "The image shows arbi with tofu-soy crumble and spinach. The WebP was validated locally but has not yet been uploaded to the repository."
+    "format": "webp",
+    "validation": "Decoded successfully; dimensions and SHA-256 verified locally; not yet committed to GitHub."
   }
 }

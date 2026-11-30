@@ -81,7 +81,13 @@
     "generatedOn": "2026-11-29",
     "generationId": "8107782e-f08d-4b40-afa6-8c9b48ce0d53",
     "stagedFilename": "recipe_002.webp",
+    "width": 320,
+    "height": 213,
+    "bytes": 11400,
+    "sha256": "4c77b48638c0fe7ceabde81bf10a5fe8fd1e1d226a41db373fe6c534f1406a10",
+    "note": "Illustrative AI-generated image showing coarse green-pea nimona with tofu cubes and soy granules; not a photograph of an actual cooked batch.",
     "repositoryPath": null,
-    "note": "The image shows coarse green-pea nimona with tofu cubes and soy-like crumble. The WebP was validated locally but has not yet been uploaded to the repository."
+    "format": "webp",
+    "validation": "Decoded successfully; dimensions and SHA-256 verified locally; not yet committed to GitHub."
   }
 }

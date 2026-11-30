@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-11-29",
+  "updatedOn": "2026-11-30",
   "policy": "Only exact single-dish images are published. Candidate images are staged for review; no temporary runner path is treated as a repository asset.",
   "candidates": [
     {
@@ -10,8 +10,10 @@
       "generationId": "839a6514-c2c1-4012-8b19-3263d8f66e33",
       "generatedOn": "2026-11-29",
       "status": "approved-awaiting-repository-upload",
-      "validation": "WebP decoded successfully; 320x240; unique SHA-256 verified locally",
-      "repositoryPath": null
+      "validation": "WebP decoded successfully; 320x240; 12578 bytes; SHA-256 6dde1a385b75027bd13a98996d3d190185fe33513ee419fd08b5f2dd046280c6; unique and valid",
+      "repositoryPath": null,
+      "sha256": "6dde1a385b75027bd13a98996d3d190185fe33513ee419fd08b5f2dd046280c6",
+      "bytes": 12578
     },
     {
       "recipeId": 2,
@@ -20,8 +22,10 @@
       "generationId": "8107782e-f08d-4b40-afa6-8c9b48ce0d53",
       "generatedOn": "2026-11-29",
       "status": "approved-awaiting-repository-upload",
-      "validation": "WebP decoded successfully; 320x213; unique SHA-256 verified locally",
-      "repositoryPath": null
+      "validation": "WebP decoded successfully; 320x213; 11400 bytes; SHA-256 4c77b48638c0fe7ceabde81bf10a5fe8fd1e1d226a41db373fe6c534f1406a10; unique and valid",
+      "repositoryPath": null,
+      "sha256": "4c77b48638c0fe7ceabde81bf10a5fe8fd1e1d226a41db373fe6c534f1406a10",
+      "bytes": 11400
     },
     {
       "recipeId": 3,
