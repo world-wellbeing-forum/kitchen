@@ -30,10 +30,20 @@
     "Pour in the soy milk and stock and cover with foil.",
     "Bake for 40 minutes until the millet is tender and the liquid absorbed."
   ],
-  "note": "Millets keep this casserole higher in fibre than a rice-based bake.",
+  "note": "Foxtail millet and white beans both contribute carbohydrate as well as nutrients; portion them together as the grain-and-pulse component of the meal.",
   "methodLabel": "Oven method",
-  "inspirationReferences": [],
+  "inspirationReferences": [
+    {
+      "site": "Archana's Kitchen",
+      "title": "Spicy Millet Casserole with Pumpkin and Feta",
+      "url": "https://www.archanaskitchen.com/recipe/spicy-millet-casserole-with-pumpkin-and-feta",
+      "note": "Reviewed the technique of cooking foxtail millet before combining it with vegetable purée, seasoning and a binder for baking. The Kitchen version is an original egg-free, dairy-free casserole using white beans and soy milk instead of egg, curd and feta.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    }
+  ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "originalDevelopment": true
+  "originalDevelopment": true,
+  "inspirationStatus": "researched-exact-page"
 }

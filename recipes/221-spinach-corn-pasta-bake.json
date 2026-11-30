@@ -3,7 +3,7 @@
   "name": "Spinach Corn Pasta Bake",
   "category": "Oven-Baked Vegetarian Meals",
   "servings": 2,
-  "vegan": true,
+  "vegan": false,
   "protein": 22,
   "cal": 330,
   "carbs": 42,
@@ -32,10 +32,21 @@
     "Transfer to a baking dish and top with the mozzarella.",
     "Bake for 20 minutes until bubbling and golden."
   ],
-  "note": "Chickpea pasta roughly doubles the protein of regular pasta; use a modest portion and plenty of vegetables.",
+  "note": "Chickpea pasta, corn and any accompanying grain are carbohydrate contributors. Vegan option: omit mozzarella and use nutritional yeast with a light breadcrumb topping.",
   "methodLabel": "Oven method",
-  "inspirationReferences": [],
+  "inspirationReferences": [
+    {
+      "site": "Archana's Kitchen",
+      "title": "Spinach Corn Pasta Recipe In Creamy White Sauce",
+      "url": "https://www.archanaskitchen.com/recipe/spinach-and-corn-pasta-in-whole-wheat-white-sauce-recipe",
+      "note": "Reviewed the spinach-sweetcorn pairing, garlic seasoning and whole-wheat pasta context. The Kitchen version uses passata, chickpea pasta and tofu, then bakes the assembled dish; the source's white sauce and measurements are not copied.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    }
+  ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "originalDevelopment": true
+  "originalDevelopment": true,
+  "inspirationStatus": "researched-exact-page",
+  "veganOption": "For a vegan version, omit the low-fat mozzarella and finish with 1 tbsp nutritional yeast mixed into the sauce plus 1 tbsp whole-wheat breadcrumbs on top."
 }

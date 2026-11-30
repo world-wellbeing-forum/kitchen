@@ -1234,6 +1234,142 @@
       "inspirationStatus": "researched-exact-page"
     },
     {
+      "id": "210",
+      "name": "Stuffed Zucchini Boats",
+      "inspirationReferences": [
+        {
+          "site": "Little Spice Jar",
+          "title": "Lentil Stuffed Zucchini Boats",
+          "url": "https://www.littlespicejar.com/lentil-stuffed-zucchini-boats/",
+          "note": "Reviewed the hollowed-zucchini technique and lentil, spinach and tomato filling baked inside the squash. This informed the boat format and lentil stuffing; the World Wellbeing Kitchen version adds crumbled tofu and its own cumin-paprika seasoning.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "218",
+      "name": "Broccoli Tofu Casserole",
+      "inspirationReferences": [
+        {
+          "site": "Namely Marly",
+          "title": "Tofu Casserole with Cheesy Rice",
+          "url": "https://namelymarly.com/tofu-and-cheesy-rice-casserole/",
+          "note": "Reviewed the plant-based milk and nutritional-yeast sauce, tofu placement and covered-then-uncovered casserole bake with broccoli. The Kitchen recipe uses a lighter soy-milk and cornflour sauce without rice or vegan cheese.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        },
+        {
+          "site": "Archana's Kitchen",
+          "title": "Broccoli And Tofu Green Curry Recipe",
+          "url": "https://www.archanaskitchen.com/recipe/broccoli-and-tofu-green-curry-recipe",
+          "note": "Reviewed the broccoli-and-tofu pairing and the use of aromatics to season both ingredients. This is a curry rather than a casserole; it informed the ingredient pairing only.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "219",
+      "name": "Mushroom Barley Bake",
+      "inspirationReferences": [
+        {
+          "site": "Food Network",
+          "title": "Barley and Mixed Mushroom Casserole",
+          "url": "https://www.foodnetwork.com/recipes/barley-and-mixed-mushroom-casserole-recipe-1915259",
+          "note": "Reviewed the method of browning mushrooms with onion and aromatics, combining them with pearl barley and hot vegetable stock, then baking covered until tender. The Kitchen adaptation adds tofu and uses measured olive oil instead of butter.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "221",
+      "name": "Spinach Corn Pasta Bake",
+      "inspirationReferences": [
+        {
+          "site": "Archana's Kitchen",
+          "title": "Spinach Corn Pasta Recipe In Creamy White Sauce",
+          "url": "https://www.archanaskitchen.com/recipe/spinach-and-corn-pasta-in-whole-wheat-white-sauce-recipe",
+          "note": "Reviewed the spinach-sweetcorn pairing, garlic seasoning and whole-wheat pasta context. The Kitchen version uses passata, chickpea pasta and tofu, then bakes the assembled dish; the source's white sauce and measurements are not copied.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "225",
+      "name": "Vegetable Millet Casserole",
+      "inspirationReferences": [
+        {
+          "site": "Archana's Kitchen",
+          "title": "Spicy Millet Casserole with Pumpkin and Feta",
+          "url": "https://www.archanaskitchen.com/recipe/spicy-millet-casserole-with-pumpkin-and-feta",
+          "note": "Reviewed the technique of cooking foxtail millet before combining it with vegetable purée, seasoning and a binder for baking. The Kitchen version is an original egg-free, dairy-free casserole using white beans and soy milk instead of egg, curd and feta.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "228",
+      "name": "Crispy Air-Fryer Tofu",
+      "inspirationReferences": [
+        {
+          "site": "Hungry Huy",
+          "title": "Crispy Air Fryer Tofu Recipe",
+          "url": "https://www.hungryhuy.com/air-fryer-tofu/",
+          "note": "Reviewed the firm-tofu pressing, light cornstarch coating, single-layer air-fryer arrangement and shaking during cooking. The Kitchen recipe uses its own cumin, smoked-paprika and garlic seasoning and a measured oil amount.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "236",
+      "name": "Air-Fryer Broccoli Bites",
+      "inspirationReferences": [
+        {
+          "site": "Archana's Kitchen",
+          "title": "Cheesy Garlic Broccoli Nuggets Recipe",
+          "url": "https://www.archanaskitchen.com/recipe/broccoli-nuggets-recipe",
+          "note": "Reviewed the finely chopped broccoli, binder and shaping technique used for small nuggets. The Kitchen version uses besan and paneer with cumin and garam masala; its air-fryer timing remains an untested adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "259",
+      "name": "Microwave Steamed Broccoli and Tofu",
+      "inspirationReferences": [
+        {
+          "site": "Archana's Kitchen",
+          "title": "Broccoli Tofu Stir Fry Recipe",
+          "url": "https://www.archanaskitchen.com/recipe/broccoli-tofu-stir-fry",
+          "note": "Reviewed the broccoli-and-firm-tofu pairing with garlic and pepper. The source is a stovetop stir-fry; it informs the ingredient combination, not the Kitchen recipe's microwave method.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        },
+        {
+          "site": "Imperial Recipes",
+          "title": "Microwave Szechuan-Style Tofu Noodle Bowl With Broccoli",
+          "url": "https://imperialpdx.com/microwave-szechuan-style-tofu-noodle-bowl-with-broccoli/",
+          "note": "Reviewed the covered-bowl microwave steaming of broccoli with a little water and separate microwave heating of tofu. The Kitchen version uses its own ginger-soy dressing and remains marked as untested.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "301",
       "name": "Bathua Chana Saag with Garlic Tofu Tadka",
       "inspirationReferences": [

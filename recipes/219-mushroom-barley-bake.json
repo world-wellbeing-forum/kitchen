@@ -30,10 +30,20 @@
     "Pour in the hot stock and cover tightly with foil.",
     "Bake for 50 minutes, until the barley is tender and the liquid absorbed. Finish with parsley."
   ],
-  "note": "An easy hands-off bake; barley supplies soluble fibre.",
+  "note": "Pearl barley is a substantial carbohydrate contributor; tofu adds protein. Serve with non-starchy vegetables and count the barley within the meal's grain portion.",
   "methodLabel": "Oven method",
-  "inspirationReferences": [],
+  "inspirationReferences": [
+    {
+      "site": "Food Network",
+      "title": "Barley and Mixed Mushroom Casserole",
+      "url": "https://www.foodnetwork.com/recipes/barley-and-mixed-mushroom-casserole-recipe-1915259",
+      "note": "Reviewed the method of browning mushrooms with onion and aromatics, combining them with pearl barley and hot vegetable stock, then baking covered until tender. The Kitchen adaptation adds tofu and uses measured olive oil instead of butter.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    }
+  ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "originalDevelopment": true
+  "originalDevelopment": true,
+  "inspirationStatus": "researched-exact-page"
 }

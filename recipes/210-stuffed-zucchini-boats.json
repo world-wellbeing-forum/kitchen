@@ -30,10 +30,20 @@
     "Fill the zucchini boats.",
     "Bake for 20 minutes until tender and lightly golden. Finish with parsley."
   ],
-  "note": "Low in carbohydrate with 19 g protein from lentils and tofu.",
+  "note": "Provides approximately 19 g estimated protein from lentils and tofu. Lentils contribute carbohydrate and should be counted as part of the meal's carbohydrate portion.",
   "methodLabel": "Oven method",
-  "inspirationReferences": [],
+  "inspirationReferences": [
+    {
+      "site": "Little Spice Jar",
+      "title": "Lentil Stuffed Zucchini Boats",
+      "url": "https://www.littlespicejar.com/lentil-stuffed-zucchini-boats/",
+      "note": "Reviewed the hollowed-zucchini technique and lentil, spinach and tomato filling baked inside the squash. This informed the boat format and lentil stuffing; the World Wellbeing Kitchen version adds crumbled tofu and its own cumin-paprika seasoning.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    }
+  ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "originalDevelopment": true
+  "originalDevelopment": true,
+  "inspirationStatus": "researched-exact-page"
 }

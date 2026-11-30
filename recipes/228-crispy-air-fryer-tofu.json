@@ -28,10 +28,20 @@
     "Cook in a single layer for 15 minutes, shaking at 8 minutes, until golden and crisp.",
     "Serve with lemon and chilli sauce."
   ],
-  "note": "Pressing the tofu well is the key to a crisp outside.",
+  "note": "Pressing the tofu and leaving space between pieces support crisping; cornflour contributes a small amount of carbohydrate. Draft method has not been kitchen-tested.",
   "methodLabel": "Air-fryer method",
-  "inspirationReferences": [],
+  "inspirationReferences": [
+    {
+      "site": "Hungry Huy",
+      "title": "Crispy Air Fryer Tofu Recipe",
+      "url": "https://www.hungryhuy.com/air-fryer-tofu/",
+      "note": "Reviewed the firm-tofu pressing, light cornstarch coating, single-layer air-fryer arrangement and shaking during cooking. The Kitchen recipe uses its own cumin, smoked-paprika and garlic seasoning and a measured oil amount.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    }
+  ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "originalDevelopment": true
+  "originalDevelopment": true,
+  "inspirationStatus": "researched-exact-page"
 }

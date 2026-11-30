@@ -31,10 +31,28 @@
     "Mix the breadcrumbs with the oil and sprinkle on top.",
     "Bake for 25 minutes until golden and bubbling."
   ],
-  "note": "Nearly 30 g protein per serving with no cheese or cream.",
+  "note": "Tofu and soy milk provide the main protein; cornflour and breadcrumbs contribute carbohydrate. Pair with additional non-starchy vegetables if serving as a main meal.",
   "methodLabel": "Oven method",
-  "inspirationReferences": [],
+  "inspirationReferences": [
+    {
+      "site": "Namely Marly",
+      "title": "Tofu Casserole with Cheesy Rice",
+      "url": "https://namelymarly.com/tofu-and-cheesy-rice-casserole/",
+      "note": "Reviewed the plant-based milk and nutritional-yeast sauce, tofu placement and covered-then-uncovered casserole bake with broccoli. The Kitchen recipe uses a lighter soy-milk and cornflour sauce without rice or vegan cheese.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    },
+    {
+      "site": "Archana's Kitchen",
+      "title": "Broccoli And Tofu Green Curry Recipe",
+      "url": "https://www.archanaskitchen.com/recipe/broccoli-and-tofu-green-curry-recipe",
+      "note": "Reviewed the broccoli-and-tofu pairing and the use of aromatics to season both ingredients. This is a curry rather than a casserole; it informed the ingredient pairing only.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    }
+  ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "originalDevelopment": true
+  "originalDevelopment": true,
+  "inspirationStatus": "researched-exact-page"
 }

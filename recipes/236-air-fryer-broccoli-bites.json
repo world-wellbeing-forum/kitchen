@@ -28,10 +28,21 @@
     "Cook for 12–14 minutes, turning halfway, until golden and firm.",
     "Serve with lemon juice and chutney."
   ],
-  "note": "Steaming and chopping the broccoli finely keeps the bites from falling apart.",
+  "note": "Besan contributes carbohydrate as well as protein. Vegan option: replace paneer with finely crumbled firm tofu; adjust besan only enough to bind.",
   "methodLabel": "Air-fryer method",
-  "inspirationReferences": [],
+  "inspirationReferences": [
+    {
+      "site": "Archana's Kitchen",
+      "title": "Cheesy Garlic Broccoli Nuggets Recipe",
+      "url": "https://www.archanaskitchen.com/recipe/broccoli-nuggets-recipe",
+      "note": "Reviewed the finely chopped broccoli, binder and shaping technique used for small nuggets. The Kitchen version uses besan and paneer with cumin and garam masala; its air-fryer timing remains an untested adaptation.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    }
+  ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "originalDevelopment": true
+  "originalDevelopment": true,
+  "inspirationStatus": "researched-exact-page",
+  "veganOption": "For a vegan version, replace the 50 g low-fat paneer with 60 g firm tofu, pressed and finely crumbled; add up to 1 tsp extra besan only if needed for binding."
 }
