@@ -1438,6 +1438,82 @@
         }
       ],
       "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "268",
+      "name": "Korean Gochujang Tofu",
+      "inspirationReferences": [
+        {
+          "site": "Maangchi",
+          "title": "Sweet and crunchy tofu (Dubu-gangjeong: 두부강정)",
+          "url": "https://www.maangchi.com/recipe/dubu-gangjeong",
+          "note": "Reviewed the Korean sweet-spicy gochujang seasoning sauce and tofu coating/crisping approach. The Kitchen version uses a measured pan-sear and brief sauce simmer rather than deep-frying or the source's rice-syrup-heavy glaze.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        },
+        {
+          "site": "Korean Bapsang",
+          "title": "Dubu Jorim (Braised Tofu)",
+          "url": "https://www.koreanbapsang.com/dubu-jorim-korean-braised-tofu/",
+          "note": "Reviewed the home-style method of pan-searing firm tofu, then briefly braising it in an aromatic soy-and-chilli sauce. This informed the stovetop sear-and-simmer structure; gochujang is the Kitchen recipe's own variation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "273",
+      "name": "Ethiopian Misir Wot",
+      "inspirationReferences": [
+        {
+          "site": "TouchWood Editions",
+          "title": "Easy Misir Wot Recipe | Ethiopian Comfort Food",
+          "url": "https://touchwoodeditions.com/blogs/recipes/misir-wot-recipe",
+          "note": "Reviewed an Ethiopian family-style misir wot recipe attributed to Luladey Moges, including red lentils, onion, garlic and berbere cooked into a thick stew. The Kitchen adaptation uses a much smaller measured amount of oil and its own ingredient proportions.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "274",
+      "name": "Vietnamese Tofu Noodle Bowl",
+      "inspirationReferences": [
+        {
+          "site": "Tinned Tomatoes",
+          "title": "Vietnamese-Style Sesame Tofu Noodle Bowls",
+          "url": "https://www.tinnedtomatoes.com/2022/07/vietnamese-style-sesame-tofu-noodle-bowls.html",
+          "note": "Reviewed the Vietnamese-style noodle-bowl format, crisp tofu, fresh herbs and bright dressing, with vegetables arranged alongside noodles. This informs the bowl structure and fresh-versus-cooked contrast; the Kitchen recipe uses its own lime-soy dressing and omits the source's sesame/nut elements for a nut-free version.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "286",
+      "name": "Baked Apple Cinnamon Oats",
+      "inspirationReferences": [
+        {
+          "site": "King Arthur Baking",
+          "title": "Apple Cinnamon Baked Oatmeal",
+          "url": "https://www.kingarthurbaking.com/recipes/apple-cinnamon-baked-oatmeal-recipe",
+          "note": "Reviewed the baked-oatmeal structure, apple pieces, cinnamon and make-ahead preparation. The Kitchen version is egg-free and nut-free, uses soy milk, high-protein soy yogurt and flax as its binder, and does not use the source's nuts or butter.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        },
+        {
+          "site": "I Heart Vegetables",
+          "title": "Apple Cinnamon Baked Oatmeal",
+          "url": "https://iheartvegetables.com/apple-cinnamon-baked-oatmeal/",
+          "note": "Reviewed the plant-based baked-oatmeal approach, rolled oats with apple and cinnamon, and batch-preparation/reheating format. The Kitchen version replaces the source's almond milk with soy milk and uses soy yogurt and flax for additional protein and binding.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
     }
   ]
 }
