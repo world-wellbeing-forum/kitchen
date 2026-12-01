@@ -13,11 +13,11 @@
     "metadataIncompleteRecords": 4,
     "recipesWithNoImageReferenceBeforeCleanup": 70,
     "pendingRecipesAfterCleanup": 141,
-    "generatedThisRun": 2,
+    "generatedThisRun": 0,
     "sourcedAndIndividuallyVerifiedThisRun": 0,
     "validatedThisRun": 2,
     "localFilesAddedThisRun": 2,
-    "note": "Two original AI-generated illustrative WebP images for recipes 001 and 002 were uploaded, decoded and validated. They are illustrative images, not photographs of actual cooked batches. Both recipe JSON records and the image map now reference local repository assets; no third-party photo licence is asserted.",
+    "note": "Two AI-generated illustrative images created on 2026-11-29 were uploaded as local WebP assets and validated on 2026-12-01. They are illustrative images, not photographs of actual cooked batches. Both recipe JSON records and the image map reference the local files; no third-party photo licence is asserted.",
     "lastRunDate": "2026-12-01",
     "exactLocalFilesAddedThisRun": 2,
     "similarLocalFilesAddedThisRun": 0,
@@ -3355,7 +3355,7 @@
       "match": "exact",
       "status": "ai-generated-illustrative-local-active",
       "activeOnSite": true,
-      "generatedOn": "2026-12-01",
+      "generatedOn": "2026-11-29",
       "stagedFilename": "recipe_001.webp",
       "note": "Illustrative AI-generated image of North Indian arbi pieces with tofu-soy crumble and greens; not a photograph of an actual cooked batch.",
       "imageUrl": "/assets/images/recipes/001.webp",
@@ -3364,7 +3364,8 @@
       "format": "webp",
       "fileBytes": 8046,
       "sha256": "a42cc1bef2c6c0ac0c940bd4fe612c1a819d1e13e654c19d28c0e5a85a8ceb52",
-      "generatedBy": "OpenAI image generation"
+      "generatedBy": "OpenAI image generation",
+      "generationId": "839a6514-c2c1-4012-8b19-3263d8f66e33"
     },
     {
       "recipeId": 2,
@@ -3376,7 +3377,7 @@
       "match": "exact",
       "status": "ai-generated-illustrative-local-active",
       "activeOnSite": true,
-      "generatedOn": "2026-12-01",
+      "generatedOn": "2026-11-29",
       "stagedFilename": "recipe_002.webp",
       "note": "Illustrative AI-generated image of coarse green-pea matar nimona with tofu cubes and soy granules; not a photograph of an actual cooked batch.",
       "imageUrl": "/assets/images/recipes/002.webp",
@@ -3385,7 +3386,8 @@
       "format": "webp",
       "fileBytes": 7212,
       "sha256": "ba908a5fee88cbcfbe5bd95fee8597f035f2bb1b361ff3c3e124c66500fca46a",
-      "generatedBy": "OpenAI image generation"
+      "generatedBy": "OpenAI image generation",
+      "generationId": "8107782e-f08d-4b40-afa6-8c9b48ce0d53"
     }
   ]
 }

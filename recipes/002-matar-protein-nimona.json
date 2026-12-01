@@ -78,7 +78,7 @@
   "imageStatus": "ai-generated-local-active",
   "imageGeneration": {
     "status": "ai-generated-illustrative",
-    "generatedOn": "2026-12-01",
+    "generatedOn": "2026-11-29",
     "generatedBy": "OpenAI image generation",
     "repositoryPath": "assets/images/recipes/002.webp",
     "format": "webp",
@@ -87,7 +87,8 @@
     "bytes": 7212,
     "sha256": "ba908a5fee88cbcfbe5bd95fee8597f035f2bb1b361ff3c3e124c66500fca46a",
     "note": "Illustrative AI-generated image of coarse green-pea matar nimona with tofu cubes and soy granules; not a photograph of an actual cooked batch.",
-    "validation": "WebP decoded successfully; dimensions and SHA-256 verified; committed as a local repository asset."
+    "validation": "WebP decoded successfully; dimensions and SHA-256 verified; committed as a local repository asset.",
+    "generationId": "8107782e-f08d-4b40-afa6-8c9b48ce0d53"
   },
   "imagePath": "/assets/images/recipes/002.webp"
 }

@@ -70,7 +70,7 @@
   "imageStatus": "ai-generated-local-active",
   "imageGeneration": {
     "status": "ai-generated-illustrative",
-    "generatedOn": "2026-12-01",
+    "generatedOn": "2026-11-29",
     "generatedBy": "OpenAI image generation",
     "repositoryPath": "assets/images/recipes/001.webp",
     "format": "webp",
@@ -79,7 +79,8 @@
     "bytes": 8046,
     "sha256": "a42cc1bef2c6c0ac0c940bd4fe612c1a819d1e13e654c19d28c0e5a85a8ceb52",
     "note": "Illustrative AI-generated image of North Indian arbi pieces with tofu-soy crumble and greens; not a photograph of an actual cooked batch.",
-    "validation": "WebP decoded successfully; dimensions and SHA-256 verified; committed as a local repository asset."
+    "validation": "WebP decoded successfully; dimensions and SHA-256 verified; committed as a local repository asset.",
+    "generationId": "839a6514-c2c1-4012-8b19-3263d8f66e33"
   },
   "imagePath": "/assets/images/recipes/001.webp"
 }

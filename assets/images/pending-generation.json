@@ -7,23 +7,25 @@
       "recipeId": 1,
       "recipeName": "Arbi Masala with Soy-Tofu Crumble",
       "stagedFilename": "recipe_001.webp",
-      "generatedOn": "2026-12-01",
+      "generatedOn": "2026-11-29",
       "status": "committed-and-active",
       "validation": "WebP decoded successfully; 320x240; 8046 bytes; SHA-256 a42cc1bef2c6c0ac0c940bd4fe612c1a819d1e13e654c19d28c0e5a85a8ceb52; committed and referenced by the recipe JSON and image map.",
       "repositoryPath": "assets/images/recipes/001.webp",
       "sha256": "a42cc1bef2c6c0ac0c940bd4fe612c1a819d1e13e654c19d28c0e5a85a8ceb52",
-      "bytes": 8046
+      "bytes": 8046,
+      "generationId": "839a6514-c2c1-4012-8b19-3263d8f66e33"
     },
     {
       "recipeId": 2,
       "recipeName": "UP Matar Nimona with Tofu and Soy",
       "stagedFilename": "recipe_002.webp",
-      "generatedOn": "2026-12-01",
+      "generatedOn": "2026-11-29",
       "status": "committed-and-active",
       "validation": "WebP decoded successfully; 320x213; 7212 bytes; SHA-256 ba908a5fee88cbcfbe5bd95fee8597f035f2bb1b361ff3c3e124c66500fca46a; committed and referenced by the recipe JSON and image map.",
       "repositoryPath": "assets/images/recipes/002.webp",
       "sha256": "ba908a5fee88cbcfbe5bd95fee8597f035f2bb1b361ff3c3e124c66500fca46a",
-      "bytes": 7212
+      "bytes": 7212,
+      "generationId": "8107782e-f08d-4b40-afa6-8c9b48ce0d53"
     },
     {
       "recipeId": 3,
