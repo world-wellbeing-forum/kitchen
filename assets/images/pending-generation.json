@@ -9,10 +9,10 @@
       "stagedFilename": "recipe_001.webp",
       "generatedOn": "2026-12-01",
       "status": "committed-and-active",
-      "validation": "WebP decoded successfully; 420x315; 25250 bytes; SHA-256 74ca504a229616168bb095856f894824a56dce1df99c9b722dbc6736e4071cb2; committed and referenced by the recipe JSON and image map.",
+      "validation": "WebP decoded successfully; 320x240; 8046 bytes; SHA-256 a42cc1bef2c6c0ac0c940bd4fe612c1a819d1e13e654c19d28c0e5a85a8ceb52; committed and referenced by the recipe JSON and image map.",
       "repositoryPath": "assets/images/recipes/001.webp",
-      "sha256": "74ca504a229616168bb095856f894824a56dce1df99c9b722dbc6736e4071cb2",
-      "bytes": 25250
+      "sha256": "a42cc1bef2c6c0ac0c940bd4fe612c1a819d1e13e654c19d28c0e5a85a8ceb52",
+      "bytes": 8046
     },
     {
       "recipeId": 2,
@@ -20,10 +20,10 @@
       "stagedFilename": "recipe_002.webp",
       "generatedOn": "2026-12-01",
       "status": "committed-and-active",
-      "validation": "WebP decoded successfully; 360x240; 16580 bytes; SHA-256 5ca4bfd29611ec163e43f966f60b2e16497a122b50970f6ae84d44da6324d9a0; committed and referenced by the recipe JSON and image map.",
+      "validation": "WebP decoded successfully; 320x213; 7212 bytes; SHA-256 ba908a5fee88cbcfbe5bd95fee8597f035f2bb1b361ff3c3e124c66500fca46a; committed and referenced by the recipe JSON and image map.",
       "repositoryPath": "assets/images/recipes/002.webp",
-      "sha256": "5ca4bfd29611ec163e43f966f60b2e16497a122b50970f6ae84d44da6324d9a0",
-      "bytes": 16580
+      "sha256": "ba908a5fee88cbcfbe5bd95fee8597f035f2bb1b361ff3c3e124c66500fca46a",
+      "bytes": 7212
     },
     {
       "recipeId": 3,

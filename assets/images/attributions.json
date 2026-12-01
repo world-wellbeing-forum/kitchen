@@ -3359,11 +3359,11 @@
       "stagedFilename": "recipe_001.webp",
       "note": "Illustrative AI-generated image of North Indian arbi pieces with tofu-soy crumble and greens; not a photograph of an actual cooked batch.",
       "imageUrl": "/assets/images/recipes/001.webp",
-      "width": 420,
-      "height": 315,
+      "width": 320,
+      "height": 240,
       "format": "webp",
-      "fileBytes": 25250,
-      "sha256": "74ca504a229616168bb095856f894824a56dce1df99c9b722dbc6736e4071cb2",
+      "fileBytes": 8046,
+      "sha256": "a42cc1bef2c6c0ac0c940bd4fe612c1a819d1e13e654c19d28c0e5a85a8ceb52",
       "generatedBy": "OpenAI image generation"
     },
     {
@@ -3380,11 +3380,11 @@
       "stagedFilename": "recipe_002.webp",
       "note": "Illustrative AI-generated image of coarse green-pea matar nimona with tofu cubes and soy granules; not a photograph of an actual cooked batch.",
       "imageUrl": "/assets/images/recipes/002.webp",
-      "width": 360,
-      "height": 240,
+      "width": 320,
+      "height": 213,
       "format": "webp",
-      "fileBytes": 16580,
-      "sha256": "5ca4bfd29611ec163e43f966f60b2e16497a122b50970f6ae84d44da6324d9a0",
+      "fileBytes": 7212,
+      "sha256": "ba908a5fee88cbcfbe5bd95fee8597f035f2bb1b361ff3c3e124c66500fca46a",
       "generatedBy": "OpenAI image generation"
     }
   ]
