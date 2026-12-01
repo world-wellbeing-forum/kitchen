@@ -1544,6 +1544,29 @@
         }
       ],
       "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "303",
+      "name": "Kachnar Kali with Soya Keema",
+      "inspirationReferences": [
+        {
+          "site": "Nisha Madhulika",
+          "title": "कचनार की कली की सब्जी (Kachnar Kali Recipe)",
+          "url": "https://nishamadhulika.com/368-kachnar-kali-recipe.html",
+          "note": "Reviewed the seasonal unopened-bud preparation: remove thick stalks, wash repeatedly, briefly blanch, then finish with hing, cumin, ginger, green chilli, coriander, amchur and garam masala. The Kitchen adaptation adds rehydrated soy granules for protein and measures the oil; the original seasoning sequence and quantities are not copied.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        },
+        {
+          "site": "Himalayan Wild Food Plants",
+          "title": "Bauhinia variegata (L.) Benth. _ Karyale (करयाले), kachnar (कचनार).",
+          "url": "https://himalayanwildfoodplants.com/2019/03/bauhinia-variegata-_-karyale-%E0%A4%95%E0%A4%B0%E0%A4%AF%E0%A4%BE%E0%A4%B2%E0%A5%87-kachnar-%E0%A4%95%E0%A4%9A%E0%A4%A8%E0%A4%BE%E0%A4%B0/",
+          "note": "Reviewed the edible-use documentation for Bauhinia variegata buds and flowers, plus the regional preparation that boils and drains buds before sautéing them with aromatics and spices. This supports ingredient identification and the brief blanch; the recipe's soy-keema addition is an original adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
     }
   ]
 }
