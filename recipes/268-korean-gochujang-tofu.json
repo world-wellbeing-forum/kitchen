@@ -31,8 +31,26 @@
     "Serve topped with spring onion, with rice on the side if desired."
   ],
   "note": "Gochujang contains some sugar and salt, so keep the quantity to 1 tablespoon for two.",
-  "inspirationReferences": [],
+  "inspirationReferences": [
+    {
+      "site": "Maangchi",
+      "title": "Sweet and crunchy tofu (Dubu-gangjeong: 두부강정)",
+      "url": "https://www.maangchi.com/recipe/dubu-gangjeong",
+      "note": "Reviewed the Korean sweet-spicy gochujang seasoning sauce and tofu coating/crisping approach. The Kitchen version uses a measured pan-sear and brief sauce simmer rather than deep-frying or the source's rice-syrup-heavy glaze.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    },
+    {
+      "site": "Korean Bapsang",
+      "title": "Dubu Jorim (Braised Tofu)",
+      "url": "https://www.koreanbapsang.com/dubu-jorim-korean-braised-tofu/",
+      "note": "Reviewed the home-style method of pan-searing firm tofu, then briefly braising it in an aromatic soy-and-chilli sauce. This informed the stovetop sear-and-simmer structure; gochujang is the Kitchen recipe's own variation.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    }
+  ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "originalDevelopment": true
+  "originalDevelopment": true,
+  "inspirationStatus": "researched-exact-page"
 }
