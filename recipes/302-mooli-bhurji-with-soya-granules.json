@@ -102,8 +102,8 @@
     },
     {
       "publisher": "ICMR-National Institute of Nutrition",
-      "title": "Indian Food Composition Tables 2017",
-      "url": "https://www.nin.res.in/ebooks/IFCT2017_16122024.pdf",
+      "title": "Dietary Guidelines for Indians (2024)",
+      "url": "https://nin.res.in/dietaryguidelines/pdfjs/locale/DGI_2024.pdf",
       "referenceType": "ingredient-nutrition-data",
       "note": "Raw radish leaves (food code C031) and elongated white radish (food code F010) values scaled to 250 g and 350 g respectively."
     },
@@ -145,7 +145,7 @@
     {
       "publisher": "ICMR-National Institute of Nutrition",
       "title": "Dietary Guidelines for Indians (2024)",
-      "url": "https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI24thJune2024fin.pdf",
+      "url": "https://nin.res.in/dietaryguidelines/pdfjs/locale/DGI_2024.pdf",
       "referenceType": "dietary-guidance",
       "note": "Guidance on dietary variety, vegetables and legumes, moderate use of oils and fats, and appropriate food combinations."
     }
