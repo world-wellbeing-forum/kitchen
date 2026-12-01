@@ -30,8 +30,18 @@
     "Top with the tofu and herbs and drizzle with the dressing."
   ],
   "note": "The dressing uses lime and soy rather than sugar, in contrast to the usual nuoc cham.",
-  "inspirationReferences": [],
+  "inspirationReferences": [
+    {
+      "site": "Tinned Tomatoes",
+      "title": "Vietnamese-Style Sesame Tofu Noodle Bowls",
+      "url": "https://www.tinnedtomatoes.com/2022/07/vietnamese-style-sesame-tofu-noodle-bowls.html",
+      "note": "Reviewed the Vietnamese-style noodle-bowl format, crisp tofu, fresh herbs and bright dressing, with vegetables arranged alongside noodles. This informs the bowl structure and fresh-versus-cooked contrast; the Kitchen recipe uses its own lime-soy dressing and omits the source's sesame/nut elements for a nut-free version.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    }
+  ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "originalDevelopment": true
+  "originalDevelopment": true,
+  "inspirationStatus": "researched-exact-page"
 }
