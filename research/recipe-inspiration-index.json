@@ -1008,10 +1008,25 @@
           "note": "Reviewed the chickpea soaking, aromatic onion-tomato base and simmering method. This reference informs chickpea preparation only; a directly relevant roasted-red-pepper chickpea soup page could not be opened and remains pending.",
           "referenceType": "culinary-inspiration",
           "linkCheck": "opened-and-reviewed"
+        },
+        {
+          "site": "Italian Food Forever",
+          "title": "Roasted Red Pepper & Chickpea Soup",
+          "url": "https://italianfoodforever.com/2011/05/roasted-red-pepper-chickpea-soup/",
+          "note": "Reviewed the individual soup recipe's method of roasting and peeling red peppers, simmering them with aromatics and chickpeas, puréeing part of the soup, then returning whole chickpeas for texture. The Kitchen version uses a smaller measured amount of olive oil, omits the source's honey, and keeps the stock vegetable-based.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        },
+        {
+          "site": "Closet Cooking",
+          "title": "Creamy Roasted Red Pepper Chickpea Soup with Tahini and Feta",
+          "url": "https://www.closetcooking.com/creamy-roasted-red-pepper-chickpea-soup-with-tahini-and-feta/",
+          "note": "Reviewed the direct roasted-red-pepper and chickpea soup pairing, paprika-seasoned aromatic base, brief simmer, blending and lemon finish. Tahini and feta are not used in the Kitchen version; its texture comes from blended chickpeas and retained whole chickpeas.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
         }
       ],
-      "inspirationStatus": "partial-pending-specific-technique",
-      "inspirationPendingReason": "A directly relevant individual page for roasting red peppers and combining them with chickpeas in soup could not be verified. Archana's Chickpea Soup and Roasted Red Pepper and Pumpkin Soup pages returned access errors when opened; only the chickpea curry preparation reference is verified."
+      "inspirationStatus": "researched-exact-page"
     },
     {
       "id": "098",
@@ -1039,10 +1054,25 @@
           "note": "Reviewed the North Indian onion-tomato-spice gravy, cauliflower preparation and kasuri methi finish. The page mentions whole roasted Gobi Musallam but does not give its full method; the chickpea-enriched gravy and exact whole-head method remain original and the latter source check is pending.",
           "referenceType": "culinary-inspiration",
           "linkCheck": "opened-and-reviewed"
+        },
+        {
+          "site": "Cook With Manali",
+          "title": "Gobi Musallam (Whole Roasted Cauliflower in White Gravy)",
+          "url": "https://www.cookwithmanali.com/gobi-musallam/",
+          "note": "Reviewed the whole-head Gobi Musallam method: briefly boil the intact cauliflower, coat all sides with a ginger-garlic yogurt marinade, bake until tender, then place the head in a separately prepared spiced gravy and finish briefly covered. The Kitchen adaptation uses soy yogurt and chickpea-enriched tomato-onion gravy rather than the source's dairy, cashew and cream sauce.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        },
+        {
+          "site": "Vegan Richa",
+          "title": "Gobi Musallam – Whole Roasted Cauliflower with Creamy Makhani Sauce. Vegan Glutenfree Recipe",
+          "url": "https://www.veganricha.com/gobi-musallam-whole-roasted-cauliflower/",
+          "note": "Reviewed a vegan whole-cauliflower version for the sequence of blanching the intact head, preparing a separate spiced sauce, then baking and serving the cauliflower whole. The Kitchen version does not use the source's cashews or coconut milk; its chickpea-thickened tomato gravy is a distinct adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
         }
       ],
-      "inspirationStatus": "partial-pending-whole-head-method",
-      "inspirationPendingReason": "The opened Gobi Masala page mentions Gobi Musallam but does not document the full whole-cauliflower parboil/roast method. Archana's individual Traditional Whole Gobi Musallam page was found in search but returned an access error when opened."
+      "inspirationStatus": "researched-exact-page"
     },
     {
       "id": "104",
