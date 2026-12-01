@@ -31,8 +31,26 @@
   ],
   "note": "No added sugar; the grated apple and soy yogurt provide sweetness, protein and moisture.",
   "methodLabel": "Oven method",
-  "inspirationReferences": [],
+  "inspirationReferences": [
+    {
+      "site": "King Arthur Baking",
+      "title": "Apple Cinnamon Baked Oatmeal",
+      "url": "https://www.kingarthurbaking.com/recipes/apple-cinnamon-baked-oatmeal-recipe",
+      "note": "Reviewed the baked-oatmeal structure, apple pieces, cinnamon and make-ahead preparation. The Kitchen version is egg-free and nut-free, uses soy milk, high-protein soy yogurt and flax as its binder, and does not use the source's nuts or butter.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    },
+    {
+      "site": "I Heart Vegetables",
+      "title": "Apple Cinnamon Baked Oatmeal",
+      "url": "https://iheartvegetables.com/apple-cinnamon-baked-oatmeal/",
+      "note": "Reviewed the plant-based baked-oatmeal approach, rolled oats with apple and cinnamon, and batch-preparation/reheating format. The Kitchen version replaces the source's almond milk with soy milk and uses soy yogurt and flax for additional protein and binding.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    }
+  ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "originalDevelopment": true
+  "originalDevelopment": true,
+  "inspirationStatus": "researched-exact-page"
 }
