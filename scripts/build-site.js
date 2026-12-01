@@ -29,7 +29,7 @@ const COLLECTIONS=[
  {slug:'seasonal-greens',title:'Seasonal Regional Vegetables',group:'everyday',range:[301,303],blurb:'Seasonal greens, winter roots and regional flower-bud vegetables inspired by Indian home cooking, adapted with measured oil and added plant protein.',tile:'linear-gradient(135deg,#3d6350,#8ca77a)',glyph:'✿'}
 ];
 const GROUPS={everyday:['Everyday Indian cooking','From the home kitchens of India, rebuilt for steady energy and plenty of plant protein.'],modern:['The modern kitchen','The same flavours, cooked the way many of us cook today: oven, air fryer and microwave.'],beyond:['Beyond the thali','Dishes from elsewhere, and a few sweet things.']};
-for(const r of recipes){const c=COLLECTIONS.find(c=>r.id>=c.range[0]&&r.id<=c.range[1]);r.collection=c;r.slug=slugify(r.name);const im=images[r.id];if(im||r.image){r.photo={...(im||{}),url:r.imagePath||r.image||(im&&im.url)}}}
+for(const r of recipes){const c=COLLECTIONS.find(c=>r.id>=c.range[0]&&r.id<=c.range[1]);r.collection=c;r.slug=slugify(r.name);const im=images[r.id];if(im||r.imagePath||r.image){r.photo={...(im||{}),url:r.imagePath||r.image||(im&&im.url)}}}
 const bySlug={};recipes.forEach(r=>{if(bySlug[r.slug])throw new Error('duplicate slug '+r.slug);bySlug[r.slug]=r});
 COLLECTIONS.forEach(c=>c.items=recipes.filter(r=>r.collection===c));
 
@@ -95,7 +95,8 @@ recipes.forEach((r,i)=>{
   const refs=(r.inspirationReferences||[]).filter(x=>/^https:\/\//.test(x.url));
   const nrefs=(r.nutritionReferences||[]).filter(x=>/^https:\/\//.test(x.url));
   const tastes=tastesOf(r);
-  const photo=r.photo?`<figure style="margin:0"><div class="recipe-photo" style="--tile:${col.tile}"><img src="${esc(thumb(r.photo.url,960))}" alt="${esc(r.name)}" width="960" height="720"></div><figcaption class="credit">${r.photo.match==='similar'?'A similar dish, shown for illustration. ':''}Photo: ${esc(r.photo.creator)} · <a href="${esc(r.photo.licenseUrl||r.photo.page)}" target="_blank" rel="noopener">${esc(r.photo.license)}</a> · <a href="${esc(r.photo.page)}" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>`
+  const photoCaption=r.photo&&r.photo.sourceType==='ai-generated'?'Illustrative AI-generated image; not a photograph of an actual cooked batch.':`${r.photo&&r.photo.match==='similar'?'A similar dish, shown for illustration. ':''}Photo: ${esc(r.photo&&r.photo.creator)} · <a href="${esc((r.photo&&r.photo.licenseUrl)||(r.photo&&r.photo.page))}" target="_blank" rel="noopener">${esc(r.photo&&r.photo.license)}</a> · <a href="${esc(r.photo&&r.photo.page)}" target="_blank" rel="noopener">Wikimedia Commons</a>`;
+  const photo=r.photo?`<figure style="margin:0"><div class="recipe-photo" style="--tile:${col.tile}"><img src="${esc(thumb(r.photo.url,960))}" alt="${esc(r.name)}" width="960" height="720"></div><figcaption class="credit">${photoCaption}</figcaption></figure>`
     :`<div class="recipe-photo" style="--tile:${col.tile}"><span class="glyph" aria-hidden="true">${glyph(r)}</span></div><p class="credit">Dish photograph coming soon.</p>`;
   const body=`<div class="page-head" style="padding-bottom:0"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> › <a href="../../collections/">Collections</a> › <a href="../../collections/${col.slug}/">${esc(col.title)}</a></nav>
 <span class="eyebrow">${esc(col.title)} · ${r.vegan?'Vegan':'Vegetarian'}</span></div></div>

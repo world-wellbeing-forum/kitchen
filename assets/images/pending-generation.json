@@ -1,31 +1,29 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-11-30",
-  "policy": "Only exact single-dish images are published. Candidate images are staged for review; no temporary runner path is treated as a repository asset.",
+  "updatedOn": "2026-12-01",
+  "policy": "Only exact single-dish images are published. AI-generated images are labelled illustrative; reused images require verified creator and licence metadata.",
   "candidates": [
     {
       "recipeId": 1,
       "recipeName": "Arbi Masala with Soy-Tofu Crumble",
       "stagedFilename": "recipe_001.webp",
-      "generationId": "839a6514-c2c1-4012-8b19-3263d8f66e33",
-      "generatedOn": "2026-11-29",
-      "status": "approved-awaiting-repository-upload",
-      "validation": "WebP decoded successfully; 320x240; 12578 bytes; SHA-256 6dde1a385b75027bd13a98996d3d190185fe33513ee419fd08b5f2dd046280c6; unique and valid",
-      "repositoryPath": null,
-      "sha256": "6dde1a385b75027bd13a98996d3d190185fe33513ee419fd08b5f2dd046280c6",
-      "bytes": 12578
+      "generatedOn": "2026-12-01",
+      "status": "committed-and-active",
+      "validation": "WebP decoded successfully; 420x315; 25250 bytes; SHA-256 74ca504a229616168bb095856f894824a56dce1df99c9b722dbc6736e4071cb2; committed and referenced by the recipe JSON and image map.",
+      "repositoryPath": "assets/images/recipes/001.webp",
+      "sha256": "74ca504a229616168bb095856f894824a56dce1df99c9b722dbc6736e4071cb2",
+      "bytes": 25250
     },
     {
       "recipeId": 2,
       "recipeName": "UP Matar Nimona with Tofu and Soy",
       "stagedFilename": "recipe_002.webp",
-      "generationId": "8107782e-f08d-4b40-afa6-8c9b48ce0d53",
-      "generatedOn": "2026-11-29",
-      "status": "approved-awaiting-repository-upload",
-      "validation": "WebP decoded successfully; 320x213; 11400 bytes; SHA-256 4c77b48638c0fe7ceabde81bf10a5fe8fd1e1d226a41db373fe6c534f1406a10; unique and valid",
-      "repositoryPath": null,
-      "sha256": "4c77b48638c0fe7ceabde81bf10a5fe8fd1e1d226a41db373fe6c534f1406a10",
-      "bytes": 11400
+      "generatedOn": "2026-12-01",
+      "status": "committed-and-active",
+      "validation": "WebP decoded successfully; 360x240; 16580 bytes; SHA-256 5ca4bfd29611ec163e43f966f60b2e16497a122b50970f6ae84d44da6324d9a0; committed and referenced by the recipe JSON and image map.",
+      "repositoryPath": "assets/images/recipes/002.webp",
+      "sha256": "5ca4bfd29611ec163e43f966f60b2e16497a122b50970f6ae84d44da6324d9a0",
+      "bytes": 16580
     },
     {
       "recipeId": 3,

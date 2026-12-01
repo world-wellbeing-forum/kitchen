@@ -1,1123 +1,27 @@
 {
-  "10": {
-    "creator": "Neha Sonal",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "1": {
+    "creator": null,
+    "license": "AI-generated illustration (not a third-party licensed photograph)",
+    "licenseUrl": null,
     "localFile": true,
     "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Lauki_and_Chana_Dal_Curry.jpg",
-    "sourceType": "commons",
-    "url": "/assets/images/recipes/010.webp"
+    "page": null,
+    "sourceType": "ai-generated",
+    "url": "/assets/images/recipes/001.webp",
+    "generatedOn": "2026-12-01",
+    "note": "Illustrative AI-generated image of North Indian arbi pieces with tofu-soy crumble and greens; not a photograph of an actual cooked batch."
   },
-  "101": {
-    "creator": "Charvi Kakwani",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Methi_malai_mattar.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Methi_malai_mattar.jpg/960px-Methi_malai_mattar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "102": {
-    "creator": "Vis M",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Jackfruit_curry,_Kerala.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Jackfruit_curry%2C_Kerala.jpg/960px-Jackfruit_curry%2C_Kerala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "105": {
-    "creator": "Jatan1992",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Undhiyu.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Undhiyu.jpg/960px-Undhiyu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "106": {
-    "creator": "PallaviKhale",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Malai_Paneer_Tikka,_PK_007.jpg",
-    "sourceType": "commons",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Malai_Paneer_Tikka%2C_PK_007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
-  },
-  "107": {
-    "creator": "Vegan Feast Catering",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Tofu_Tikka_Masala_with_Brown_Rice_and_Chilies_(4940054389).jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Tofu_Tikka_Masala_with_Brown_Rice_and_Chilies_%284940054389%29.jpg/960px-Tofu_Tikka_Masala_with_Brown_Rice_and_Chilies_%284940054389%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "108": {
-    "creator": "Missmansipants",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Achari_Paneer_with_Methi_Phulka.JPG",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Achari_Paneer_with_Methi_Phulka.JPG/960px-Achari_Paneer_with_Methi_Phulka.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "110": {
-    "creator": "Andy Li",
-    "license": "CC0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Black_pepper_tofu_fried_udon_-_Stir_Fry_by_CK.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Black_pepper_tofu_fried_udon_-_Stir_Fry_by_CK.jpg/960px-Black_pepper_tofu_fried_udon_-_Stir_Fry_by_CK.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "113": {
-    "creator": "Mdsmds0",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Matar-Paneer.JPG",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Matar-Paneer.JPG/960px-Matar-Paneer.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "115": {
-    "creator": "Gpkp",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Paneer_Hariyali_(2026)_02.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Paneer_Hariyali_%282026%29_02.jpg/960px-Paneer_Hariyali_%282026%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "116": {
-    "creator": "Neodymium+Nd",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Salt_and_Pepper_Tofu_1.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Salt_and_Pepper_Tofu_1.jpg/960px-Salt_and_Pepper_Tofu_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "121": {
-    "creator": "Happpikirlo",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Paneer_mushroom_gravy.JPG",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Paneer_mushroom_gravy.JPG/960px-Paneer_mushroom_gravy.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "123": {
-    "creator": "PallaviKhale",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Paneer_Tikka_Shashlik_PK012.jpg",
-    "sourceType": "commons",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Paneer_Tikka_Shashlik_PK012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
-  },
-  "125": {
-    "creator": "Billjones94",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:A_bowl_of_chili_paneer_during_dinner_at_a_household.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/A_bowl_of_chili_paneer_during_dinner_at_a_household.jpg/960px-A_bowl_of_chili_paneer_during_dinner_at_a_household.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "127": {
-    "creator": "Gaurav Dhwaj Khadka",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Moong_Dal_Curry_on_a_Roti.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Moong_Dal_Curry_on_a_Roti.jpg/960px-Moong_Dal_Curry_on_a_Roti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "129": {
-    "creator": "Miansari66",
-    "license": "CC0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Lobia_Curry.JPG",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Lobia_Curry.JPG/960px-Lobia_Curry.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "13": {
-    "creator": "Gaurav Dhwaj Khadka",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "2": {
+    "creator": null,
+    "license": "AI-generated illustration (not a third-party licensed photograph)",
+    "licenseUrl": null,
     "localFile": true,
     "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Chana_Ko_Dal.jpg",
-    "sourceType": "commons",
-    "url": "/assets/images/recipes/013.webp"
-  },
-  "130": {
-    "creator": "Nikitamusaddi",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:DRY_KALA_CHANA_MASALA.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/DRY_KALA_CHANA_MASALA.jpg/960px-DRY_KALA_CHANA_MASALA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "133": {
-    "creator": "Ishanya 1507",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:*Misal_Pav*.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/%2AMisal_Pav%2A.jpg/960px-%2AMisal_Pav%2A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "134": {
-    "creator": "Gabriel Fredrick Sindahnai",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Adzuki_beans_with_Lima_beans.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Adzuki_beans_with_Lima_beans.jpg/960px-Adzuki_beans_with_Lima_beans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "14": {
-    "creator": "JIP",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": true,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Chakra_Palak_Tofu.jpg",
-    "sourceType": "commons",
-    "url": "/assets/images/recipes/014.webp"
-  },
-  "142": {
-    "creator": "Raseswari",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Gourd_rajma_curry_with_coconut.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Gourd_rajma_curry_with_coconut.jpg/960px-Gourd_rajma_curry_with_coconut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "143": {
-    "creator": "Gaurav Dhwaj Khadka",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Roti_with_Chana_Dal.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Roti_with_Chana_Dal.jpg/960px-Roti_with_Chana_Dal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "145": {
-    "creator": "Miansari66",
-    "license": "CC0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Falafel_1.JPG",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Falafel_1.JPG/960px-Falafel_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "147": {
-    "creator": "Medhi jyoti",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Kodo_millet_khichdi.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Kodo_millet_khichdi.jpg/960px-Kodo_millet_khichdi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "148": {
-    "creator": "Miansari66",
-    "license": "CC0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Mattar_Pulao_(Peas_Pullao).JPG",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Mattar_Pulao_%28Peas_Pullao%29.JPG/960px-Mattar_Pulao_%28Peas_Pullao%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "15": {
-    "creator": "Darekarpmanali",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Dal_rice_with_dum_aloo_and_raw_salad.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Dal_rice_with_dum_aloo_and_raw_salad.jpg/960px-Dal_rice_with_dum_aloo_and_raw_salad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "150": {
-    "creator": "Ganesh Gore",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Lemon_Rice_in_Kerala.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Lemon_Rice_in_Kerala.jpg/960px-Lemon_Rice_in_Kerala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "151": {
-    "creator": "CityMama --Stefania Pomponi Butler",
-    "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Lemon_Barley_Pilaf.jpg",
-    "sourceType": "commons",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Lemon_Barley_Pilaf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
-  },
-  "153": {
-    "creator": "Suyash Dwivedi",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Curd_rice_in_ICH_Bhopal.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Curd_rice_in_ICH_Bhopal.jpg/960px-Curd_rice_in_ICH_Bhopal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "154": {
-    "creator": "Phadke09",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Vegetable_Biryani_IMG_001.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Vegetable_Biryani_IMG_001.jpg/960px-Vegetable_Biryani_IMG_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "16": {
-    "creator": "Sanchak 2k15",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Bari_Aloo_Pastu.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Bari_Aloo_Pastu.jpg/960px-Bari_Aloo_Pastu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "161": {
-    "creator": "Rooey202",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Orzo_Lentil_Pilaf_with_Feta.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Orzo_Lentil_Pilaf_with_Feta.jpg/960px-Orzo_Lentil_Pilaf_with_Feta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "162": {
-    "creator": "Nundhaa",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Milagu-Pepper_Thinai-Foxtail_Millet_Pongal_with_Coconut_Chutney.JPG",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Milagu-Pepper_Thinai-Foxtail_Millet_Pongal_with_Coconut_Chutney.JPG/960px-Milagu-Pepper_Thinai-Foxtail_Millet_Pongal_with_Coconut_Chutney.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "163": {
-    "creator": "Alpha",
-    "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Spicy_Vegetable_Stew_with_Couscous_at_Moroccan_Soup_Bar.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Spicy_Vegetable_Stew_with_Couscous_at_Moroccan_Soup_Bar.jpg/960px-Spicy_Vegetable_Stew_with_Couscous_at_Moroccan_Soup_Bar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "164": {
-    "creator": "Maharana7573",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Tomato_bath_1.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Tomato_bath_1.jpg/960px-Tomato_bath_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "166": {
-    "creator": "Vegan Feast Catering",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Autumn_Chickpea_Salad_(3986173540).jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Autumn_Chickpea_Salad_%283986173540%29.jpg/960px-Autumn_Chickpea_Salad_%283986173540%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "167": {
-    "creator": "Ella Olsson from Stockholm, Sweden",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Sweet_potato_fries_bowl_(44260849040).jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Sweet_potato_fries_bowl_%2844260849040%29.jpg/960px-Sweet_potato_fries_bowl_%2844260849040%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "169": {
-    "creator": "Joey Doll",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Lentil_salad_(29308018298).jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Lentil_salad_%2829308018298%29.jpg/960px-Lentil_salad_%2829308018298%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "170": {
-    "creator": "Jerry Pank",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Flageolet_bean_salad_recipe_veg.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Flageolet_bean_salad_recipe_veg.jpg/960px-Flageolet_bean_salad_recipe_veg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "171": {
-    "creator": "Miansari66",
-    "license": "CC0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Kachumber_Salad.JPG",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Kachumber_Salad.JPG/960px-Kachumber_Salad.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "172": {
-    "creator": "PrathikRamesh11",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Pan-Grilled_Paneer_Tikka.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Pan-Grilled_Paneer_Tikka.jpg/960px-Pan-Grilled_Paneer_Tikka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "173": {
-    "creator": "habitatgirl",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Edamame_bowl_by_habitatgirl.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Edamame_bowl_by_habitatgirl.jpg/960px-Edamame_bowl_by_habitatgirl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "174": {
-    "creator": "KoyeliC",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Roasted_Cauliflower_in_Indian_style.JPG",
-    "sourceType": "commons",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Roasted_Cauliflower_in_Indian_style.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
-  },
-  "175": {
-    "creator": "Abhijit Patil",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Sprouted_Moong_Salad.JPG",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Sprouted_Moong_Salad.JPG/960px-Sprouted_Moong_Salad.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "176": {
-    "creator": "Sharon Chen",
-    "license": "CC BY 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Warm_Black_Bean_Salad_with_Kale_and_Tomatoes.jpg",
-    "sourceType": "commons",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Warm_Black_Bean_Salad_with_Kale_and_Tomatoes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
-  },
-  "177": {
-    "creator": "Lablascovegmenu from London",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Barley_salad_-_Ensalada_de_cebada_-_Amanida_de_civada_(6797650378).jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Barley_salad_-_Ensalada_de_cebada_-_Amanida_de_civada_%286797650378%29.jpg/960px-Barley_salad_-_Ensalada_de_cebada_-_Amanida_de_civada_%286797650378%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "178": {
-    "creator": "Vancouver Bites! from Vancouver, Canada",
-    "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Strawberry_Spinach_Salad_(5000511898).jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Strawberry_Spinach_Salad_%285000511898%29.jpg/960px-Strawberry_Spinach_Salad_%285000511898%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "18": {
-    "creator": "Sahil tiwarie",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Daal_baati_and_gatte_ki_sabji.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Daal_baati_and_gatte_ki_sabji.jpg/960px-Daal_baati_and_gatte_ki_sabji.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "181": {
-    "creator": "gran",
-    "license": "CC BY 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:White_bean_mediterranean_salad.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/White_bean_mediterranean_salad.jpg/960px-White_bean_mediterranean_salad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "184": {
-    "creator": "Andy Li",
-    "license": "CC0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Tasty_Buddha_Bowl_with_Falafel_-_Dyke_Road_Park_Cafe_2025-05-09.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Tasty_Buddha_Bowl_with_Falafel_-_Dyke_Road_Park_Cafe_2025-05-09.jpg/960px-Tasty_Buddha_Bowl_with_Falafel_-_Dyke_Road_Park_Cafe_2025-05-09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "185": {
-    "creator": "Unknown (see file page)",
-    "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Bowl%27o%27Coleslaw_modified.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Bowl%27o%27Coleslaw_modified.jpg/960px-Bowl%27o%27Coleslaw_modified.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "187": {
-    "creator": "Kanikatwl",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Hara_bhara_kabab-.JPG",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Hara_bhara_kabab-.JPG/960px-Hara_bhara_kabab-.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "188": {
-    "creator": "Sonia Goyal Jaipur",
-    "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Moong_Dal_Kachori_Recipe_From_Indian_Cuisine_By_Sonia_Goyal.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Moong_Dal_Kachori_Recipe_From_Indian_Cuisine_By_Sonia_Goyal.jpg/960px-Moong_Dal_Kachori_Recipe_From_Indian_Cuisine_By_Sonia_Goyal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "190": {
-    "creator": "Gpkp",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Chana_chaat,_Bengaluru_(2026).jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Chana_chaat%2C_Bengaluru_%282026%29.jpg/960px-Chana_chaat%2C_Bengaluru_%282026%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "191": {
-    "creator": "Gitika Gayan",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Aloo_Tikki_-_Homemade_-_Assam_-_DSC_002.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Aloo_Tikki_-_Homemade_-_Assam_-_DSC_002.jpg/960px-Aloo_Tikki_-_Homemade_-_Assam_-_DSC_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "194": {
-    "creator": "Fumikas Sagisavas",
-    "license": "CC0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Roasted_chickpeas.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Roasted_chickpeas.jpg/960px-Roasted_chickpeas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "195": {
-    "creator": "Shaili Sharma",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Cheesy_Corn_Chaat_a_5_minute_recipe_-_Gujarat_-_SHAILI_012.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Cheesy_Corn_Chaat_a_5_minute_recipe_-_Gujarat_-_SHAILI_012.jpg/960px-Cheesy_Corn_Chaat_a_5_minute_recipe_-_Gujarat_-_SHAILI_012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "197": {
-    "creator": "Gaurav Dhwaj Khadka",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Samosa_4.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Samosa_4.jpg/960px-Samosa_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "199": {
-    "creator": "Sreevnit14",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Dahi_Vada_and_Papdi_Chaat.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Dahi_Vada_and_Papdi_Chaat.jpg/960px-Dahi_Vada_and_Papdi_Chaat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "20": {
-    "creator": "Gannu03",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Chole_Bhature_6.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Chole_Bhature_6.jpg/960px-Chole_Bhature_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "201": {
-    "creator": "Thamizhpparithi Maari",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:A_Traditional_Tamil_Snack_Murukku.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/A_Traditional_Tamil_Snack_Murukku.jpg/960px-A_Traditional_Tamil_Snack_Murukku.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "203": {
-    "creator": "Amanwiki308",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Kathi_Roll.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Kathi_Roll.jpg/960px-Kathi_Roll.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "204": {
-    "creator": "Dollyastha",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Idli_fry.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Idli_fry.jpg/960px-Idli_fry.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "206": {
-    "creator": "Karen and Brad Emerson",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Eggplant_parmesan_(3849722245).jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Eggplant_parmesan_%283849722245%29.jpg/960px-Eggplant_parmesan_%283849722245%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "207": {
-    "creator": "Chris Light",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Vegetable_Lasagna_10-07_to_22_439.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Vegetable_Lasagna_10-07_to_22_439.jpg/960px-Vegetable_Lasagna_10-07_to_22_439.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "208": {
-    "creator": "Karen and Brad Emerson",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Cannelloni_(8378027319).jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Cannelloni_%288378027319%29.jpg/960px-Cannelloni_%288378027319%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "21": {
-    "creator": "Gaurav Nemade",
-    "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "localFile": true,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Rajma_Masala_(32081557778).jpg",
-    "sourceType": "commons",
-    "url": "/assets/images/recipes/021.webp"
-  },
-  "213": {
-    "creator": "Jeremy Segrott from Cardiff, Wales, UK",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Vegetable_moussaka_(27938572142).jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Vegetable_moussaka_%2827938572142%29.jpg/960px-Vegetable_moussaka_%2827938572142%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "214": {
-    "creator": "Biswarup Ganguly",
-    "license": "CC BY 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Paneer_Kofta_Curry_-_Kolkata_2011-09-20_5425.JPG",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Paneer_Kofta_Curry_-_Kolkata_2011-09-20_5425.JPG/960px-Paneer_Kofta_Curry_-_Kolkata_2011-09-20_5425.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "216": {
-    "creator": "Ula Zarosa",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Red_pepper_stuffed_with_lentils_with_rice_an_veggies_(36387949363).jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Red_pepper_stuffed_with_lentils_with_rice_an_veggies_%2836387949363%29.jpg/960px-Red_pepper_stuffed_with_lentils_with_rice_an_veggies_%2836387949363%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "221": {
-    "creator": "Karen and Brad Emerson",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Veggie_pasta_bake_(4024207966).jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Veggie_pasta_bake_%284024207966%29.jpg/960px-Veggie_pasta_bake_%284024207966%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "222": {
-    "creator": "o.tacke",
-    "license": "CC0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Pumpkin_risotto.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Pumpkin_risotto.jpg/960px-Pumpkin_risotto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "224": {
-    "creator": "Craversbooty",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Paneer_tikka_.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Paneer_tikka_.jpg/960px-Paneer_tikka_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "225": {
-    "creator": "Shixart1985",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Savory_vegetable_casserole_layered_with_carrots,_peas,_and_creamy_topping_served_in_a_glass_dish_on_a_wooden_table.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Savory_vegetable_casserole_layered_with_carrots%2C_peas%2C_and_creamy_topping_served_in_a_glass_dish_on_a_wooden_table.jpg/960px-Savory_vegetable_casserole_layered_with_carrots%2C_peas%2C_and_creamy_topping_served_in_a_glass_dish_on_a_wooden_table.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "226": {
-    "creator": "Alvinjesusyouth",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Gobi_65_(cauliflower_fry).jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Gobi_65_%28cauliflower_fry%29.jpg/960px-Gobi_65_%28cauliflower_fry%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "227": {
-    "creator": "KoyeliC",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Paneer-Cheese_Fingers.JPG",
-    "sourceType": "commons",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Paneer-Cheese_Fingers.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
-  },
-  "228": {
-    "creator": "Andy Li",
-    "license": "CC0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Crispy_Tofu_-_Stir_Fry_by_CK_2025-04-06.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Crispy_Tofu_-_Stir_Fry_by_CK_2025-04-06.jpg/960px-Crispy_Tofu_-_Stir_Fry_by_CK_2025-04-06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "229": {
-    "creator": "Andy Li",
-    "license": "CC0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Stuffed_Portobello_Mushroom_-_Food_for_Friends_2026-03-09.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Stuffed_Portobello_Mushroom_-_Food_for_Friends_2026-03-09.jpg/960px-Stuffed_Portobello_Mushroom_-_Food_for_Friends_2026-03-09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "233": {
-    "creator": "Karen and Brad Emerson",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Sesame-roasted_sweet_potato_wedges_with_Brocolli_(3257806891).jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Sesame-roasted_sweet_potato_wedges_with_Brocolli_%283257806891%29.jpg/960px-Sesame-roasted_sweet_potato_wedges_with_Brocolli_%283257806891%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "235": {
-    "creator": "A Healthier Michigan from Detroit, United States",
-    "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Baked_Zucchini_Fries_(36335607325).jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Baked_Zucchini_Fries_%2836335607325%29.jpg/960px-Baked_Zucchini_Fries_%2836335607325%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "238": {
-    "creator": "Ntarch",
-    "license": "CC0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Vegetable_Cutlet_From_India.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Vegetable_Cutlet_From_India.jpg/960px-Vegetable_Cutlet_From_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "24": {
-    "creator": "Deepanshu Srivastava",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Aalu-Kachalu_-_Home_-_Uttar_Pradesh.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Aalu-Kachalu_-_Home_-_Uttar_Pradesh.jpg/960px-Aalu-Kachalu_-_Home_-_Uttar_Pradesh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "243": {
-    "creator": "Vrinda Arora",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Paneer_Pakoras.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Paneer_Pakoras.jpg/960px-Paneer_Pakoras.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "245": {
-    "creator": "Joey Doll",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Broccoli_millet_croquettes_(42460432794).jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Broccoli_millet_croquettes_%2842460432794%29.jpg/960px-Broccoli_millet_croquettes_%2842460432794%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "247": {
-    "creator": "Jagisnowjughead",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:VEGETABLE_PULAO_~_An_Indian_cuisine_made_from_fried_rice_mixed_with_fried_vegetables.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/VEGETABLE_PULAO_~_An_Indian_cuisine_made_from_fried_rice_mixed_with_fried_vegetables.jpg/960px-VEGETABLE_PULAO_~_An_Indian_cuisine_made_from_fried_rice_mixed_with_fried_vegetables.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "249": {
-    "creator": "Miansari66",
-    "license": "CC0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Kali_Masoor_Ki_Dal_Ka_Salan.JPG",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Kali_Masoor_Ki_Dal_Ka_Salan.JPG/960px-Kali_Masoor_Ki_Dal_Ka_Salan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "252": {
-    "creator": "Intodustin",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Upma_South_India.JPG",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Upma_South_India.JPG/960px-Upma_South_India.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "253": {
-    "creator": "Minja Klarić",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Pumpkin_soup_with_seeds_and_croutons_in_Bosnia_and_Herzegovina-bs.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Pumpkin_soup_with_seeds_and_croutons_in_Bosnia_and_Herzegovina-bs.jpg/960px-Pumpkin_soup_with_seeds_and_croutons_in_Bosnia_and_Herzegovina-bs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "254": {
-    "creator": "Gaurav Dhwaj Khadka",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Chickpea_Curry.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Chickpea_Curry.jpg/960px-Chickpea_Curry.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "255": {
-    "creator": "Ella Olsson from Stockholm, Sweden",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Vegan_Quinoa_Bowl_(44040185371).jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Vegan_Quinoa_Bowl_%2844040185371%29.jpg/960px-Vegan_Quinoa_Bowl_%2844040185371%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "258": {
-    "creator": "Status 401",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Homemade_Paneer_Bhurji_cooked_in_pan_India.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Homemade_Paneer_Bhurji_cooked_in_pan_India.jpg/960px-Homemade_Paneer_Bhurji_cooked_in_pan_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "261": {
-    "creator": "Upendra Kanda",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Tomato_Rice_up-close_(1862224148).jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Tomato_Rice_up-close_%281862224148%29.jpg/960px-Tomato_Rice_up-close_%281862224148%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "262": {
-    "creator": "Tiia Monto",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Millet_porridge.png",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Millet_porridge.png/960px-Millet_porridge.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "27": {
-    "creator": "Kamalsahansi",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Chilla_besan.JPG",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Chilla_besan.JPG/960px-Chilla_besan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "271": {
-    "creator": "Jennifer from Vancouver, Canada",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Vegetables_and_Black_Bean_Tacos_(7212559656).jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Vegetables_and_Black_Bean_Tacos_%287212559656%29.jpg/960px-Vegetables_and_Black_Bean_Tacos_%287212559656%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "272": {
-    "creator": "Turajski",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Vegetable_Tagine.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Vegetable_Tagine.jpg/960px-Vegetable_Tagine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "274": {
-    "creator": "tomatoes and friends",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Vegan_Vietnamese_Rice_Noodle_Salad_with_Tofu_(7242352372).jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Vegan_Vietnamese_Rice_Noodle_Salad_with_Tofu_%287242352372%29.jpg/960px-Vegan_Vietnamese_Rice_Noodle_Salad_with_Tofu_%287242352372%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "275": {
-    "creator": "Daderot",
-    "license": "CC0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Baba_ghannouj,_mujadara,_hoummos,_and_tabbouleh_-_Cambridge,_MA.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Baba_ghannouj%2C_mujadara%2C_hoummos%2C_and_tabbouleh_-_Cambridge%2C_MA.jpg/960px-Baba_ghannouj%2C_mujadara%2C_hoummos%2C_and_tabbouleh_-_Cambridge%2C_MA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "276": {
-    "creator": "Oksana Makarenko (UA-Lora)",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Crimean_Tatar_Imam_bayildi.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Crimean_Tatar_Imam_bayildi.jpg/960px-Crimean_Tatar_Imam_bayildi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "278": {
-    "creator": "Marcus Guimarães",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Ratatouille.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Ratatouille.jpg/960px-Ratatouille.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "28": {
-    "creator": "vrk1219",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Oats_Upma...yummy.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Oats_Upma...yummy.jpg/960px-Oats_Upma...yummy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "281": {
-    "creator": "Gaurav Dhwaj Khadka",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Vegetable_Thukpa.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Vegetable_Thukpa.jpg/960px-Vegetable_Thukpa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "283": {
-    "creator": "EvanProdromou",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Bowl_of_falafel.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Bowl_of_falafel.jpg/960px-Bowl_of_falafel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "285": {
-    "creator": "https://www.flickr.com/photos/67276179@N08/",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Callaloo.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Callaloo.jpg/960px-Callaloo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "288": {
-    "creator": "Katie Munoz from New York City, United States of America",
-    "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Berry_Frozen_Yogurt_(4723048814).jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Berry_Frozen_Yogurt_%284723048814%29.jpg/960px-Berry_Frozen_Yogurt_%284723048814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "289": {
-    "creator": "Gogerr",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Chia_Seed_Pudding_in_a_cup.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Chia_Seed_Pudding_in_a_cup.jpg/960px-Chia_Seed_Pudding_in_a_cup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "29": {
-    "creator": "Mrsagar105",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Poha_with_tomato_sause.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Poha_with_tomato_sause.jpg/960px-Poha_with_tomato_sause.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "292": {
-    "creator": "Vee Satayamas from Bangkok, Thailand",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Mango_with_yogurt_(42753192754).jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Mango_with_yogurt_%2842753192754%29.jpg/960px-Mango_with_yogurt_%2842753192754%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "293": {
-    "creator": "Prerna Jaddwani",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Gajjar_ka_halwa_(carrot_halwa).JPG",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Gajjar_ka_halwa_%28carrot_halwa%29.JPG/960px-Gajjar_ka_halwa_%28carrot_halwa%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "294": {
-    "creator": "Medhi jyoti",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Foxtail_millet_kheer.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Foxtail_millet_kheer.jpg/960px-Foxtail_millet_kheer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "297": {
-    "creator": "Vegan Feast Catering",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Vegan_Pumpkin_Custard_(4321565358).jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Vegan_Pumpkin_Custard_%284321565358%29.jpg/960px-Vegan_Pumpkin_Custard_%284321565358%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    "page": null,
+    "sourceType": "ai-generated",
+    "url": "/assets/images/recipes/002.webp",
+    "generatedOn": "2026-12-01",
+    "note": "Illustrative AI-generated image of coarse green-pea matar nimona with tofu cubes and soy granules; not a photograph of an actual cooked batch."
   },
   "3": {
     "creator": "Fatimahope",
@@ -1129,6 +33,166 @@
     "sourceType": "commons",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Aloo_Methi_Bhaji.jpg/960px-Aloo_Methi_Bhaji.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
+  "4": {
+    "creator": "やましこ",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Aloo_Gobi_Matar_(49653225183).jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Aloo_Gobi_Matar_%2849653225183%29.jpg/960px-Aloo_Gobi_Matar_%2849653225183%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "5": {
+    "creator": "Sapanabehl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Kathal_ki_sabzi.jpg",
+    "sourceType": "commons",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Kathal_ki_sabzi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "6": {
+    "creator": "Mdsmds0",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": true,
+    "match": "similar",
+    "page": "https://commons.wikimedia.org/wiki/File:Pumpkin_Curry_(Kaddu_Ki_Sabzi).JPG",
+    "sourceType": "commons",
+    "url": "/assets/images/recipes/006.webp"
+  },
+  "7": {
+    "creator": "Zeel Patel",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Baingan_Ka_Bharta.JPG",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Baingan_Ka_Bharta.JPG/960px-Baingan_Ka_Bharta.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "10": {
+    "creator": "Neha Sonal",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": true,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Lauki_and_Chana_Dal_Curry.jpg",
+    "sourceType": "commons",
+    "url": "/assets/images/recipes/010.webp"
+  },
+  "13": {
+    "creator": "Gaurav Dhwaj Khadka",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": true,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Chana_Ko_Dal.jpg",
+    "sourceType": "commons",
+    "url": "/assets/images/recipes/013.webp"
+  },
+  "14": {
+    "creator": "JIP",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": true,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Chakra_Palak_Tofu.jpg",
+    "sourceType": "commons",
+    "url": "/assets/images/recipes/014.webp"
+  },
+  "15": {
+    "creator": "Darekarpmanali",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Dal_rice_with_dum_aloo_and_raw_salad.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Dal_rice_with_dum_aloo_and_raw_salad.jpg/960px-Dal_rice_with_dum_aloo_and_raw_salad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "16": {
+    "creator": "Sanchak 2k15",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Bari_Aloo_Pastu.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Bari_Aloo_Pastu.jpg/960px-Bari_Aloo_Pastu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "18": {
+    "creator": "Sahil tiwarie",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Daal_baati_and_gatte_ki_sabji.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Daal_baati_and_gatte_ki_sabji.jpg/960px-Daal_baati_and_gatte_ki_sabji.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "20": {
+    "creator": "Gannu03",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Chole_Bhature_6.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Chole_Bhature_6.jpg/960px-Chole_Bhature_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "21": {
+    "creator": "Gaurav Nemade",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "localFile": true,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Rajma_Masala_(32081557778).jpg",
+    "sourceType": "commons",
+    "url": "/assets/images/recipes/021.webp"
+  },
+  "24": {
+    "creator": "Deepanshu Srivastava",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Aalu-Kachalu_-_Home_-_Uttar_Pradesh.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Aalu-Kachalu_-_Home_-_Uttar_Pradesh.jpg/960px-Aalu-Kachalu_-_Home_-_Uttar_Pradesh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "27": {
+    "creator": "Kamalsahansi",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Chilla_besan.JPG",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Chilla_besan.JPG/960px-Chilla_besan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "28": {
+    "creator": "vrk1219",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Oats_Upma...yummy.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Oats_Upma...yummy.jpg/960px-Oats_Upma...yummy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "29": {
+    "creator": "Mrsagar105",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Poha_with_tomato_sause.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Poha_with_tomato_sause.jpg/960px-Poha_with_tomato_sause.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
   "30": {
     "creator": "Pradeep717",
     "license": "CC BY-SA 4.0",
@@ -1138,16 +202,6 @@
     "page": "https://commons.wikimedia.org/wiki/File:Ragi_Dosa_Mumbai.jpg",
     "sourceType": "commons",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Ragi_Dosa_Mumbai.jpg/960px-Ragi_Dosa_Mumbai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "300": {
-    "creator": "Anjuy17",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Gujiya_anju.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Gujiya_anju.jpg/960px-Gujiya_anju.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   "32": {
     "creator": "VIRENDRA SINGH",
@@ -1188,16 +242,6 @@
     "page": "https://commons.wikimedia.org/wiki/File:Homemade_masala_oats_India.jpg",
     "sourceType": "commons",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Homemade_masala_oats_India.jpg/960px-Homemade_masala_oats_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "4": {
-    "creator": "やましこ",
-    "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Aloo_Gobi_Matar_(49653225183).jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Aloo_Gobi_Matar_%2849653225183%29.jpg/960px-Aloo_Gobi_Matar_%2849653225183%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   "41": {
     "creator": "Maharana7573",
@@ -1258,16 +302,6 @@
     "page": "https://commons.wikimedia.org/wiki/File:Salad_with_Chana,_Cucumber,_Pomegranate_-_home_made-Chennai,_Tamil_Nadu-0206.jpg",
     "sourceType": "commons",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Salad_with_Chana%2C_Cucumber%2C_Pomegranate_-_home_made-Chennai%2C_Tamil_Nadu-0206.jpg/960px-Salad_with_Chana%2C_Cucumber%2C_Pomegranate_-_home_made-Chennai%2C_Tamil_Nadu-0206.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "5": {
-    "creator": "Sapanabehl",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Kathal_ki_sabzi.jpg",
-    "sourceType": "commons",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Kathal_ki_sabzi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   "50": {
     "creator": "Tony Webster from Minneapolis, Minnesota",
@@ -1349,16 +383,6 @@
     "sourceType": "commons",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Uttapam_dosa.jpg/960px-Uttapam_dosa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
-  "6": {
-    "creator": "Mdsmds0",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": true,
-    "match": "similar",
-    "page": "https://commons.wikimedia.org/wiki/File:Pumpkin_Curry_(Kaddu_Ki_Sabzi).JPG",
-    "sourceType": "commons",
-    "url": "/assets/images/recipes/006.webp"
-  },
   "61": {
     "creator": "Mdsmds0",
     "license": "CC BY-SA 4.0",
@@ -1408,16 +432,6 @@
     "page": "https://commons.wikimedia.org/wiki/File:Pearl_barley_and_mushroom_soup_with_white_bread_in_Veselka.jpg",
     "sourceType": "commons",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Pearl_barley_and_mushroom_soup_with_white_bread_in_Veselka.jpg/960px-Pearl_barley_and_mushroom_soup_with_white_bread_in_Veselka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "7": {
-    "creator": "Zeel Patel",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Baingan_Ka_Bharta.JPG",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Baingan_Ka_Bharta.JPG/960px-Baingan_Ka_Bharta.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   "70": {
     "creator": "Harikrishnan N",
@@ -1598,5 +612,1015 @@
     "page": "https://commons.wikimedia.org/wiki/File:Tinda_Masala.JPG",
     "sourceType": "commons",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Tinda_Masala.JPG/960px-Tinda_Masala.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "101": {
+    "creator": "Charvi Kakwani",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Methi_malai_mattar.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Methi_malai_mattar.jpg/960px-Methi_malai_mattar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "102": {
+    "creator": "Vis M",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Jackfruit_curry,_Kerala.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Jackfruit_curry%2C_Kerala.jpg/960px-Jackfruit_curry%2C_Kerala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "105": {
+    "creator": "Jatan1992",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Undhiyu.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Undhiyu.jpg/960px-Undhiyu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "106": {
+    "creator": "PallaviKhale",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Malai_Paneer_Tikka,_PK_007.jpg",
+    "sourceType": "commons",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Malai_Paneer_Tikka%2C_PK_007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "107": {
+    "creator": "Vegan Feast Catering",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Tofu_Tikka_Masala_with_Brown_Rice_and_Chilies_(4940054389).jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Tofu_Tikka_Masala_with_Brown_Rice_and_Chilies_%284940054389%29.jpg/960px-Tofu_Tikka_Masala_with_Brown_Rice_and_Chilies_%284940054389%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "108": {
+    "creator": "Missmansipants",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Achari_Paneer_with_Methi_Phulka.JPG",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Achari_Paneer_with_Methi_Phulka.JPG/960px-Achari_Paneer_with_Methi_Phulka.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "110": {
+    "creator": "Andy Li",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Black_pepper_tofu_fried_udon_-_Stir_Fry_by_CK.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Black_pepper_tofu_fried_udon_-_Stir_Fry_by_CK.jpg/960px-Black_pepper_tofu_fried_udon_-_Stir_Fry_by_CK.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "113": {
+    "creator": "Mdsmds0",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Matar-Paneer.JPG",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Matar-Paneer.JPG/960px-Matar-Paneer.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "115": {
+    "creator": "Gpkp",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Paneer_Hariyali_(2026)_02.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Paneer_Hariyali_%282026%29_02.jpg/960px-Paneer_Hariyali_%282026%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "116": {
+    "creator": "Neodymium+Nd",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Salt_and_Pepper_Tofu_1.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Salt_and_Pepper_Tofu_1.jpg/960px-Salt_and_Pepper_Tofu_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "121": {
+    "creator": "Happpikirlo",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Paneer_mushroom_gravy.JPG",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Paneer_mushroom_gravy.JPG/960px-Paneer_mushroom_gravy.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "123": {
+    "creator": "PallaviKhale",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Paneer_Tikka_Shashlik_PK012.jpg",
+    "sourceType": "commons",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Paneer_Tikka_Shashlik_PK012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "125": {
+    "creator": "Billjones94",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:A_bowl_of_chili_paneer_during_dinner_at_a_household.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/A_bowl_of_chili_paneer_during_dinner_at_a_household.jpg/960px-A_bowl_of_chili_paneer_during_dinner_at_a_household.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "127": {
+    "creator": "Gaurav Dhwaj Khadka",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Moong_Dal_Curry_on_a_Roti.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Moong_Dal_Curry_on_a_Roti.jpg/960px-Moong_Dal_Curry_on_a_Roti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "129": {
+    "creator": "Miansari66",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Lobia_Curry.JPG",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Lobia_Curry.JPG/960px-Lobia_Curry.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "130": {
+    "creator": "Nikitamusaddi",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:DRY_KALA_CHANA_MASALA.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/DRY_KALA_CHANA_MASALA.jpg/960px-DRY_KALA_CHANA_MASALA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "133": {
+    "creator": "Ishanya 1507",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:*Misal_Pav*.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/%2AMisal_Pav%2A.jpg/960px-%2AMisal_Pav%2A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "134": {
+    "creator": "Gabriel Fredrick Sindahnai",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Adzuki_beans_with_Lima_beans.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Adzuki_beans_with_Lima_beans.jpg/960px-Adzuki_beans_with_Lima_beans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "142": {
+    "creator": "Raseswari",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Gourd_rajma_curry_with_coconut.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Gourd_rajma_curry_with_coconut.jpg/960px-Gourd_rajma_curry_with_coconut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "143": {
+    "creator": "Gaurav Dhwaj Khadka",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Roti_with_Chana_Dal.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Roti_with_Chana_Dal.jpg/960px-Roti_with_Chana_Dal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "145": {
+    "creator": "Miansari66",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Falafel_1.JPG",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Falafel_1.JPG/960px-Falafel_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "147": {
+    "creator": "Medhi jyoti",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Kodo_millet_khichdi.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Kodo_millet_khichdi.jpg/960px-Kodo_millet_khichdi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "148": {
+    "creator": "Miansari66",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Mattar_Pulao_(Peas_Pullao).JPG",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Mattar_Pulao_%28Peas_Pullao%29.JPG/960px-Mattar_Pulao_%28Peas_Pullao%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "150": {
+    "creator": "Ganesh Gore",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Lemon_Rice_in_Kerala.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Lemon_Rice_in_Kerala.jpg/960px-Lemon_Rice_in_Kerala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "151": {
+    "creator": "CityMama --Stefania Pomponi Butler",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Lemon_Barley_Pilaf.jpg",
+    "sourceType": "commons",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Lemon_Barley_Pilaf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "153": {
+    "creator": "Suyash Dwivedi",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Curd_rice_in_ICH_Bhopal.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Curd_rice_in_ICH_Bhopal.jpg/960px-Curd_rice_in_ICH_Bhopal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "154": {
+    "creator": "Phadke09",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Vegetable_Biryani_IMG_001.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Vegetable_Biryani_IMG_001.jpg/960px-Vegetable_Biryani_IMG_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "161": {
+    "creator": "Rooey202",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Orzo_Lentil_Pilaf_with_Feta.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Orzo_Lentil_Pilaf_with_Feta.jpg/960px-Orzo_Lentil_Pilaf_with_Feta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "162": {
+    "creator": "Nundhaa",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Milagu-Pepper_Thinai-Foxtail_Millet_Pongal_with_Coconut_Chutney.JPG",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Milagu-Pepper_Thinai-Foxtail_Millet_Pongal_with_Coconut_Chutney.JPG/960px-Milagu-Pepper_Thinai-Foxtail_Millet_Pongal_with_Coconut_Chutney.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "163": {
+    "creator": "Alpha",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Spicy_Vegetable_Stew_with_Couscous_at_Moroccan_Soup_Bar.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Spicy_Vegetable_Stew_with_Couscous_at_Moroccan_Soup_Bar.jpg/960px-Spicy_Vegetable_Stew_with_Couscous_at_Moroccan_Soup_Bar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "164": {
+    "creator": "Maharana7573",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Tomato_bath_1.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Tomato_bath_1.jpg/960px-Tomato_bath_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "166": {
+    "creator": "Vegan Feast Catering",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Autumn_Chickpea_Salad_(3986173540).jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Autumn_Chickpea_Salad_%283986173540%29.jpg/960px-Autumn_Chickpea_Salad_%283986173540%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "167": {
+    "creator": "Ella Olsson from Stockholm, Sweden",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Sweet_potato_fries_bowl_(44260849040).jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Sweet_potato_fries_bowl_%2844260849040%29.jpg/960px-Sweet_potato_fries_bowl_%2844260849040%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "169": {
+    "creator": "Joey Doll",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Lentil_salad_(29308018298).jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Lentil_salad_%2829308018298%29.jpg/960px-Lentil_salad_%2829308018298%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "170": {
+    "creator": "Jerry Pank",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Flageolet_bean_salad_recipe_veg.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Flageolet_bean_salad_recipe_veg.jpg/960px-Flageolet_bean_salad_recipe_veg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "171": {
+    "creator": "Miansari66",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Kachumber_Salad.JPG",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Kachumber_Salad.JPG/960px-Kachumber_Salad.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "172": {
+    "creator": "PrathikRamesh11",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Pan-Grilled_Paneer_Tikka.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Pan-Grilled_Paneer_Tikka.jpg/960px-Pan-Grilled_Paneer_Tikka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "173": {
+    "creator": "habitatgirl",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Edamame_bowl_by_habitatgirl.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Edamame_bowl_by_habitatgirl.jpg/960px-Edamame_bowl_by_habitatgirl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "174": {
+    "creator": "KoyeliC",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Roasted_Cauliflower_in_Indian_style.JPG",
+    "sourceType": "commons",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Roasted_Cauliflower_in_Indian_style.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "175": {
+    "creator": "Abhijit Patil",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Sprouted_Moong_Salad.JPG",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Sprouted_Moong_Salad.JPG/960px-Sprouted_Moong_Salad.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "176": {
+    "creator": "Sharon Chen",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Warm_Black_Bean_Salad_with_Kale_and_Tomatoes.jpg",
+    "sourceType": "commons",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Warm_Black_Bean_Salad_with_Kale_and_Tomatoes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "177": {
+    "creator": "Lablascovegmenu from London",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Barley_salad_-_Ensalada_de_cebada_-_Amanida_de_civada_(6797650378).jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Barley_salad_-_Ensalada_de_cebada_-_Amanida_de_civada_%286797650378%29.jpg/960px-Barley_salad_-_Ensalada_de_cebada_-_Amanida_de_civada_%286797650378%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "178": {
+    "creator": "Vancouver Bites! from Vancouver, Canada",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Strawberry_Spinach_Salad_(5000511898).jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Strawberry_Spinach_Salad_%285000511898%29.jpg/960px-Strawberry_Spinach_Salad_%285000511898%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "181": {
+    "creator": "gran",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:White_bean_mediterranean_salad.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/White_bean_mediterranean_salad.jpg/960px-White_bean_mediterranean_salad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "184": {
+    "creator": "Andy Li",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Tasty_Buddha_Bowl_with_Falafel_-_Dyke_Road_Park_Cafe_2025-05-09.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Tasty_Buddha_Bowl_with_Falafel_-_Dyke_Road_Park_Cafe_2025-05-09.jpg/960px-Tasty_Buddha_Bowl_with_Falafel_-_Dyke_Road_Park_Cafe_2025-05-09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "185": {
+    "creator": "Unknown (see file page)",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Bowl%27o%27Coleslaw_modified.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Bowl%27o%27Coleslaw_modified.jpg/960px-Bowl%27o%27Coleslaw_modified.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "187": {
+    "creator": "Kanikatwl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Hara_bhara_kabab-.JPG",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Hara_bhara_kabab-.JPG/960px-Hara_bhara_kabab-.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "188": {
+    "creator": "Sonia Goyal Jaipur",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Moong_Dal_Kachori_Recipe_From_Indian_Cuisine_By_Sonia_Goyal.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Moong_Dal_Kachori_Recipe_From_Indian_Cuisine_By_Sonia_Goyal.jpg/960px-Moong_Dal_Kachori_Recipe_From_Indian_Cuisine_By_Sonia_Goyal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "190": {
+    "creator": "Gpkp",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Chana_chaat,_Bengaluru_(2026).jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Chana_chaat%2C_Bengaluru_%282026%29.jpg/960px-Chana_chaat%2C_Bengaluru_%282026%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "191": {
+    "creator": "Gitika Gayan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Aloo_Tikki_-_Homemade_-_Assam_-_DSC_002.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Aloo_Tikki_-_Homemade_-_Assam_-_DSC_002.jpg/960px-Aloo_Tikki_-_Homemade_-_Assam_-_DSC_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "194": {
+    "creator": "Fumikas Sagisavas",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Roasted_chickpeas.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Roasted_chickpeas.jpg/960px-Roasted_chickpeas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "195": {
+    "creator": "Shaili Sharma",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Cheesy_Corn_Chaat_a_5_minute_recipe_-_Gujarat_-_SHAILI_012.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Cheesy_Corn_Chaat_a_5_minute_recipe_-_Gujarat_-_SHAILI_012.jpg/960px-Cheesy_Corn_Chaat_a_5_minute_recipe_-_Gujarat_-_SHAILI_012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "197": {
+    "creator": "Gaurav Dhwaj Khadka",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Samosa_4.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Samosa_4.jpg/960px-Samosa_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "199": {
+    "creator": "Sreevnit14",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Dahi_Vada_and_Papdi_Chaat.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Dahi_Vada_and_Papdi_Chaat.jpg/960px-Dahi_Vada_and_Papdi_Chaat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "201": {
+    "creator": "Thamizhpparithi Maari",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:A_Traditional_Tamil_Snack_Murukku.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/A_Traditional_Tamil_Snack_Murukku.jpg/960px-A_Traditional_Tamil_Snack_Murukku.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "203": {
+    "creator": "Amanwiki308",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Kathi_Roll.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Kathi_Roll.jpg/960px-Kathi_Roll.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "204": {
+    "creator": "Dollyastha",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Idli_fry.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Idli_fry.jpg/960px-Idli_fry.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "206": {
+    "creator": "Karen and Brad Emerson",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Eggplant_parmesan_(3849722245).jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Eggplant_parmesan_%283849722245%29.jpg/960px-Eggplant_parmesan_%283849722245%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "207": {
+    "creator": "Chris Light",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Vegetable_Lasagna_10-07_to_22_439.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Vegetable_Lasagna_10-07_to_22_439.jpg/960px-Vegetable_Lasagna_10-07_to_22_439.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "208": {
+    "creator": "Karen and Brad Emerson",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Cannelloni_(8378027319).jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Cannelloni_%288378027319%29.jpg/960px-Cannelloni_%288378027319%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "213": {
+    "creator": "Jeremy Segrott from Cardiff, Wales, UK",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Vegetable_moussaka_(27938572142).jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Vegetable_moussaka_%2827938572142%29.jpg/960px-Vegetable_moussaka_%2827938572142%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "214": {
+    "creator": "Biswarup Ganguly",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Paneer_Kofta_Curry_-_Kolkata_2011-09-20_5425.JPG",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Paneer_Kofta_Curry_-_Kolkata_2011-09-20_5425.JPG/960px-Paneer_Kofta_Curry_-_Kolkata_2011-09-20_5425.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "216": {
+    "creator": "Ula Zarosa",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Red_pepper_stuffed_with_lentils_with_rice_an_veggies_(36387949363).jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Red_pepper_stuffed_with_lentils_with_rice_an_veggies_%2836387949363%29.jpg/960px-Red_pepper_stuffed_with_lentils_with_rice_an_veggies_%2836387949363%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "221": {
+    "creator": "Karen and Brad Emerson",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Veggie_pasta_bake_(4024207966).jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Veggie_pasta_bake_%284024207966%29.jpg/960px-Veggie_pasta_bake_%284024207966%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "222": {
+    "creator": "o.tacke",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Pumpkin_risotto.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Pumpkin_risotto.jpg/960px-Pumpkin_risotto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "224": {
+    "creator": "Craversbooty",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Paneer_tikka_.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Paneer_tikka_.jpg/960px-Paneer_tikka_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "225": {
+    "creator": "Shixart1985",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Savory_vegetable_casserole_layered_with_carrots,_peas,_and_creamy_topping_served_in_a_glass_dish_on_a_wooden_table.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Savory_vegetable_casserole_layered_with_carrots%2C_peas%2C_and_creamy_topping_served_in_a_glass_dish_on_a_wooden_table.jpg/960px-Savory_vegetable_casserole_layered_with_carrots%2C_peas%2C_and_creamy_topping_served_in_a_glass_dish_on_a_wooden_table.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "226": {
+    "creator": "Alvinjesusyouth",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Gobi_65_(cauliflower_fry).jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Gobi_65_%28cauliflower_fry%29.jpg/960px-Gobi_65_%28cauliflower_fry%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "227": {
+    "creator": "KoyeliC",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Paneer-Cheese_Fingers.JPG",
+    "sourceType": "commons",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Paneer-Cheese_Fingers.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "228": {
+    "creator": "Andy Li",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Crispy_Tofu_-_Stir_Fry_by_CK_2025-04-06.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Crispy_Tofu_-_Stir_Fry_by_CK_2025-04-06.jpg/960px-Crispy_Tofu_-_Stir_Fry_by_CK_2025-04-06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "229": {
+    "creator": "Andy Li",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Stuffed_Portobello_Mushroom_-_Food_for_Friends_2026-03-09.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Stuffed_Portobello_Mushroom_-_Food_for_Friends_2026-03-09.jpg/960px-Stuffed_Portobello_Mushroom_-_Food_for_Friends_2026-03-09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "233": {
+    "creator": "Karen and Brad Emerson",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Sesame-roasted_sweet_potato_wedges_with_Brocolli_(3257806891).jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Sesame-roasted_sweet_potato_wedges_with_Brocolli_%283257806891%29.jpg/960px-Sesame-roasted_sweet_potato_wedges_with_Brocolli_%283257806891%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "235": {
+    "creator": "A Healthier Michigan from Detroit, United States",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Baked_Zucchini_Fries_(36335607325).jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Baked_Zucchini_Fries_%2836335607325%29.jpg/960px-Baked_Zucchini_Fries_%2836335607325%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "238": {
+    "creator": "Ntarch",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Vegetable_Cutlet_From_India.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Vegetable_Cutlet_From_India.jpg/960px-Vegetable_Cutlet_From_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "243": {
+    "creator": "Vrinda Arora",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Paneer_Pakoras.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Paneer_Pakoras.jpg/960px-Paneer_Pakoras.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "245": {
+    "creator": "Joey Doll",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Broccoli_millet_croquettes_(42460432794).jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Broccoli_millet_croquettes_%2842460432794%29.jpg/960px-Broccoli_millet_croquettes_%2842460432794%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "247": {
+    "creator": "Jagisnowjughead",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:VEGETABLE_PULAO_~_An_Indian_cuisine_made_from_fried_rice_mixed_with_fried_vegetables.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/VEGETABLE_PULAO_~_An_Indian_cuisine_made_from_fried_rice_mixed_with_fried_vegetables.jpg/960px-VEGETABLE_PULAO_~_An_Indian_cuisine_made_from_fried_rice_mixed_with_fried_vegetables.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "249": {
+    "creator": "Miansari66",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Kali_Masoor_Ki_Dal_Ka_Salan.JPG",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Kali_Masoor_Ki_Dal_Ka_Salan.JPG/960px-Kali_Masoor_Ki_Dal_Ka_Salan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "252": {
+    "creator": "Intodustin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Upma_South_India.JPG",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Upma_South_India.JPG/960px-Upma_South_India.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "253": {
+    "creator": "Minja Klarić",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Pumpkin_soup_with_seeds_and_croutons_in_Bosnia_and_Herzegovina-bs.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Pumpkin_soup_with_seeds_and_croutons_in_Bosnia_and_Herzegovina-bs.jpg/960px-Pumpkin_soup_with_seeds_and_croutons_in_Bosnia_and_Herzegovina-bs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "254": {
+    "creator": "Gaurav Dhwaj Khadka",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Chickpea_Curry.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Chickpea_Curry.jpg/960px-Chickpea_Curry.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "255": {
+    "creator": "Ella Olsson from Stockholm, Sweden",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Vegan_Quinoa_Bowl_(44040185371).jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Vegan_Quinoa_Bowl_%2844040185371%29.jpg/960px-Vegan_Quinoa_Bowl_%2844040185371%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "258": {
+    "creator": "Status 401",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Homemade_Paneer_Bhurji_cooked_in_pan_India.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Homemade_Paneer_Bhurji_cooked_in_pan_India.jpg/960px-Homemade_Paneer_Bhurji_cooked_in_pan_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "261": {
+    "creator": "Upendra Kanda",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Tomato_Rice_up-close_(1862224148).jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Tomato_Rice_up-close_%281862224148%29.jpg/960px-Tomato_Rice_up-close_%281862224148%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "262": {
+    "creator": "Tiia Monto",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Millet_porridge.png",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Millet_porridge.png/960px-Millet_porridge.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "271": {
+    "creator": "Jennifer from Vancouver, Canada",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Vegetables_and_Black_Bean_Tacos_(7212559656).jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Vegetables_and_Black_Bean_Tacos_%287212559656%29.jpg/960px-Vegetables_and_Black_Bean_Tacos_%287212559656%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "272": {
+    "creator": "Turajski",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Vegetable_Tagine.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Vegetable_Tagine.jpg/960px-Vegetable_Tagine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "274": {
+    "creator": "tomatoes and friends",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Vegan_Vietnamese_Rice_Noodle_Salad_with_Tofu_(7242352372).jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Vegan_Vietnamese_Rice_Noodle_Salad_with_Tofu_%287242352372%29.jpg/960px-Vegan_Vietnamese_Rice_Noodle_Salad_with_Tofu_%287242352372%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "275": {
+    "creator": "Daderot",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Baba_ghannouj,_mujadara,_hoummos,_and_tabbouleh_-_Cambridge,_MA.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Baba_ghannouj%2C_mujadara%2C_hoummos%2C_and_tabbouleh_-_Cambridge%2C_MA.jpg/960px-Baba_ghannouj%2C_mujadara%2C_hoummos%2C_and_tabbouleh_-_Cambridge%2C_MA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "276": {
+    "creator": "Oksana Makarenko (UA-Lora)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Crimean_Tatar_Imam_bayildi.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Crimean_Tatar_Imam_bayildi.jpg/960px-Crimean_Tatar_Imam_bayildi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "278": {
+    "creator": "Marcus Guimarães",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Ratatouille.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Ratatouille.jpg/960px-Ratatouille.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "281": {
+    "creator": "Gaurav Dhwaj Khadka",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Vegetable_Thukpa.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Vegetable_Thukpa.jpg/960px-Vegetable_Thukpa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "283": {
+    "creator": "EvanProdromou",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Bowl_of_falafel.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Bowl_of_falafel.jpg/960px-Bowl_of_falafel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "285": {
+    "creator": "https://www.flickr.com/photos/67276179@N08/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Callaloo.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Callaloo.jpg/960px-Callaloo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "288": {
+    "creator": "Katie Munoz from New York City, United States of America",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Berry_Frozen_Yogurt_(4723048814).jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Berry_Frozen_Yogurt_%284723048814%29.jpg/960px-Berry_Frozen_Yogurt_%284723048814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "289": {
+    "creator": "Gogerr",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Chia_Seed_Pudding_in_a_cup.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Chia_Seed_Pudding_in_a_cup.jpg/960px-Chia_Seed_Pudding_in_a_cup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "292": {
+    "creator": "Vee Satayamas from Bangkok, Thailand",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Mango_with_yogurt_(42753192754).jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Mango_with_yogurt_%2842753192754%29.jpg/960px-Mango_with_yogurt_%2842753192754%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "293": {
+    "creator": "Prerna Jaddwani",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Gajjar_ka_halwa_(carrot_halwa).JPG",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Gajjar_ka_halwa_%28carrot_halwa%29.JPG/960px-Gajjar_ka_halwa_%28carrot_halwa%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "294": {
+    "creator": "Medhi jyoti",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Foxtail_millet_kheer.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Foxtail_millet_kheer.jpg/960px-Foxtail_millet_kheer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "297": {
+    "creator": "Vegan Feast Catering",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Vegan_Pumpkin_Custard_(4321565358).jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Vegan_Pumpkin_Custard_%284321565358%29.jpg/960px-Vegan_Pumpkin_Custard_%284321565358%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "300": {
+    "creator": "Anjuy17",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": false,
+    "match": "exact",
+    "page": "https://commons.wikimedia.org/wiki/File:Gujiya_anju.jpg",
+    "sourceType": "commons",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Gujiya_anju.jpg/960px-Gujiya_anju.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   }
 }

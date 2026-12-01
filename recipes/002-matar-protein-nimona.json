@@ -75,19 +75,19 @@
   "nutritionStatus": "estimate",
   "cal": 290,
   "mins": 35,
-  "imageStatus": "generated-pending-upload",
+  "imageStatus": "ai-generated-local-active",
   "imageGeneration": {
     "status": "ai-generated-illustrative",
-    "generatedOn": "2026-11-29",
-    "generationId": "8107782e-f08d-4b40-afa6-8c9b48ce0d53",
-    "stagedFilename": "recipe_002.webp",
-    "width": 320,
-    "height": 213,
-    "bytes": 11400,
-    "sha256": "4c77b48638c0fe7ceabde81bf10a5fe8fd1e1d226a41db373fe6c534f1406a10",
-    "note": "Illustrative AI-generated image showing coarse green-pea nimona with tofu cubes and soy granules; not a photograph of an actual cooked batch.",
-    "repositoryPath": null,
+    "generatedOn": "2026-12-01",
+    "generatedBy": "OpenAI image generation",
+    "repositoryPath": "assets/images/recipes/002.webp",
     "format": "webp",
-    "validation": "Decoded successfully; dimensions and SHA-256 verified locally; not yet committed to GitHub."
-  }
+    "width": 360,
+    "height": 240,
+    "bytes": 16580,
+    "sha256": "5ca4bfd29611ec163e43f966f60b2e16497a122b50970f6ae84d44da6324d9a0",
+    "note": "Illustrative AI-generated image of coarse green-pea matar nimona with tofu cubes and soy granules; not a photograph of an actual cooked batch.",
+    "validation": "WebP decoded successfully; dimensions and SHA-256 verified; committed as a local repository asset."
+  },
+  "imagePath": "/assets/images/recipes/002.webp"
 }

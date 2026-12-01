@@ -67,19 +67,19 @@
   "cal": 280,
   "mins": 35,
   "inspirationStatus": "verified-individual-references",
-  "imageStatus": "generated-pending-upload",
+  "imageStatus": "ai-generated-local-active",
   "imageGeneration": {
     "status": "ai-generated-illustrative",
-    "generatedOn": "2026-11-29",
-    "generationId": "839a6514-c2c1-4012-8b19-3263d8f66e33",
-    "stagedFilename": "recipe_001.webp",
-    "width": 320,
-    "height": 240,
-    "bytes": 12578,
-    "sha256": "6dde1a385b75027bd13a98996d3d190185fe33513ee419fd08b5f2dd046280c6",
-    "note": "Illustrative AI-generated image showing arbi pieces with tofu-soy crumble; not a photograph of an actual cooked batch.",
-    "repositoryPath": null,
+    "generatedOn": "2026-12-01",
+    "generatedBy": "OpenAI image generation",
+    "repositoryPath": "assets/images/recipes/001.webp",
     "format": "webp",
-    "validation": "Decoded successfully; dimensions and SHA-256 verified locally; not yet committed to GitHub."
-  }
+    "width": 420,
+    "height": 315,
+    "bytes": 25250,
+    "sha256": "74ca504a229616168bb095856f894824a56dce1df99c9b722dbc6736e4071cb2",
+    "note": "Illustrative AI-generated image of North Indian arbi pieces with tofu-soy crumble and greens; not a photograph of an actual cooked batch.",
+    "validation": "WebP decoded successfully; dimensions and SHA-256 verified; committed as a local repository asset."
+  },
+  "imagePath": "/assets/images/recipes/001.webp"
 }
