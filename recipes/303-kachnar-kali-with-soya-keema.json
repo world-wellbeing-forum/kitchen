@@ -1,0 +1,133 @@
+{
+  "id": 303,
+  "name": "Kachnar Kali with Soya Keema",
+  "category": "Seasonal North Indian · Protein-Forward",
+  "cuisine": "North Indian; Uttar Pradesh-inspired seasonal home cooking",
+  "servings": 2,
+  "vegan": true,
+  "eggFree": true,
+  "nutFree": true,
+  "allergens": [
+    "Contains soy; check the textured soy protein label for added ingredients and cross-contact."
+  ],
+  "protein": 18,
+  "cal": 232,
+  "carbs": 30,
+  "fiber": 7,
+  "fat": 6,
+  "saturatedFat": 0.4,
+  "prep": 20,
+  "cook": 20,
+  "mins": 40,
+  "totalTime": 40,
+  "methodLabel": "Stovetop method",
+  "equipment": [
+    "Large saucepan for blanching",
+    "Wide kadai or heavy skillet with lid",
+    "Fine-mesh sieve",
+    "Heatproof bowl",
+    "Knife and chopping board",
+    "Measuring spoons"
+  ],
+  "ingredients": [
+    "200 g fresh unopened kachnar flower buds (Bauhinia variegata), thick stalks removed and washed thoroughly",
+    "60 g dry textured soy protein (fine soy granules)",
+    "300 ml boiling water to rehydrate the soy granules",
+    "1.5 litres water for blanching the kachnar buds",
+    "10 ml (2 tsp) canola oil",
+    "½ tsp cumin seeds",
+    "⅛ tsp asafoetida (hing)",
+    "¼ tsp ground turmeric",
+    "1 tsp ground coriander",
+    "1 small green chilli (about 5 g), finely chopped; optional",
+    "8 g fresh ginger, finely grated",
+    "¼ tsp Kashmiri chilli powder, or to taste",
+    "½ tsp amchur (dry mango powder)",
+    "⅛ tsp garam masala",
+    "1 tbsp chopped fresh coriander leaves",
+    "¼ tsp fine salt to start, then adjust to taste",
+    "30–45 ml water for the kadai, as needed"
+  ],
+  "steps": [
+    "Place the dry soy granules in a heatproof bowl. Pour over the 300 ml boiling water, stir, cover and leave for 8–10 minutes until hydrated. Drain through a fine-mesh sieve, rinse briefly with hot water and squeeze gently to remove excess liquid. Set aside.",
+    "Use only correctly identified Bauhinia variegata buds sold for eating; do not substitute unknown ornamental flowers or buds collected from sprayed roadside trees. Remove thick stalks, wash the buds in 2–3 changes of water and drain. Bring 1.5 litres water to a boil with a pinch of the measured salt. Add the buds and boil gently for 3–4 minutes, then drain well. If the buds are unusually large or still firm, blanch for another minute rather than cooking them to mush.",
+    "Heat the measured canola oil in a wide kadai over medium heat. Add cumin seeds and let them sizzle. Add hing, turmeric and ground coriander; stir for a few seconds. Add the ginger and green chilli and cook briefly until fragrant.",
+    "Add the hydrated soy granules and Kashmiri chilli powder. Stir-fry for 3–4 minutes so the granules take on the aromatic seasoning. If the mixture begins to stick, add a tablespoon of water rather than extra oil.",
+    "Fold in the drained kachnar buds, amchur and the remaining salt. Add 30 ml water, cover and cook over low heat for 5–7 minutes, stirring once or twice, until the buds are tender but still hold their shape. Add a splash more water only if the pan is dry before the buds soften.",
+    "Uncover and cook for 2–3 minutes, stirring gently, until excess moisture evaporates and the soy granules are evenly distributed. Turn off the heat; fold in garam masala and fresh coriander. Taste and adjust the sourness with a little more amchur if needed.",
+    "Serve hot as the vegetable-and-protein part of a meal. Add non-starchy vegetables on the side. If serving with roti or rice, keep the grain portion modest and count it as an additional carbohydrate food."
+  ],
+  "note": "A seasonal North Indian preparation built around unopened kachnar (Bauhinia variegata) buds. The classic kachnar-kali flavour direction is kept simple—hing, cumin, ginger, green chilli, coriander, amchur and garam masala—while hydrated soy granules are added as a non-traditional protein-forward adaptation. It is not presented as a canonical traditional recipe. Vegan, egg-free and nut-free; contains soy. Soy granules contribute carbohydrate as well as protein. Use only correctly identified edible buds from a reliable food source. No claim is made that this dish treats, prevents or improves a disease.",
+  "servingGuidance": "The kachnar buds provide the vegetable component and the soy granules provide concentrated plant protein, but the soy granules also contribute carbohydrate. Build the rest of the plate around additional non-starchy vegetables. If adding roti or rice, count it as a separate carbohydrate portion and choose a modest serving in line with individual needs.",
+  "calorieCalculation": "fiber-adjusted-atwater",
+  "nutritionMethod": "Approximate per-serving values are calculated from weighed ingredient quantities. Dry textured soy protein uses USDA FoodData Central FNDDS record 2707451 (366 kcal, 51.1 g protein, 32.9 g carbohydrate, 17.5 g fibre and 3.3 g fat per 100 g). No USDA FoodData Central record for fresh kachnar buds was identified; the available secondary food-plant reference reports values attributed to CSIR's Wealth of India (54 kcal, 1.8 g protein, 17.8 g carbohydrate, 1.3 g fibre and 0.2 g fat per 100 g). Small amounts of ginger, chilli, spices and coriander are estimated from standard USDA ingredient entries. Values are rounded and uncertain because kachnar composition can vary and its published energy and macronutrient figures do not reconcile exactly; they are not laboratory results. The displayed calories use a fibre-adjusted Atwater cross-check from the rounded macros.",
+  "nutritionStatus": "ingredient-level estimate with kachnar proxy; not laboratory-tested",
+  "editorialStatus": "draft-requires-kitchen-testing",
+  "testingStatus": "not-kitchen-tested",
+  "image": null,
+  "imagePath": null,
+  "imageStatus": "pending-no-licensed-dish-specific-photo",
+  "imageCredit": null,
+  "inspirationReferences": [
+    {
+      "site": "Nisha Madhulika",
+      "title": "कचनार की कली की सब्जी (Kachnar Kali Recipe)",
+      "url": "https://nishamadhulika.com/368-kachnar-kali-recipe.html",
+      "note": "Reviewed the seasonal unopened-bud preparation: remove thick stalks, wash repeatedly, briefly blanch, then finish with hing, cumin, ginger, green chilli, coriander, amchur and garam masala. The Kitchen adaptation adds rehydrated soy granules for protein and measures the oil; the original seasoning sequence and quantities are not copied.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    },
+    {
+      "site": "Himalayan Wild Food Plants",
+      "title": "Bauhinia variegata (L.) Benth. _ Karyale (करयाले), kachnar (कचनार).",
+      "url": "https://himalayanwildfoodplants.com/2019/03/bauhinia-variegata-_-karyale-%E0%A4%95%E0%A4%B0%E0%A4%AF%E0%A4%BE%E0%A4%B2%E0%A5%87-kachnar-%E0%A4%95%E0%A4%9A%E0%A4%A8%E0%A4%BE%E0%A4%B0/",
+      "note": "Reviewed the edible-use documentation for Bauhinia variegata buds and flowers, plus the regional preparation that boils and drains buds before sautéing them with aromatics and spices. This supports ingredient identification and the brief blanch; the recipe's soy-keema addition is an original adaptation.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    }
+  ],
+  "nutritionReferences": [
+    {
+      "publisher": "USDA FoodData Central",
+      "title": "Textured vegetable protein, dry — FDC 2707451 (FNDDS)",
+      "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/2707451/nutrients",
+      "referenceType": "ingredient-nutrition-data",
+      "note": "Dry textured soy protein values scaled to 60 g; rehydration water adds no nutrients."
+    },
+    {
+      "publisher": "Himalayan Wild Food Plants",
+      "title": "Bauhinia variegata (L.) Benth. _ Karyale (करयाले), kachnar (कचनार). — food-value section citing CSIR's Wealth of India",
+      "url": "https://himalayanwildfoodplants.com/2019/03/bauhinia-variegata-_-karyale-%E0%A4%95%E0%A4%B0%E0%A4%AF%E0%A4%BE%E0%A4%B2%E0%A5%87-kachnar-%E0%A4%95%E0%A4%9A%E0%A4%A8%E0%A4%BE%E0%A4%B0/",
+      "referenceType": "ingredient-nutrition-data",
+      "note": "Secondary report of CSIR Wealth of India values for kachnar flower buds; used as a proxy because no USDA FDC record for fresh kachnar buds was found."
+    },
+    {
+      "publisher": "USDA FoodData Central",
+      "title": "Oil, canola — FDC 172336",
+      "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/172336/nutrients",
+      "referenceType": "ingredient-nutrition-data",
+      "note": "Canola-oil data scaled to the measured 10 ml."
+    },
+    {
+      "publisher": "USDA FoodData Central",
+      "title": "Ginger root, raw — FDC 169231",
+      "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169231/nutrients",
+      "referenceType": "ingredient-nutrition-data",
+      "note": "Raw ginger data scaled to 8 g; small chilli and herb quantities are estimated from standard produce entries."
+    },
+    {
+      "publisher": "American Diabetes Association",
+      "title": "What is the Diabetes Plate?",
+      "url": "https://diabetes.org/sites/default/files/2025-07/Nutrition_DFH_Diabetes-Plate-Flyer.pdf",
+      "referenceType": "dietary-guidance",
+      "note": "Plate proportions and the reminder to account for carbohydrate foods as part of the meal."
+    },
+    {
+      "publisher": "ICMR-National Institute of Nutrition",
+      "title": "Dietary Guidelines for Indians (2024)",
+      "url": "https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI24thJune2024fin.pdf",
+      "referenceType": "dietary-guidance",
+      "note": "Guidance on dietary variety, vegetables and legumes, moderate use of oils and fats, and balanced meals."
+    }
+  ]
+}
