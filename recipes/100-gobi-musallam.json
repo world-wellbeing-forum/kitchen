@@ -42,12 +42,27 @@
       "note": "Reviewed the North Indian onion-tomato-spice gravy, cauliflower preparation and kasuri methi finish. The page mentions whole roasted Gobi Musallam but does not give its full method; the chickpea-enriched gravy and exact whole-head method remain original and the latter source check is pending.",
       "referenceType": "culinary-inspiration",
       "linkCheck": "opened-and-reviewed"
+    },
+    {
+      "site": "Cook With Manali",
+      "title": "Gobi Musallam (Whole Roasted Cauliflower in White Gravy)",
+      "url": "https://www.cookwithmanali.com/gobi-musallam/",
+      "note": "Reviewed the whole-head Gobi Musallam method: briefly boil the intact cauliflower, coat all sides with a ginger-garlic yogurt marinade, bake until tender, then place the head in a separately prepared spiced gravy and finish briefly covered. The Kitchen adaptation uses soy yogurt and chickpea-enriched tomato-onion gravy rather than the source's dairy, cashew and cream sauce.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    },
+    {
+      "site": "Vegan Richa",
+      "title": "Gobi Musallam – Whole Roasted Cauliflower with Creamy Makhani Sauce. Vegan Glutenfree Recipe",
+      "url": "https://www.veganricha.com/gobi-musallam-whole-roasted-cauliflower/",
+      "note": "Reviewed a vegan whole-cauliflower version for the sequence of blanching the intact head, preparing a separate spiced sauce, then baking and serving the cauliflower whole. The Kitchen version does not use the source's cashews or coconut milk; its chickpea-thickened tomato gravy is a distinct adaptation.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
     }
   ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
   "rebalanced": true,
   "originalDevelopment": true,
-  "inspirationStatus": "partial-pending-whole-head-method",
-  "inspirationPendingReason": "The opened Gobi Masala page mentions Gobi Musallam but does not document the full whole-cauliflower parboil/roast method. Archana's individual Traditional Whole Gobi Musallam page was found in search but returned an access error when opened."
+  "inspirationStatus": "researched-exact-page"
 }
