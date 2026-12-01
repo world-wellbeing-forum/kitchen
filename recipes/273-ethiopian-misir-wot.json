@@ -30,8 +30,18 @@
     "Season with salt and lemon juice."
   ],
   "note": "Traditionally made with spiced clarified butter (niter kibbeh); here a little oil is used instead, so it is vegan.",
-  "inspirationReferences": [],
+  "inspirationReferences": [
+    {
+      "site": "TouchWood Editions",
+      "title": "Easy Misir Wot Recipe | Ethiopian Comfort Food",
+      "url": "https://touchwoodeditions.com/blogs/recipes/misir-wot-recipe",
+      "note": "Reviewed an Ethiopian family-style misir wot recipe attributed to Luladey Moges, including red lentils, onion, garlic and berbere cooked into a thick stew. The Kitchen adaptation uses a much smaller measured amount of oil and its own ingredient proportions.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    }
+  ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "originalDevelopment": true
+  "originalDevelopment": true,
+  "inspirationStatus": "researched-exact-page"
 }
