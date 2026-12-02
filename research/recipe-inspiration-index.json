@@ -24,75 +24,96 @@
   "recipes": [
     {
       "id": "001",
-      "name": "Arbi Masala",
+      "name": "Arbi Masala with Soy-Tofu Crumble",
       "inspirationReferences": [
         {
           "site": "Dassana's Veg Recipes",
-          "url": "https://www.vegrecipesofindia.com/?s=arbi%20colocasia%20curry",
-          "query": "arbi colocasia curry",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "title": "Arbi Sabji | Arbi Recipe | Ghuiya Ki Sabji",
+          "url": "https://www.vegrecipesofindia.com/sukhi-arbi-recipe-sukhi-arbi/",
+          "note": "Traditional arbi preparation, parboiling, texture control and ajwain-amchur seasoning; our tofu-soy version is an original adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         },
         {
-          "site": "Hebbars Kitchen",
-          "url": "https://hebbarskitchen.com/?s=arbi%20colocasia%20curry",
-          "query": "arbi colocasia curry",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "site": "vismaifood.com",
+          "title": "VismaiFood - Arbi Sabzi | Colocasia Curry | Chemagadda Curry | How to Make Arbi Sabzi",
+          "url": "https://vismaifood.com/en/arbi-sabzi-colocasia-curry-chemagadda-curry-how-to-make-arbi-sabzi/print",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         },
         {
-          "site": "Archana's Kitchen",
-          "url": "https://www.archanaskitchen.com/?s=arbi%20colocasia%20curry",
-          "query": "arbi colocasia curry",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "site": "maryzkitchen.com",
+          "title": "Sindhi Arbi / Kachalu Took - Mary'S Kitchen",
+          "url": "https://maryzkitchen.com/sindhi-arbi-kachalu-took/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         }
-      ]
+      ],
+      "inspirationStatus": "researched-exact-page"
     },
     {
       "id": "002",
-      "name": "Matar Nimona",
+      "name": "UP Matar Nimona with Tofu and Soy",
       "inspirationReferences": [
         {
           "site": "Dassana's Veg Recipes",
-          "url": "https://www.vegrecipesofindia.com/?s=UP%20matar%20nimona%20green%20peas%20curry",
-          "query": "UP matar nimona green peas curry",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "title": "Matar ka Nimona Recipe",
+          "url": "https://www.vegrecipesofindia.com/matar-ka-nimona-recipe/",
+          "note": "Uttar Pradesh winter-pea dish, coarse pea paste, onion-tomato masala and simmered gravy; our protein additions are original.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         },
         {
-          "site": "Hebbars Kitchen",
-          "url": "https://hebbarskitchen.com/?s=UP%20matar%20nimona%20green%20peas%20curry",
-          "query": "UP matar nimona green peas curry",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "site": "batterupwithsujata.com",
+          "title": "Matar Nimona - Batter Up With Sujata",
+          "url": "https://batterupwithsujata.com/2020/01/matar-nimona/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         },
         {
-          "site": "Archana's Kitchen",
-          "url": "https://www.archanaskitchen.com/?s=UP%20matar%20nimona%20green%20peas%20curry",
-          "query": "UP matar nimona green peas curry",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "site": "Rachna Cooks",
+          "title": "Matar Ka Nimona Recipe - Rachna Cooks",
+          "url": "https://rachnacooks.com/matar-ka-nimona/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "somascookbook.com",
+          "title": "Matar Nimona Recipe - Soma's cookbook",
+          "url": "https://somascookbook.com/matar-nimona-recipe/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         }
-      ]
+      ],
+      "inspirationStatus": "researched-exact-page"
     },
     {
       "id": "003",
-      "name": "Aloo Methi",
+      "name": "Aloo Methi with Tofu and Roasted Chana",
       "inspirationReferences": [
         {
           "site": "Dassana's Veg Recipes",
-          "url": "https://www.vegrecipesofindia.com/?s=aloo%20methi%20fenugreek%20sabzi",
-          "query": "aloo methi fenugreek sabzi",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "title": "Aloo Methi Recipe",
+          "url": "https://www.vegrecipesofindia.com/aloo-methi-recipe-dry-aloo-methi-recipe/",
+          "note": "Punjabi dry-sabzi technique and balance of potato with fresh methi; our tofu and roasted-chana additions are original.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         },
         {
           "site": "Hebbars Kitchen",
-          "url": "https://hebbarskitchen.com/?s=aloo%20methi%20fenugreek%20sabzi",
-          "query": "aloo methi fenugreek sabzi",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
-        },
-        {
-          "site": "Archana's Kitchen",
-          "url": "https://www.archanaskitchen.com/?s=aloo%20methi%20fenugreek%20sabzi",
-          "query": "aloo methi fenugreek sabzi",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "title": "आलू मेथी रेसिपी | aloo methi in hindi | मेथी आलू | सूखी आलू मेथी करी",
+          "url": "https://hebbarskitchen.com/aloo-methi-recipe-alu-methi-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         }
-      ]
+      ],
+      "inspirationStatus": "researched-exact-page"
     },
     {
       "id": "004",
@@ -100,23 +121,22 @@
       "inspirationReferences": [
         {
           "site": "Dassana's Veg Recipes",
-          "url": "https://www.vegrecipesofindia.com/?s=gobhi%20matar%20cauliflower%20peas",
-          "query": "gobhi matar cauliflower peas",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "title": "Gobi Matar Recipe (Cauliflower With Peas)",
+          "url": "https://www.vegrecipesofindia.com/gobi-matar-recipe-gobi-recipes/",
+          "note": "North Indian cauliflower-pea pairing and onion-tomato masala technique; our measured-oil tofu version is distinct.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         },
         {
-          "site": "Hebbars Kitchen",
-          "url": "https://hebbarskitchen.com/?s=gobhi%20matar%20cauliflower%20peas",
-          "query": "gobhi matar cauliflower peas",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
-        },
-        {
-          "site": "Archana's Kitchen",
-          "url": "https://www.archanaskitchen.com/?s=gobhi%20matar%20cauliflower%20peas",
-          "query": "gobhi matar cauliflower peas",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "site": "Dassana's Veg Recipes",
+          "title": "Aloo Gobi Matar",
+          "url": "https://www.vegrecipesofindia.com/aloo-gobi-matar-recipe/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         }
-      ]
+      ],
+      "inspirationStatus": "researched-exact-page"
     },
     {
       "id": "005",
@@ -124,23 +144,30 @@
       "inspirationReferences": [
         {
           "site": "Dassana's Veg Recipes",
-          "url": "https://www.vegrecipesofindia.com/?s=kathal%20jackfruit%20curry",
-          "query": "kathal jackfruit curry",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "title": "Jackfruit Curry Recipe",
+          "url": "https://www.vegrecipesofindia.com/kathal-masala-recipe-kathal-curry/",
+          "note": "Home-style raw jackfruit preparation and spice-base technique; our soy-enriched version is original.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Kathal Biryani (Jackfruit Biryani)",
+          "url": "https://www.vegrecipesofindia.com/kathal-biryani-recipe-jackfruit-biryani-recipe/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         },
         {
           "site": "Hebbars Kitchen",
-          "url": "https://hebbarskitchen.com/?s=kathal%20jackfruit%20curry",
-          "query": "kathal jackfruit curry",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
-        },
-        {
-          "site": "Archana's Kitchen",
-          "url": "https://www.archanaskitchen.com/?s=kathal%20jackfruit%20curry",
-          "query": "kathal jackfruit curry",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "title": "kathal ki sabji recipe | raw jackfruit curry | kathal sabji | jackfruit sabzi",
+          "url": "https://hebbarskitchen.com/kathal-ki-sabji-recipe-jackfruit-curry/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         }
-      ]
+      ],
+      "inspirationStatus": "researched-exact-page"
     },
     {
       "id": "006",
@@ -148,23 +175,38 @@
       "inspirationReferences": [
         {
           "site": "Dassana's Veg Recipes",
-          "url": "https://www.vegrecipesofindia.com/?s=Banarasi%20kaddu%20pumpkin%20sabzi",
-          "query": "Banarasi kaddu pumpkin sabzi",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "title": "Kaddu ki Sabji (Easy Pumpkin Recipe)",
+          "url": "https://www.vegrecipesofindia.com/kaddu-ki-sabzi/",
+          "note": "Pumpkin cooking, methi-cumin tempering and amchur finish; our chana-dal Banarasi-inspired version is distinct.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         },
         {
-          "site": "Hebbars Kitchen",
-          "url": "https://hebbarskitchen.com/?s=Banarasi%20kaddu%20pumpkin%20sabzi",
-          "query": "Banarasi kaddu pumpkin sabzi",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "site": "jayanthisindianrecipes.blogspot.com",
+          "title": "Jayanthi's Indian Recipes: Banarasi Kaddu Ke Subzi",
+          "url": "https://jayanthisindianrecipes.blogspot.com/2022/03/banarasi-kaddu-ke-subzi.html",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         },
         {
-          "site": "Archana's Kitchen",
-          "url": "https://www.archanaskitchen.com/?s=Banarasi%20kaddu%20pumpkin%20sabzi",
-          "query": "Banarasi kaddu pumpkin sabzi",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "site": "cookpad.com",
+          "title": "Banarasi Kaddu Ki Sabji 📌 Recipe by Udbhav Rai - Cookpad",
+          "url": "https://cookpad.com/eng/recipes/24047100",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "ayummygreenworld.wordpress.com",
+          "title": "Kaddu Chana (Banaras style) – ayummygreenworld",
+          "url": "https://ayummygreenworld.wordpress.com/2012/12/15/kaddu-chana-banaras-style/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         }
-      ]
+      ],
+      "inspirationStatus": "researched-exact-page"
     },
     {
       "id": "007",
@@ -172,23 +214,22 @@
       "inspirationReferences": [
         {
           "site": "Dassana's Veg Recipes",
-          "url": "https://www.vegrecipesofindia.com/?s=baingan%20bharta%20smoked%20eggplant",
-          "query": "baingan bharta smoked eggplant",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "title": "Baingan Bharta Recipe (Smoky Mashed Eggplant)",
+          "url": "https://www.vegrecipesofindia.com/baingan-bharta-recipe-punjabi-baingan-bharta-recipe/",
+          "note": "Open-flame roasting and smoky eggplant-mash technique; tofu addition and measured oil are our adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         },
         {
           "site": "Hebbars Kitchen",
-          "url": "https://hebbarskitchen.com/?s=baingan%20bharta%20smoked%20eggplant",
-          "query": "baingan bharta smoked eggplant",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
-        },
-        {
-          "site": "Archana's Kitchen",
-          "url": "https://www.archanaskitchen.com/?s=baingan%20bharta%20smoked%20eggplant",
-          "query": "baingan bharta smoked eggplant",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "title": "बैंगन भरता रेसिपी | baingan bharta in hindi | बैंगन भरता | भुने हुए बैंगन भरता",
+          "url": "https://hebbarskitchen.com/baingan-bharta-recipe-baingan-ka-bharta/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         }
-      ]
+      ],
+      "inspirationStatus": "researched-exact-page"
     },
     {
       "id": "008",
@@ -196,23 +237,30 @@
       "inspirationReferences": [
         {
           "site": "Dassana's Veg Recipes",
-          "url": "https://www.vegrecipesofindia.com/?s=aloo%20chana%20curry",
-          "query": "aloo chana curry",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "title": "Aloo Rasedar Recipe",
+          "url": "https://www.vegrecipesofindia.com/aloo-rasedar-recipe/",
+          "note": "North Indian potato-in-gravy technique; our kala-chana-forward balance is an original variation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Aloo Chana Chaat",
+          "url": "https://www.vegrecipesofindia.com/aloo-chana-chaat-recipe/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         },
         {
           "site": "Hebbars Kitchen",
-          "url": "https://hebbarskitchen.com/?s=aloo%20chana%20curry",
-          "query": "aloo chana curry",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
-        },
-        {
-          "site": "Archana's Kitchen",
-          "url": "https://www.archanaskitchen.com/?s=aloo%20chana%20curry",
-          "query": "aloo chana curry",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "title": "aloo chana chat recipe | aloo chole chaat | aloo chanay ki chaat",
+          "url": "https://hebbarskitchen.com/aloo-chana-chat-recipe-aloo-chole-chaat/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         }
-      ]
+      ],
+      "inspirationStatus": "researched-exact-page"
     },
     {
       "id": "009",
@@ -220,23 +268,38 @@
       "inspirationReferences": [
         {
           "site": "Dassana's Veg Recipes",
-          "url": "https://www.vegrecipesofindia.com/?s=bharwa%20parwal%20stuffed%20pointed%20gourd",
-          "query": "bharwa parwal stuffed pointed gourd",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "title": "Parwal ki Sabji | Parwal Recipe",
+          "url": "https://www.vegrecipesofindia.com/aloo-parwal-recipe/",
+          "note": "Pointed-gourd preparation, cleaning and gentle pan-cooking; our stuffed tofu filling is a distinct adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         },
         {
-          "site": "Hebbars Kitchen",
-          "url": "https://hebbarskitchen.com/?s=bharwa%20parwal%20stuffed%20pointed%20gourd",
-          "query": "bharwa parwal stuffed pointed gourd",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "site": "Indian Cooking Manual",
+          "title": "Bharwan (stuff) Parwal – Indian Cooking Manual",
+          "url": "https://www.indiancookingmanual.com/bharwan-stuff-parwal/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         },
         {
-          "site": "Archana's Kitchen",
-          "url": "https://www.archanaskitchen.com/?s=bharwa%20parwal%20stuffed%20pointed%20gourd",
-          "query": "bharwa parwal stuffed pointed gourd",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "site": "zh-hant.decentespresso.com",
+          "title": "Bharwan Parwal — Decent Cookbooks",
+          "url": "https://zh-hant.decentespresso.com/cookbooks/indian/dishes/Bharwan%20Parwal",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "magictadka.com",
+          "title": "Parwal Bharwa Recipe - Magic Tadka",
+          "url": "https://magictadka.com/recipe/parwal-bharwa/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         }
-      ]
+      ],
+      "inspirationStatus": "researched-exact-page"
     },
     {
       "id": "010",
@@ -244,23 +307,38 @@
       "inspirationReferences": [
         {
           "site": "Dassana's Veg Recipes",
-          "url": "https://www.vegrecipesofindia.com/?s=lauki%20chana%20dal%20bottle%20gourd%20lentils",
-          "query": "lauki chana dal bottle gourd lentils",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "title": "Lauki Chana Dal | Dudhi Chana Dal",
+          "url": "https://www.vegrecipesofindia.com/lauki-chana-dal-curry-recipe/",
+          "note": "Bottle-gourd and split-chickpea pairing, pressure-cooker/pan options and medium gravy consistency.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         },
         {
-          "site": "Hebbars Kitchen",
-          "url": "https://hebbarskitchen.com/?s=lauki%20chana%20dal%20bottle%20gourd%20lentils",
-          "query": "lauki chana dal bottle gourd lentils",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "site": "abhasbiharichowka.wordpress.com",
+          "title": "Lauki Chana Dal | Biharirasoi",
+          "url": "https://abhasbiharichowka.wordpress.com/2012/01/31/lauki-chana-dal/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         },
         {
-          "site": "Archana's Kitchen",
-          "url": "https://www.archanaskitchen.com/?s=lauki%20chana%20dal%20bottle%20gourd%20lentils",
-          "query": "lauki chana dal bottle gourd lentils",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "site": "juntoplan.com",
+          "title": "Lauki chana dal · JuntoPlan recipe",
+          "url": "https://juntoplan.com/recipes/lauki-chana-dal",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "cookwithambarish.com",
+          "title": "Lauki Chana Dal - Cook with Ambarish",
+          "url": "https://www.cookwithambarish.com/recipes/lauki-chana-dal",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         }
-      ]
+      ],
+      "inspirationStatus": "researched-exact-page"
     },
     {
       "id": "011",
@@ -1400,76 +1478,6 @@
       "inspirationStatus": "researched-exact-page"
     },
     {
-      "id": "301",
-      "name": "Bathua Chana Saag with Garlic Tofu Tadka",
-      "inspirationReferences": [
-        {
-          "site": "Tifola Blog",
-          "title": "बथुवा दाल (सगपहिता) बनाने की विधि Bathua Dal (Sagpahita) recipe in Hindi",
-          "url": "https://tifola.com/blog.tifola.com/bathua-dal-recipe-in-hindi",
-          "note": "Documents the Purvanchal winter preparation called sagpahita, made with bathua and urad dal and finished with garlic, cumin and dried chilli. This recipe changes the pulse to chickpeas and adds tofu, so it is an original adaptation rather than a claim to reproduce sagpahita.",
-          "referenceType": "culinary-inspiration",
-          "linkCheck": "opened-and-reviewed"
-        },
-        {
-          "site": "Sanjeev Kapoor",
-          "title": "Bathua Dal",
-          "url": "https://www.sanjeevkapoor.com/Recipe/bathua-dal-6856735",
-          "note": "The Bihari version cooks bathua with whole urad and finishes with a garlic-cumin-red-chilli tempering; this informed the greens-and-pulse simmer and aromatic finish, not the ingredient quantities.",
-          "referenceType": "culinary-inspiration",
-          "linkCheck": "opened-and-reviewed"
-        },
-        {
-          "site": "Archana's Kitchen",
-          "title": "Sarson Chole Ka Saag Recipe - Kabuli Chana In Mustard Leaves Gravy",
-          "url": "https://www.archanaskitchen.com/recipe/sarson-chole-ka-saag-recipe-kabuli-chana-in-mustard-leaves-gravy",
-          "note": "A North Indian winter-greens preparation combines chickpeas with a cooked greens base and onion-tomato masala; this adaptation makes bathua the main green and adds tofu.",
-          "referenceType": "culinary-inspiration",
-          "linkCheck": "opened-and-reviewed"
-        },
-        {
-          "site": "Dassana's Veg Recipes",
-          "title": "Bathua Ka Paratha (Healthy Bathua Recipe)",
-          "url": "https://www.vegrecipesofindia.com/bathua-paratha-recipe/",
-          "note": "Informed seasonal bathua handling: removing tough stems, washing thoroughly and gently cooking the leaves before combining them with the main dish.",
-          "referenceType": "culinary-inspiration",
-          "linkCheck": "opened-and-reviewed"
-        }
-      ],
-      "inspirationStatus": "researched-exact-page"
-    },
-    {
-      "id": "302",
-      "name": "Mooli Bhurji with Soya Granules",
-      "inspirationReferences": [
-        {
-          "site": "Dassana's Veg Recipes",
-          "title": "Mooli ki Sabji | Mooli Bhurji | Easy Radish Recipe",
-          "url": "https://www.vegrecipesofindia.com/mooli-ki-bhurji-punjabi-mooli-bhurji/",
-          "note": "A Punjabi-style mooli bhurji page describes tender root and leaves, mustard oil, ajwain and restrained seasoning, with the released moisture cooked off. It informed the flavour profile and dry-stir-fry texture, not the ingredient quantities.",
-          "referenceType": "culinary-inspiration",
-          "linkCheck": "opened-and-reviewed"
-        },
-        {
-          "site": "Archana's Kitchen",
-          "title": "Mooli Bhurji Recipe",
-          "url": "https://www.archanaskitchen.com/recipe/mooli-bhurji-recipe",
-          "note": "A North Indian winter stir-fry combines chopped radish and leaves with mustard seed, ajwain, hing and amchur. It informed the regional dish identity and use of the leaves; the soy addition and method here are original.",
-          "referenceType": "culinary-inspiration",
-          "linkCheck": "opened-and-reviewed"
-        },
-        {
-          "site": "Hebbars Kitchen",
-          "title": "soppu saaru recipe | huli soppina saru | mulangi or radish leaves saaru",
-          "url": "https://hebbarskitchen.com/SOPPU-SAARU-RECIPE-RADISH-LEAVES-SAARU/",
-          "note": "This is a distinct Karnataka radish-leaf saaru, not a North Indian bhurji. It was reviewed as a regional comparison for using radish leaves and to keep the dish's regional framing accurate.",
-          "referenceType": "culinary-inspiration",
-          "linkCheck": "opened-and-reviewed"
-        }
-      ],
-      "inspirationStatus": "researched-exact-page"
-    },
-    {
       "id": "268",
       "name": "Korean Gochujang Tofu",
       "inspirationReferences": [
@@ -1539,6 +1547,76 @@
           "title": "Apple Cinnamon Baked Oatmeal",
           "url": "https://iheartvegetables.com/apple-cinnamon-baked-oatmeal/",
           "note": "Reviewed the plant-based baked-oatmeal approach, rolled oats with apple and cinnamon, and batch-preparation/reheating format. The Kitchen version replaces the source's almond milk with soy milk and uses soy yogurt and flax for additional protein and binding.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "301",
+      "name": "Bathua Chana Saag with Garlic Tofu Tadka",
+      "inspirationReferences": [
+        {
+          "site": "Tifola Blog",
+          "title": "बथुवा दाल (सगपहिता) बनाने की विधि Bathua Dal (Sagpahita) recipe in Hindi",
+          "url": "https://tifola.com/blog.tifola.com/bathua-dal-recipe-in-hindi",
+          "note": "Documents the Purvanchal winter preparation called sagpahita, made with bathua and urad dal and finished with garlic, cumin and dried chilli. This recipe changes the pulse to chickpeas and adds tofu, so it is an original adaptation rather than a claim to reproduce sagpahita.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        },
+        {
+          "site": "Sanjeev Kapoor",
+          "title": "Bathua Dal",
+          "url": "https://www.sanjeevkapoor.com/Recipe/bathua-dal-6856735",
+          "note": "The Bihari version cooks bathua with whole urad and finishes with a garlic-cumin-red-chilli tempering; this informed the greens-and-pulse simmer and aromatic finish, not the ingredient quantities.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        },
+        {
+          "site": "Archana's Kitchen",
+          "title": "Sarson Chole Ka Saag Recipe - Kabuli Chana In Mustard Leaves Gravy",
+          "url": "https://www.archanaskitchen.com/recipe/sarson-chole-ka-saag-recipe-kabuli-chana-in-mustard-leaves-gravy",
+          "note": "A North Indian winter-greens preparation combines chickpeas with a cooked greens base and onion-tomato masala; this adaptation makes bathua the main green and adds tofu.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Bathua Ka Paratha (Healthy Bathua Recipe)",
+          "url": "https://www.vegrecipesofindia.com/bathua-paratha-recipe/",
+          "note": "Informed seasonal bathua handling: removing tough stems, washing thoroughly and gently cooking the leaves before combining them with the main dish.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "302",
+      "name": "Mooli Bhurji with Soya Granules",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Mooli ki Sabji | Mooli Bhurji | Easy Radish Recipe",
+          "url": "https://www.vegrecipesofindia.com/mooli-ki-bhurji-punjabi-mooli-bhurji/",
+          "note": "A Punjabi-style mooli bhurji page describes tender root and leaves, mustard oil, ajwain and restrained seasoning, with the released moisture cooked off. It informed the flavour profile and dry-stir-fry texture, not the ingredient quantities.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        },
+        {
+          "site": "Archana's Kitchen",
+          "title": "Mooli Bhurji Recipe",
+          "url": "https://www.archanaskitchen.com/recipe/mooli-bhurji-recipe",
+          "note": "A North Indian winter stir-fry combines chopped radish and leaves with mustard seed, ajwain, hing and amchur. It informed the regional dish identity and use of the leaves; the soy addition and method here are original.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "soppu saaru recipe | huli soppina saru | mulangi or radish leaves saaru",
+          "url": "https://hebbarskitchen.com/SOPPU-SAARU-RECIPE-RADISH-LEAVES-SAARU/",
+          "note": "This is a distinct Karnataka radish-leaf saaru, not a North Indian bhurji. It was reviewed as a regional comparison for using radish leaves and to keep the dish's regional framing accurate.",
           "referenceType": "culinary-inspiration",
           "linkCheck": "opened-and-reviewed"
         }
