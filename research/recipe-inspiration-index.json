@@ -1621,6 +1621,300 @@
       "inspirationStatus": "researched-exact-page"
     },
     {
+      "id": "051",
+      "name": "Soya Chunk and Vegetable Upma",
+      "inspirationReferences": [
+        {
+          "site": "nutribox.in",
+          "title": "55 High-Protein Indian Breakfast Recipes (Vegetarian) – Nutribox",
+          "url": "https://nutribox.in/blogs/recipes/high-protein-indian-breakfast-recipes-vegetarian",
+          "note": "Reference for adding soya to upma; our ingredient proportions and steps are an adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Soya Roast Recipe | Kerala Style Soya Chunks Dry Roasted",
+          "url": "https://hebbarskitchen.com/SOYA-ROAST-RECIPE-KERALA-STYLE/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "soya keema recipe | soybean keema | how to make soya chunks keema",
+          "url": "https://hebbarskitchen.com/soya-keema-recipe-soybean-keema/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Meal Maker Curry | Soya Chunks Curry",
+          "url": "https://www.vegrecipesofindia.com/soya-chunks-curry/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "052",
+      "name": "Quinoa Moong Dal Breakfast Pongal",
+      "inspirationReferences": [
+        {
+          "site": "orggu.com",
+          "title": "Little Millet Pongal (Samai Pongal) Recipe | Orggu",
+          "url": "https://www.orggu.com/recipes/little-millet-pongal/",
+          "note": "Reference for millet and moong-dal pongal technique; this version uses quinoa.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "053",
+      "name": "Paneer and Peas Breakfast Paratha",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Paneer Paratha Recipe",
+          "url": "https://www.vegrecipesofindia.com/paneer-paratha-punjabi-paneer-paratha/",
+          "note": "Reference for stuffed paratha dough and filling technique; this version combines paneer and peas.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "पनीर पराठा रेसिपी | paneer paratha in hindi | पनीर पराठा बनाने की विधि",
+          "url": "https://hebbarskitchen.com/paneer-paratha-recipe/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Matar Paratha (Peas Paratha)",
+          "url": "https://www.vegrecipesofindia.com/peas-paratha-recipe-matar-paratha/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "054",
+      "name": "Moong Sprout and Tofu Chaat",
+      "inspirationReferences": [
+        {
+          "site": "1mg.com",
+          "title": "Protein-Rich Breakfast Recipes for Vegetarians That Take Under 15 Minutes - Tata 1mg Capsules",
+          "url": "https://www.1mg.com/articles/protein-rich-breakfast-recipes-for-vegetarians-that-take-under-15-minutes/",
+          "note": "Reference for sprouts chaat as a vegetarian breakfast; tofu is our added protein variation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "spicingyourlife.com",
+          "title": "Moong Sprouts Salad",
+          "url": "https://www.spicingyourlife.com/moong-sprouts-salad/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "maryzkitchen.com",
+          "title": "Moong Sprouts Salad - Mary'S Kitchen",
+          "url": "https://maryzkitchen.com/moong-sprouts-salad/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "vegetarianrecipesofindia.wordpress.com",
+          "title": "Moong Sprout salad – Vegetarian recipes of India",
+          "url": "https://vegetarianrecipesofindia.wordpress.com/2018/05/27/moong-sprout-salad/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "055",
+      "name": "Masala Dhokla with Extra Chana Dal",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "White Dhokla | Khatta Dhokla",
+          "url": "https://www.vegrecipesofindia.com/khatta-dhokla-recipe-white-dhokla/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Moong Dal Dhokla | Green Gram Dhokla",
+          "url": "https://www.vegrecipesofindia.com/moong-dal-dhokla-recipe/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "dhokla in microwave | instant dhokla recipe | microwave gujarati dhokla",
+          "url": "https://hebbarskitchen.com/dhokla-microwave-instant-dhokla-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "ढोकला रेसिपी | dhokla in hindi | खमन ढोकला | इंस्टेंट खमन ढोकला कैसे बनाएं",
+          "url": "https://hebbarskitchen.com/instant-khaman-dhokla-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "056",
+      "name": "Mixed Lentil Adai with Spinach",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Adai Recipe | How to make Adai Dosa",
+          "url": "https://www.vegrecipesofindia.com/adai-recipe/",
+          "note": "Reference for mixed-lentil adai batter and tawa cooking; spinach is our variation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "ಅಡೈ ರೆಸಿಪಿ | adai in kannada | ಅಡೈ ದೋಸೆ ಮಾಡುವುದು ಹೇಗೆ",
+          "url": "https://hebbarskitchen.com/adai-recipe-make-adai-dosa-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "057",
+      "name": "High-Protein Savoury Overnight Oats",
+      "inspirationReferences": [
+        {
+          "site": "fitlives.in",
+          "title": "High-Protein Vegetarian Indian Breakfast Ideas | fitlives",
+          "url": "https://fitlives.in/blog/nutrition/protein/high-protein-vegetarian-indian-breakfast/472238905",
+          "note": "Reference for overnight oats as a protein-rich breakfast; this savoury soy-based version is our adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "washingtonpost.com",
+          "title": "Savory Indian-Style Oats (Oats Upma) Recipe - The Washington Post",
+          "url": "https://www.washingtonpost.com/recipes/oats-upma/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "058",
+      "name": "Chickpea and Tofu Breakfast Sandwich",
+      "inspirationReferences": [
+        {
+          "site": "nutribox.in",
+          "title": "55 High-Protein Indian Breakfast Recipes (Vegetarian) – Nutribox",
+          "url": "https://nutribox.in/blogs/recipes/high-protein-indian-breakfast-recipes-vegetarian",
+          "note": "Reference for combining tofu and chickpeas; sandwich format and seasoning are our adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Chana Sandwich",
+          "url": "https://www.vegrecipesofindia.com/chana-sandwich/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "059",
+      "name": "Ragi Tofu Vegetable Uttapam",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Ragi Dosa Recipe",
+          "url": "https://www.vegrecipesofindia.com/ragi-dosa-recipe/",
+          "note": "Reference for ragi batter and griddle technique; tofu uttapam is our adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Tomato Uttapam",
+          "url": "https://www.vegrecipesofindia.com/tomato-uttapam/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "060",
+      "name": "Kala Chana and Sweet Potato Breakfast Bowl",
+      "inspirationReferences": [
+        {
+          "site": "wellbeingmora.in",
+          "title": "High-Protein Indian Breakfast: 20 Healthy Ideas – Plant Based & Whole Food Supplements India | WellBeingMora",
+          "url": "https://wellbeingmora.in/blogs/wellbeingmora-blogs/high-protein-indian-breakfast-ideas",
+          "note": "Reference for kala chana breakfast bowls; sweet potato variation is ours.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Kala Chana Chaat (Black Chickpeas Chaat)",
+          "url": "https://www.vegrecipesofindia.com/kala-chana-chaat/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Kala Chana Recipe (Black Chickpea Curry)",
+          "url": "https://www.vegrecipesofindia.com/kala-chana-curry-recipe/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "sweet potato chutney recipe | genasina chutney recipe",
+          "url": "https://hebbarskitchen.com/sweet-potato-chutney-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "080",
       "name": "Cauliflower Pepper Soup",
       "inspirationReferences": [
