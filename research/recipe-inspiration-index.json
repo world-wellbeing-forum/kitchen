@@ -2359,6 +2359,66 @@
       "inspirationStatus": "researched-exact-page"
     },
     {
+      "id": "081",
+      "name": "Lauki Moong Broth",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Bottle Gourd Soup Recipe",
+          "url": "https://www.vegrecipesofindia.com/bottle-gourd-soup-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "082",
+      "name": "Peas Mint Soup",
+      "inspirationReferences": [
+        {
+          "site": "Wikipedia",
+          "title": "Pea soup",
+          "url": "https://en.wikipedia.org/wiki/Pea_soup",
+          "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
+          "referenceType": "dish-background",
+          "linkCheck": "loaded-ok (MediaWiki API)"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "083",
+      "name": "Red Lentil Tomato Soup",
+      "inspirationReferences": [
+        {
+          "site": "Wikipedia",
+          "title": "Dal",
+          "url": "https://en.wikipedia.org/wiki/Dal",
+          "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
+          "referenceType": "dish-background",
+          "linkCheck": "loaded-ok (MediaWiki API)"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "084",
+      "name": "Cabbage Ginger Soup",
+      "inspirationReferences": [
+        {
+          "site": "Hebbars Kitchen",
+          "title": "cabbage soup recipe | vegetable soup with cabbage | cabbage soup diet",
+          "url": "https://hebbarskitchen.com/cabbage-soup-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "085",
       "name": "Roasted Pepper Chickpea Soup",
       "inspirationReferences": [
@@ -2385,6 +2445,153 @@
           "note": "Reviewed the direct roasted-red-pepper and chickpea soup pairing, paprika-seasoned aromatic base, brief simmer, blending and lemon finish. Tahini and feta are not used in the Kitchen version; its texture comes from blended chickpeas and retained whole chickpeas.",
           "referenceType": "culinary-inspiration",
           "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "086",
+      "name": "Light Paneer Butter Masala",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Paneer Butter Masala",
+          "url": "https://www.vegrecipesofindia.com/paneer-butter-masala/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "पनीर बटर मसाला रेसिपी | paneer butter masala in hindi | पनीर मखनी | बटर पनीर",
+          "url": "https://hebbarskitchen.com/paneer-butter-masala-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "087",
+      "name": "No-Cream Shahi Paneer",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Shahi Paneer",
+          "url": "https://www.vegrecipesofindia.com/shahi-paneer/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "ಶಾಹಿ ಪನೀರ್ ರೆಸಿಪಿ | shahi paneer in kannada | ಶಾಹಿ ಪನೀರ್ ಮಸಾಲ",
+          "url": "https://hebbarskitchen.com/shahi-paneer-recipe-shahi-paneer-masala/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "shahi paratha recipe | shahi paneer paratha | dry fruit stuffed paratha",
+          "url": "https://hebbarskitchen.com/shahi-paratha-recipe-shahi-paneer/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Mughlai Shahi Paneer Korma Recipe",
+          "url": "https://www.vegrecipesofindia.com/mughlai-shahi-paneer-korma-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "088",
+      "name": "Tofu Kadai",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Kadai Paneer Recipe Kadai Paneer",
+          "url": "https://www.vegrecipesofindia.com/kadai-paneer-recipe-kadai-paneer/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Kadai Paneer Recipe | Karahi Paneer Restaurant Style - 5 Tips",
+          "url": "https://hebbarskitchen.com/kadai-paneer-recipe-karahi-paneer-gravy/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "089",
+      "name": "Light Palak Paneer",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Jain Palak Paneer",
+          "url": "https://www.vegrecipesofindia.com/jain-palak-paneer/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "prabhatkhabar.com",
+          "title": "Palak Paneer Chilla Recipe: ब्रेकफास्ट में कुछ डिफरेंट खाने के लिए ट्राई करें पालक पनीर चीला, फटाफट नोट करें र",
+          "url": "https://www.prabhatkhabar.com/life-and-style/homemade-palak-paneer-chilla-recipe-in-hindi",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Palak Paneer Bhurji",
+          "url": "https://www.vegrecipesofindia.com/palak-paneer-bhurji-recipe/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "पालक पनीर रेसिपी | palak paneer in hindi | रेस्टोरेंट स्टाइल पालक पनीर बनाने की विधि",
+          "url": "https://hebbarskitchen.com/palak-paneer-recipe-restaurant-style/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "090",
+      "name": "Vegetable Jalfrezi",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Baby Corn Jalfrezi",
+          "url": "https://www.vegrecipesofindia.com/baby-corn-jalfrezi/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "वेज जलफ्रेज़ी रेसिपी | veg jalfrezi in hindi | वेजिटेबल जलफ्रेज़ी",
+          "url": "https://hebbarskitchen.com/veg-jalfrezi-recipe-vegetable-jalfrezi/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         }
       ],
       "inspirationStatus": "researched-exact-page"
