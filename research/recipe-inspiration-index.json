@@ -958,23 +958,38 @@
       "inspirationReferences": [
         {
           "site": "Dassana's Veg Recipes",
-          "url": "https://www.vegrecipesofindia.com/?s=paneer%20bhurji%20tofu%20bhurji",
-          "query": "paneer bhurji tofu bhurji",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "title": "Paneer Bhurji Recipe",
+          "url": "https://www.vegrecipesofindia.com/paneer-bhurji-scrambled-cottage-cheese-with-spices/",
+          "note": "Crumbled-protein texture and quick onion-tomato bhurji technique; tofu is used in our distinct egg-free recipe.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         },
         {
-          "site": "Hebbars Kitchen",
-          "url": "https://hebbarskitchen.com/?s=paneer%20bhurji%20tofu%20bhurji",
-          "query": "paneer bhurji tofu bhurji",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "site": "tofit.in",
+          "title": "Everyday Tofu Bhurji | TOFIT",
+          "url": "https://tofit.in/recipes/tofu-bhurji/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         },
         {
-          "site": "Archana's Kitchen",
-          "url": "https://www.archanaskitchen.com/?s=paneer%20bhurji%20tofu%20bhurji",
-          "query": "paneer bhurji tofu bhurji",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "site": "veganuary.com",
+          "title": "Tofu Bhurji (Indian Scrambled Tofu) - Veganuary",
+          "url": "https://veganuary.com/en-in/recipes/tofu-bhurji-indian-scrambled-tofu/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Swasthi's Recipes",
+          "title": "Tofu Bhurji - Swasthi's Recipes",
+          "url": "https://www.indianhealthyrecipes.com/tofu-bhurji/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         }
-      ]
+      ],
+      "inspirationStatus": "researched-exact-page"
     },
     {
       "id": "032",
@@ -982,23 +997,38 @@
       "inspirationReferences": [
         {
           "site": "Dassana's Veg Recipes",
-          "url": "https://www.vegrecipesofindia.com/?s=sprouted%20moong%20salad%20bowl",
-          "query": "sprouted moong salad bowl",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "title": "Sprouts Salad Recipe (Easy & Healthy)",
+          "url": "https://www.vegrecipesofindia.com/moong-sprouts-salad-recipe/",
+          "note": "Moong sprout preparation and the recommendation to steam or boil sprouts until tender; our bowl format is original.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         },
         {
-          "site": "Hebbars Kitchen",
-          "url": "https://hebbarskitchen.com/?s=sprouted%20moong%20salad%20bowl",
-          "query": "sprouted moong salad bowl",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "site": "spicingyourlife.com",
+          "title": "Moong Sprouts Salad",
+          "url": "https://www.spicingyourlife.com/moong-sprouts-salad/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         },
         {
-          "site": "Archana's Kitchen",
-          "url": "https://www.archanaskitchen.com/?s=sprouted%20moong%20salad%20bowl",
-          "query": "sprouted moong salad bowl",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "site": "foodtopia.co.in",
+          "title": "Sprouted Moong Salad - foodtopia",
+          "url": "https://foodtopia.co.in/veg-recipes/salad-recipes/sprouted-moong-salad/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "mitarcooking.com",
+          "title": "Sprouts Salad Recipe | Mitar Cooking",
+          "url": "https://mitarcooking.com/sprouts-salad/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         }
-      ]
+      ],
+      "inspirationStatus": "researched-exact-page"
     },
     {
       "id": "033",
@@ -1006,23 +1036,38 @@
       "inspirationReferences": [
         {
           "site": "Dassana's Veg Recipes",
-          "url": "https://www.vegrecipesofindia.com/?s=masala%20idli%20vegetable",
-          "query": "masala idli vegetable",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "title": "Soft Idli Recipe & Idli Batter Tips & Tricks",
+          "url": "https://www.vegrecipesofindia.com/idli-recipe-how-to-make-soft-idlis/",
+          "note": "Fermented idli batter and steaming method as a base; vegetable masala treatment is our adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         },
         {
-          "site": "Hebbars Kitchen",
-          "url": "https://hebbarskitchen.com/?s=masala%20idli%20vegetable",
-          "query": "masala idli vegetable",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "site": "awesomecuisine.com",
+          "title": "Vegetable Idli Recipe - Awesome Cuisine",
+          "url": "https://www.awesomecuisine.com/recipes/1569/vegetable-idli/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         },
         {
-          "site": "Archana's Kitchen",
-          "url": "https://www.archanaskitchen.com/?s=masala%20idli%20vegetable",
-          "query": "masala idli vegetable",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "site": "blessmyfoodbypayal.com",
+          "title": "Masala idli recipe with vegetables",
+          "url": "https://blessmyfoodbypayal.com/masala-idli-recipe-with-vegetables/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "traditionallymodernfood.com",
+          "title": "Masala Idli - Traditionally Modern Food",
+          "url": "https://traditionallymodernfood.com/masala-idli/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
         }
-      ]
+      ],
+      "inspirationStatus": "researched-exact-page"
     },
     {
       "id": "034",
@@ -1030,23 +1075,38 @@
       "inspirationReferences": [
         {
           "site": "Dassana's Veg Recipes",
-          "url": "https://www.vegrecipesofindia.com/?s=sattu%20namkeen%20drink",
-          "query": "sattu namkeen drink",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "title": "Sattu Drink Recipe (Sattu Sharbat)",
+          "url": "https://www.vegrecipesofindia.com/sattu-drink-recipe-sattu-sharbat/",
+          "note": "Bihari sattu beverage tradition, mixing technique and black-salt/lemon flavour profile; our savoury protein-forward formulation is distinct.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         },
         {
-          "site": "Hebbars Kitchen",
-          "url": "https://hebbarskitchen.com/?s=sattu%20namkeen%20drink",
-          "query": "sattu namkeen drink",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "site": "milesnmeals.com",
+          "title": "Sattu/Sattu Drink recipe/ Sattu Benefits - MilesnMeals",
+          "url": "https://milesnmeals.com/sattu-sattu-drink-recipe-sattu-benefits/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         },
         {
-          "site": "Archana's Kitchen",
-          "url": "https://www.archanaskitchen.com/?s=sattu%20namkeen%20drink",
-          "query": "sattu namkeen drink",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "site": "friendspantry.com",
+          "title": "Sattu Sharbat — Indian Recipe · FriendsPantry",
+          "url": "https://friendspantry.com/recipes/sattu-sharbat/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "cookwithambarish.com",
+          "title": "Sattu Drink - Cook with Ambarish",
+          "url": "https://www.cookwithambarish.com/recipes/sattu-drink",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         }
-      ]
+      ],
+      "inspirationStatus": "researched-exact-page"
     },
     {
       "id": "035",
@@ -1054,23 +1114,38 @@
       "inspirationReferences": [
         {
           "site": "Dassana's Veg Recipes",
-          "url": "https://www.vegrecipesofindia.com/?s=paneer%20spinach%20wrap",
-          "query": "paneer spinach wrap",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "title": "Paneer Bhurji Recipe",
+          "url": "https://www.vegrecipesofindia.com/paneer-bhurji-scrambled-cottage-cheese-with-spices/",
+          "note": "Paneer crumble and spice-base inspiration for a spinach wrap filling; wrap construction and proportions are our own.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Palak Paneer Bhurji",
+          "url": "https://www.vegrecipesofindia.com/palak-paneer-bhurji-recipe/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "idyora.com",
+          "title": "Sattu-Paneer Veg Roti Wrap — IDYORA Recipes",
+          "url": "https://idyora.com/recipes/sattu-paneer-veg-roti-wrap",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         },
         {
           "site": "Hebbars Kitchen",
-          "url": "https://hebbarskitchen.com/?s=paneer%20spinach%20wrap",
-          "query": "paneer spinach wrap",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
-        },
-        {
-          "site": "Archana's Kitchen",
-          "url": "https://www.archanaskitchen.com/?s=paneer%20spinach%20wrap",
-          "query": "paneer spinach wrap",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "title": "paneer bread roll recipe | bread paneer rolls | paneer stuffed bread rolls",
+          "url": "https://hebbarskitchen.com/paneer-bread-roll-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         }
-      ]
+      ],
+      "inspirationStatus": "researched-exact-page"
     },
     {
       "id": "036",
@@ -1078,23 +1153,22 @@
       "inspirationReferences": [
         {
           "site": "Dassana's Veg Recipes",
-          "url": "https://www.vegrecipesofindia.com/?s=methi%20paratha",
-          "query": "methi paratha",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "title": "Methi Paratha Recipe",
+          "url": "https://www.vegrecipesofindia.com/methi-paratha/",
+          "note": "Fresh methi handling, dough mixing and tawa-roasting technique; tofu-stuffed adaptation is original.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         },
         {
           "site": "Hebbars Kitchen",
-          "url": "https://hebbarskitchen.com/?s=methi%20paratha",
-          "query": "methi paratha",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
-        },
-        {
-          "site": "Archana's Kitchen",
-          "url": "https://www.archanaskitchen.com/?s=methi%20paratha",
-          "query": "methi paratha",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "title": "methi paratha recipe | methi ka paratha | fenugreek paratha recipe",
+          "url": "https://hebbarskitchen.com/methi-paratha-recipe-methi-ka-paratha/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         }
-      ]
+      ],
+      "inspirationStatus": "researched-exact-page"
     },
     {
       "id": "037",
@@ -1102,23 +1176,38 @@
       "inspirationReferences": [
         {
           "site": "Dassana's Veg Recipes",
-          "url": "https://www.vegrecipesofindia.com/?s=masala%20oats%20soy%20chunks",
-          "query": "masala oats soy chunks",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "title": "Oats Upma Recipe",
+          "url": "https://www.vegrecipesofindia.com/oats-upma-recipe/",
+          "note": "Savory oats tempering and vegetable-upma technique; soy chunks and spice balance are original.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         },
         {
           "site": "Hebbars Kitchen",
-          "url": "https://hebbarskitchen.com/?s=masala%20oats%20soy%20chunks",
-          "query": "masala oats soy chunks",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "title": "Soya Roast Recipe | Kerala Style Soya Chunks Dry Roasted",
+          "url": "https://hebbarskitchen.com/SOYA-ROAST-RECIPE-KERALA-STYLE/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         },
         {
-          "site": "Archana's Kitchen",
-          "url": "https://www.archanaskitchen.com/?s=masala%20oats%20soy%20chunks",
-          "query": "masala oats soy chunks",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "site": "Hebbars Kitchen",
+          "title": "soya keema recipe | soybean keema | how to make soya chunks keema",
+          "url": "https://hebbarskitchen.com/soya-keema-recipe-soybean-keema/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Meal Maker Curry | Soya Chunks Curry",
+          "url": "https://www.vegrecipesofindia.com/soya-chunks-curry/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         }
-      ]
+      ],
+      "inspirationStatus": "researched-exact-page"
     },
     {
       "id": "038",
@@ -1126,71 +1215,116 @@
       "inspirationReferences": [
         {
           "site": "Dassana's Veg Recipes",
-          "url": "https://www.vegrecipesofindia.com/?s=lauki%20chana%20dal",
-          "query": "lauki chana dal",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "title": "Lauki Chana Dal | Dudhi Chana Dal",
+          "url": "https://www.vegrecipesofindia.com/lauki-chana-dal-curry-recipe/",
+          "note": "Bottle-gourd and chana-dal pairing, soaking and pressure-cooker/pan method; soy tadka is our original variation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         },
         {
-          "site": "Hebbars Kitchen",
-          "url": "https://hebbarskitchen.com/?s=lauki%20chana%20dal",
-          "query": "lauki chana dal",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "site": "abhasbiharichowka.wordpress.com",
+          "title": "Lauki Chana Dal | Biharirasoi",
+          "url": "https://abhasbiharichowka.wordpress.com/2012/01/31/lauki-chana-dal/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         },
         {
-          "site": "Archana's Kitchen",
-          "url": "https://www.archanaskitchen.com/?s=lauki%20chana%20dal",
-          "query": "lauki chana dal",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "site": "juntoplan.com",
+          "title": "Lauki chana dal · JuntoPlan recipe",
+          "url": "https://juntoplan.com/recipes/lauki-chana-dal",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "cookwithambarish.com",
+          "title": "Lauki Chana Dal - Cook with Ambarish",
+          "url": "https://www.cookwithambarish.com/recipes/lauki-chana-dal",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         }
-      ]
+      ],
+      "inspirationStatus": "researched-exact-page"
     },
     {
       "id": "039",
-      "name": "Bharwa Parwal with Tofu Besan Filling",
+      "name": "Bharwa Parwal with Tofu-Besan Filling",
       "inspirationReferences": [
         {
           "site": "Dassana's Veg Recipes",
-          "url": "https://www.vegrecipesofindia.com/?s=bharwa%20parwal",
-          "query": "bharwa parwal",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "title": "Parwal ki Sabji | Parwal Recipe",
+          "url": "https://www.vegrecipesofindia.com/aloo-parwal-recipe/",
+          "note": "Pointed-gourd cleaning and stovetop tenderness cues; the besan-tofu stuffing is our own adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         },
         {
-          "site": "Hebbars Kitchen",
-          "url": "https://hebbarskitchen.com/?s=bharwa%20parwal",
-          "query": "bharwa parwal",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "site": "magictadka.com",
+          "title": "Parwal Bharwa Recipe - Magic Tadka",
+          "url": "https://magictadka.com/recipe/parwal-bharwa/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         },
         {
-          "site": "Archana's Kitchen",
-          "url": "https://www.archanaskitchen.com/?s=bharwa%20parwal",
-          "query": "bharwa parwal",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "site": "cookpad.com",
+          "title": "Parwal Ki Bharwa Recipe by Neha Ranjan - Cookpad",
+          "url": "https://cookpad.com/eng/recipes/12356519",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "cookpad.com",
+          "title": "भरवां परवल (bharwa parwal recipe in Hindi) रेसिपी बनाने की विधि in Hindi by Madhvi Dwivedi - Cookpad",
+          "url": "https://cookpad.com/in-hi/recipes/16263171",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         }
-      ]
+      ],
+      "inspirationStatus": "researched-exact-page"
     },
     {
       "id": "040",
       "name": "Banarasi Sattu Baati with Smoky Tofu Chokha",
       "inspirationReferences": [
         {
+          "site": "sahasa.org",
+          "title": "Banarasi Baati Chokha",
+          "url": "https://sahasa.org/2022/03/15/banarasi-baati-chokha/",
+          "note": "Varanasi's baati-chokha tradition, sattu stuffing and smoky roasted chokha; our tofu-based filling is an original adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "khaana.com",
+          "title": "Baati Chokha, Bihari recipe | Khaana",
+          "url": "https://khaana.com/recipes/baati-chokha.html",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
           "site": "Dassana's Veg Recipes",
-          "url": "https://www.vegrecipesofindia.com/?s=sattu%20baati%20chokha",
-          "query": "sattu baati chokha",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "title": "Litti Chokha Recipe | Litti Recipe",
+          "url": "https://www.vegrecipesofindia.com/litti-chokha-recipe/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         },
         {
-          "site": "Hebbars Kitchen",
-          "url": "https://hebbarskitchen.com/?s=sattu%20baati%20chokha",
-          "query": "sattu baati chokha",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
-        },
-        {
-          "site": "Archana's Kitchen",
-          "url": "https://www.archanaskitchen.com/?s=sattu%20baati%20chokha",
-          "query": "sattu baati chokha",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "site": "makeyourdish.com",
+          "title": "Banarasi Litti Chokha Recipe — Authentic Uttar Pradesh Style",
+          "url": "https://makeyourdish.com/recipe/banarasi-litti-chokha",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         }
-      ]
+      ],
+      "inspirationStatus": "researched-exact-page"
     },
     {
       "id": "080",
