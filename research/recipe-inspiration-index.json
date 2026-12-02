@@ -1915,6 +1915,276 @@
       "inspirationStatus": "researched-exact-page"
     },
     {
+      "id": "061",
+      "name": "Paneer and Capsicum Breakfast Toastie",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Paneer Bhurji Sandwich",
+          "url": "https://www.vegrecipesofindia.com/paneer-bhurji-sandwich-recipe/",
+          "note": "Reference for paneer bhurji sandwich filling; our capsicum toastie is adapted.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Paneer Sandwich Recipe",
+          "url": "https://www.vegrecipesofindia.com/paneer-sandwich-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "paneer sandwich recipe | how to make grilled paneer sandwich recipe",
+          "url": "https://hebbarskitchen.com/grilled-paneer-sandwich-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "062",
+      "name": "Sattu and Roasted Chana Savoury Bowl",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Sattu Drink Recipe (Sattu Sharbat)",
+          "url": "https://www.vegrecipesofindia.com/sattu-drink-recipe-sattu-sharbat/",
+          "note": "Reference for savoury sattu drink preparation; chickpea bowl presentation is our adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "milesnmeals.com",
+          "title": "Sattu/Sattu Drink recipe/ Sattu Benefits - MilesnMeals",
+          "url": "https://milesnmeals.com/sattu-sattu-drink-recipe-sattu-benefits/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "friendspantry.com",
+          "title": "Sattu Sharbat — Indian Recipe · FriendsPantry",
+          "url": "https://friendspantry.com/recipes/sattu-sharbat/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "063",
+      "name": "Moong Dal Idli with Vegetable Sambar",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Soft Idli Recipe & Idli Batter Tips & Tricks",
+          "url": "https://www.vegrecipesofindia.com/idli-recipe-how-to-make-soft-idlis/",
+          "note": "Reference for idli steaming and sambar pairing; this instant moong-based batter is our variation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Mullangi Sambar (Radish Sambar)",
+          "url": "https://www.vegrecipesofindia.com/radish-sambar-mullangi-sambar/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "मूंग दाल इडली रेसिपी | moong dal idli in hindi | हरी चने इडली | मूंग दाल इडली",
+          "url": "https://hebbarskitchen.com/moong-dal-idli-recipe-green-gram-idli/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "064",
+      "name": "Tofu and Mushroom Masala Breakfast Quesadilla",
+      "inspirationReferences": [
+        {
+          "site": "nutribox.in",
+          "title": "55 High-Protein Indian Breakfast Recipes (Vegetarian) – Nutribox",
+          "url": "https://nutribox.in/blogs/recipes/high-protein-indian-breakfast-recipes-vegetarian",
+          "note": "Reference for tofu as a vegetarian breakfast protein; quesadilla format is our fusion adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Mushroom Curry Recipe Mushroom Masala",
+          "url": "https://www.vegrecipesofindia.com/mushroom-curry-recipe-mushroom-masala/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Mushroom Paneer Masala Recipe",
+          "url": "https://www.vegrecipesofindia.com/mushroom-paneer-masala-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "ಮಶ್ರೂಮ್ ಕರಿ ರೆಸಿಪಿ | mushroom curry in kannada | ಮಶ್ರೂಮ್ ಮಸಾಲಾ",
+          "url": "https://hebbarskitchen.com/mushroom-curry-recipe-mushroom-masala/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "065",
+      "name": "Cinnamon Soy Yogurt Oat Bowl",
+      "inspirationReferences": [
+        {
+          "site": "fitlives.in",
+          "title": "High-Protein Vegetarian Indian Breakfast Ideas | fitlives",
+          "url": "https://fitlives.in/blog/nutrition/protein/high-protein-vegetarian-indian-breakfast/472238905",
+          "note": "Reference for overnight oats and yogurt combination; soy yogurt and apple variation is our adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "066",
+      "name": "Roasted Tomato Lentil Soup",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Roasted Tomato Soup Recipe",
+          "url": "https://www.vegrecipesofindia.com/roasted-tomato-soup-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "067",
+      "name": "Carrot Ginger Soup",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Carrot Ginger Soup Recipe",
+          "url": "https://www.vegrecipesofindia.com/carrot-ginger-soup-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "carrot ginger soup recipe | carrot and ginger soup | ginger carrot soup",
+          "url": "https://hebbarskitchen.com/carrot-ginger-soup-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Carrot Soup",
+          "url": "https://www.vegrecipesofindia.com/carrot-soup/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "068",
+      "name": "Spinach Moong Soup",
+      "inspirationReferences": [
+        {
+          "site": "subbuskitchen.com",
+          "title": "Moong Dal Cheela | Moong Dal Chilla | Moong Dal Cheela With Palak |Spinach Moong Crepes - Subbus Kitchen",
+          "url": "https://www.subbuskitchen.com/palak-moong-dal-cheela-spinach-moong/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "foodsandflavorsbyshilpi.com",
+          "title": "Moong Dal Palak Cheela Recipe | Healthy Breakfast Cheela made with Moong Dal & Spinach - Foods And Flavors",
+          "url": "https://foodsandflavorsbyshilpi.com/2017/11/21/moong-dal-palak-cheela-recipe-moong-dal-cheela-spinach-spinach-moong-dal-cheella/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Palak Soup Or Spinach Soup",
+          "url": "https://www.vegrecipesofindia.com/palak-soup-or-spinach-soup/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Palak Soup Recipe | Healthy Cream Of Spinach Soup",
+          "url": "https://hebbarskitchen.com/palak-soup-cream-spinach-soup-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "069",
+      "name": "Mushroom Barley Soup",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Mushroom Barley Soup",
+          "url": "https://www.vegrecipesofindia.com/mushroom-barley-soup/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "070",
+      "name": "Lemon Coriander Tofu Soup",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Lemon Coriander Soup",
+          "url": "https://www.vegrecipesofindia.com/lemon-coriander-soup/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "lemon coriander soup recipe | veg lemon and coriander soup",
+          "url": "https://hebbarskitchen.com/lemon-coriander-soup-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "080",
       "name": "Cauliflower Pepper Soup",
       "inspirationReferences": [
