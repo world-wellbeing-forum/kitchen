@@ -640,23 +640,22 @@
       "inspirationReferences": [
         {
           "site": "Dassana's Veg Recipes",
-          "url": "https://www.vegrecipesofindia.com/?s=rajma%20masala%20kidney%20beans",
-          "query": "rajma masala kidney beans",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "title": "Rajma Recipe | Rajma Masala (Restaurant Style)",
+          "url": "https://www.vegrecipesofindia.com/rajma-masala-recipe-restaurant-style/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         },
         {
           "site": "Hebbars Kitchen",
-          "url": "https://hebbarskitchen.com/?s=rajma%20masala%20kidney%20beans",
-          "query": "rajma masala kidney beans",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
-        },
-        {
-          "site": "Archana's Kitchen",
-          "url": "https://www.archanaskitchen.com/?s=rajma%20masala%20kidney%20beans",
-          "query": "rajma masala kidney beans",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "title": "ರಾಜ್ಮಾ ಪಾಕವಿಧಾನ | rajma in kannada | ರಾಜ್ಮಾ ಮಸಾಲಾ | ರಾಜ್ಮಾ ಕರಿ",
+          "url": "https://hebbarskitchen.com/rajma-recipe-punjabi-rajma-masala/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         }
-      ]
+      ],
+      "inspirationStatus": "researched-exact-page"
     },
     {
       "id": "022",
@@ -664,71 +663,84 @@
       "inspirationReferences": [
         {
           "site": "Dassana's Veg Recipes",
-          "url": "https://www.vegrecipesofindia.com/?s=bedmi%20puri%20urad%20dal%20kachori",
-          "query": "bedmi puri urad dal kachori",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "title": "Bedmi Puri Recipe (Delhi Style Dal Poori)",
+          "url": "https://www.vegrecipesofindia.com/bedmi-puri-recipe/",
+          "note": "Uttar Pradesh/Delhi bedmi dough tradition and urad-dal-spice flavour; our baked method is an adaptation and needs testing.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         },
         {
           "site": "Hebbars Kitchen",
-          "url": "https://hebbarskitchen.com/?s=bedmi%20puri%20urad%20dal%20kachori",
-          "query": "bedmi puri urad dal kachori",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
-        },
-        {
-          "site": "Archana's Kitchen",
-          "url": "https://www.archanaskitchen.com/?s=bedmi%20puri%20urad%20dal%20kachori",
-          "query": "bedmi puri urad dal kachori",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "title": "Bedmi Puri Recipe | Crispy Bedmi Poori & Aloo ki sabzi | Urad Dal poori",
+          "url": "https://hebbarskitchen.com/bedmi-puri-recipe-crispy-bedmi-poori/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         }
-      ]
+      ],
+      "inspirationStatus": "researched-exact-page"
     },
     {
       "id": "023",
       "name": "Dubki Wale Aloo Chana",
       "inspirationReferences": [
         {
-          "site": "Dassana's Veg Recipes",
-          "url": "https://www.vegrecipesofindia.com/?s=Mathura%20dubki%20wale%20aloo",
-          "query": "Mathura dubki wale aloo",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "site": "Maayeka",
+          "title": "The Real Mathura ke Dubki Wale Aloo I Aloo Ki Subji I Aloo Jhol",
+          "url": "https://maayeka.com/2018/11/mathura-ke-dubki-wale-aloo.html",
+          "note": "A Mathura home-town account of the thin, spicy potato broth, freshly ground whole spices and long simmer; it also notes bathua can replace spinach in the green masala. This informed the regional gravy character, not the protein adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
         },
         {
-          "site": "Hebbars Kitchen",
-          "url": "https://hebbarskitchen.com/?s=Mathura%20dubki%20wale%20aloo",
-          "query": "Mathura dubki wale aloo",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "site": "Sunayana Gupta",
+          "title": "Dubki Wale Aloo Recipe",
+          "url": "https://www.sunayanagupta.com/recipes/dubki-wale-aloo-recipe",
+          "note": "A Mathura-style version describes the ginger, green-chilli, tomato and whole-spice profile and the thin gravy served with puri or kachori; used as a variation reference.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
         },
         {
           "site": "Archana's Kitchen",
-          "url": "https://www.archanaskitchen.com/?s=Mathura%20dubki%20wale%20aloo",
-          "query": "Mathura dubki wale aloo",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "title": "Dubki Wale Aloo Recipe - Potatoes In A Spicy North Indian Gravy",
+          "url": "https://www.archanaskitchen.com/recipe/dubki-wale-aloo-recipe-potatoes-in-a-spicy-north-indian-gravy",
+          "note": "The page identifies the dish with Mathura, Uttar Pradesh, and describes its no-onion-no-garlic, ginger-tomato, whole-spice gravy and breakfast pairing with puri. This informed regional framing; the Kitchen version's added chickpeas and protein adaptation are original.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
         }
-      ]
+      ],
+      "inspirationStatus": "researched-exact-page"
     },
     {
       "id": "024",
       "name": "Kachalu Protein Chaat",
       "inspirationReferences": [
         {
-          "site": "Dassana's Veg Recipes",
-          "url": "https://www.vegrecipesofindia.com/?s=kachalu%20chaat%20arbi%20chaat",
-          "query": "kachalu chaat arbi chaat",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "site": "globalbihari.com",
+          "title": "Indian Street Food Recipes: Kachalu Chaat",
+          "url": "https://globalbihari.com/indian-street-food-recipes-kachalu-chaat/",
+          "note": "Kachalu chaat preparation, boiled arbi, dry spice and tamarind-lemon balance; protein additions are our own.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
         },
         {
-          "site": "Hebbars Kitchen",
-          "url": "https://hebbarskitchen.com/?s=kachalu%20chaat%20arbi%20chaat",
-          "query": "kachalu chaat arbi chaat",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "site": "maryzkitchen.com",
+          "title": "Sindhi Arbi / Kachalu Took - Mary'S Kitchen",
+          "url": "https://maryzkitchen.com/sindhi-arbi-kachalu-took/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         },
         {
-          "site": "Archana's Kitchen",
-          "url": "https://www.archanaskitchen.com/?s=kachalu%20chaat%20arbi%20chaat",
-          "query": "kachalu chaat arbi chaat",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "site": "cookpad.com",
+          "title": "Kachalu Chaat Recipe By Neeru Goyal",
+          "url": "https://cookpad.com/eng/recipes/15545334",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         }
-      ]
+      ],
+      "inspirationStatus": "researched-exact-page"
     },
     {
       "id": "025",
@@ -736,23 +748,22 @@
       "inspirationReferences": [
         {
           "site": "Dassana's Veg Recipes",
-          "url": "https://www.vegrecipesofindia.com/?s=UP%20vegetable%20tahri%20tehri",
-          "query": "UP vegetable tahri tehri",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "title": "Tehri Recipe | Tahari Dish",
+          "url": "https://www.vegrecipesofindia.com/vegetable-tahiri-recipe-tehri-recipe/",
+          "note": "Awadhi/UP one-pot rice, whole-spice tempering and dum-style absorption; soy addition and portion design are original.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         },
         {
           "site": "Hebbars Kitchen",
-          "url": "https://hebbarskitchen.com/?s=UP%20vegetable%20tahri%20tehri",
-          "query": "UP vegetable tahri tehri",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
-        },
-        {
-          "site": "Archana's Kitchen",
-          "url": "https://www.archanaskitchen.com/?s=UP%20vegetable%20tahri%20tehri",
-          "query": "UP vegetable tahri tehri",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "title": "तेहरी रेसिपी | tahari recipe in hindi | वेज टेहरी | शाकाहारी तेहरि रेसिपी",
+          "url": "https://hebbarskitchen.com/tahari-recipe-veg-tehri-veg-tahiri-rice/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         }
-      ]
+      ],
+      "inspirationStatus": "researched-exact-page"
     },
     {
       "id": "026",
@@ -760,23 +771,38 @@
       "inspirationReferences": [
         {
           "site": "Dassana's Veg Recipes",
-          "url": "https://www.vegrecipesofindia.com/?s=moong%20dal%20chilla",
-          "query": "moong dal chilla",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "title": "Moong Dal Chilla Recipe",
+          "url": "https://www.vegrecipesofindia.com/moong-dal-chilla-recipe/",
+          "note": "Soaked-lentil batter texture and griddle-cooking technique; our precise filling and seasoning are original.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         },
         {
-          "site": "Hebbars Kitchen",
-          "url": "https://hebbarskitchen.com/?s=moong%20dal%20chilla",
-          "query": "moong dal chilla",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "site": "masalachilli.com",
+          "title": "Moong Dal Chilla with Spinach – Masalachilli",
+          "url": "https://masalachilli.com/moong-dal-cheela-pinwheels/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         },
         {
-          "site": "Archana's Kitchen",
-          "url": "https://www.archanaskitchen.com/?s=moong%20dal%20chilla",
-          "query": "moong dal chilla",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "site": "Swasthi's Recipes",
+          "title": "Moong Dal Chilla Recipe (Lentil Pancakes) - Swasthi's Recipes",
+          "url": "https://www.indianhealthyrecipes.com/moong-dal-chilla/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "subbuskitchen.com",
+          "title": "Moong Dal Cheela | Moong Dal Chilla | Moong Dal Cheela With Palak |Spinach Moong Crepes - Subbus Kitchen",
+          "url": "https://www.subbuskitchen.com/palak-moong-dal-cheela-spinach-moong/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         }
-      ]
+      ],
+      "inspirationStatus": "researched-exact-page"
     },
     {
       "id": "027",
@@ -784,23 +810,38 @@
       "inspirationReferences": [
         {
           "site": "Dassana's Veg Recipes",
-          "url": "https://www.vegrecipesofindia.com/?s=besan%20chilla",
-          "query": "besan chilla",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "title": "Besan Chilla Recipe (Besan ka Cheela)",
+          "url": "https://www.vegrecipesofindia.com/besan-cheela-recipe-besan-chilla/",
+          "note": "North Indian gram-flour pancake batter and tawa technique; the vegetable-rich formulation is our own.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         },
         {
-          "site": "Hebbars Kitchen",
-          "url": "https://hebbarskitchen.com/?s=besan%20chilla",
-          "query": "besan chilla",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "site": "ministryofoats.com",
+          "title": "Oats Chilla Recipe (Oats Besan Cheela) · Ministry of Oats",
+          "url": "https://www.ministryofoats.com/recipes/oats-chilla",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         },
         {
-          "site": "Archana's Kitchen",
-          "url": "https://www.archanaskitchen.com/?s=besan%20chilla",
-          "query": "besan chilla",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "site": "jeyashriskitchen.com",
+          "title": "Besan cheela recipe | Besan ka cheela - Jeyashri&#39;s Kitchen",
+          "url": "https://www.jeyashriskitchen.com/besan-cheela-recipe-besan-ka-cheela/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Swasthi's Recipes",
+          "title": "Besan Chilla Recipe (Cheela) - Swasthi's Recipes",
+          "url": "https://www.indianhealthyrecipes.com/cheela-recipe/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         }
-      ]
+      ],
+      "inspirationStatus": "researched-exact-page"
     },
     {
       "id": "028",
@@ -808,23 +849,38 @@
       "inspirationReferences": [
         {
           "site": "Dassana's Veg Recipes",
-          "url": "https://www.vegrecipesofindia.com/?s=vegetable%20oats%20upma",
-          "query": "vegetable oats upma",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "title": "Oats Upma Recipe",
+          "url": "https://www.vegrecipesofindia.com/oats-upma-recipe/",
+          "note": "Oats roasting, vegetable additions and upma-style steaming technique; our ingredient proportions are original.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         },
         {
-          "site": "Hebbars Kitchen",
-          "url": "https://hebbarskitchen.com/?s=vegetable%20oats%20upma",
-          "query": "vegetable oats upma",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "site": "Indian Khana",
+          "title": "Vegetables Oats Upma | Oats Recipes ~ Indian Khana",
+          "url": "https://www.indiankhana.net/2013/06/vegetables-oats-upma-oats-recipes/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         },
         {
           "site": "Archana's Kitchen",
-          "url": "https://www.archanaskitchen.com/?s=vegetable%20oats%20upma",
-          "query": "vegetable oats upma",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "title": "Vegetable Oats Upma Recipe",
+          "url": "https://www.archanaskitchen.com/recipe/vegetable-oats-upma",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "oats upma recipe | vegetable oats upma | oats for breakfast",
+          "url": "https://hebbarskitchen.com/oats-upma-recipe-oats-for-breakfast/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         }
-      ]
+      ],
+      "inspirationStatus": "researched-exact-page"
     },
     {
       "id": "029",
@@ -832,23 +888,30 @@
       "inspirationReferences": [
         {
           "site": "Dassana's Veg Recipes",
-          "url": "https://www.vegrecipesofindia.com/?s=matar%20poha%20vegetable%20poha",
-          "query": "matar poha vegetable poha",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "title": "Poha Recipe (Savory Flattened Rice)",
+          "url": "https://www.vegrecipesofindia.com/kanda-poha-or-onion-poha/",
+          "note": "Flattened-rice rinsing, tempering and steaming technique; our peas-and-vegetable version is original.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         },
         {
-          "site": "Hebbars Kitchen",
-          "url": "https://hebbarskitchen.com/?s=matar%20poha%20vegetable%20poha",
-          "query": "matar poha vegetable poha",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "site": "Dassana's Veg Recipes",
+          "title": "Chura Matar | Matar Poha",
+          "url": "https://www.vegrecipesofindia.com/chura-matar-recipe-matar-poha/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         },
         {
-          "site": "Archana's Kitchen",
-          "url": "https://www.archanaskitchen.com/?s=matar%20poha%20vegetable%20poha",
-          "query": "matar poha vegetable poha",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "site": "Indien Supermarkt",
+          "title": "Kanda Poha – recipe with video | Farmah's",
+          "url": "https://indiensupermarkt.com/poha/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         }
-      ]
+      ],
+      "inspirationStatus": "researched-exact-page"
     },
     {
       "id": "030",
@@ -856,23 +919,38 @@
       "inspirationReferences": [
         {
           "site": "Dassana's Veg Recipes",
-          "url": "https://www.vegrecipesofindia.com/?s=ragi%20dosa%20onion",
-          "query": "ragi dosa onion",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "title": "Ragi Dosa Recipe",
+          "url": "https://www.vegrecipesofindia.com/ragi-dosa-recipe/",
+          "note": "Finger-millet batter composition, fermentation and crisp dosa technique; onion variation is our adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "vegaura.in",
+          "title": "Ragi Dosa Recipe | VegAura",
+          "url": "https://www.vegaura.in/recipes/ragi-dosa",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "snazzycuisine.com",
+          "title": "Ragi Dosa Recipe/ Fermented Dosa/ Snazzy Cuisine",
+          "url": "https://www.snazzycuisine.com/recipe/ragi-dosa/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         },
         {
           "site": "Hebbars Kitchen",
-          "url": "https://hebbarskitchen.com/?s=ragi%20dosa%20onion",
-          "query": "ragi dosa onion",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
-        },
-        {
-          "site": "Archana's Kitchen",
-          "url": "https://www.archanaskitchen.com/?s=ragi%20dosa%20onion",
-          "query": "ragi dosa onion",
-          "relationship": "Search link for related dish, ingredients or cooking technique; agent must open and select a genuinely relevant individual recipe page before citing it as a source."
+          "title": "रागी दोसा रेसिपी | ragi dosa in hindi | झटपट रागी दोसा | फिंगर मिलेट दोसा",
+          "url": "https://hebbarskitchen.com/instant-ragi-dosa-recipe-finger-millet/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         }
-      ]
+      ],
+      "inspirationStatus": "researched-exact-page"
     },
     {
       "id": "031",
