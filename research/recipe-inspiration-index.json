@@ -2597,6 +2597,167 @@
       "inspirationStatus": "researched-exact-page"
     },
     {
+      "id": "091",
+      "name": "Baingan Bharta",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Baingan Bharta Recipe (Smoky Mashed Eggplant)",
+          "url": "https://www.vegrecipesofindia.com/baingan-bharta-recipe-punjabi-baingan-bharta-recipe/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "बैंगन भरता रेसिपी | baingan bharta in hindi | बैंगन भरता | भुने हुए बैंगन भरता",
+          "url": "https://hebbarskitchen.com/baingan-bharta-recipe-baingan-ka-bharta/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "092",
+      "name": "Low-Oil Bhindi Masala",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Bhindi Masala Recipe (Restaurant Style Okra Masala)",
+          "url": "https://www.vegrecipesofindia.com/bhindi-masala/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Ladies Finger Curry | Bhindi Curry",
+          "url": "https://www.vegrecipesofindia.com/bhindi-masala-gravy-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "bhindi curry recipe | shahi bhindi masala gravy | shahi bhindi sabzi",
+          "url": "https://hebbarskitchen.com/bhindi-curry-shahi-bhindi-masala-gravy/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "093",
+      "name": "Lauki Kofta Curry",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Lauki Kofta Lauki Kofta Curry",
+          "url": "https://www.vegrecipesofindia.com/lauki-kofta-lauki-kofta-curry/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Lauki Kofta Recipe Bottle Gourd Kofta Curry",
+          "url": "https://hebbarskitchen.com/lauki-kofta-recipe-bottle-gourd-kofta-curry/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "094",
+      "name": "Baked Vegetable Kofta",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Veg Kofta Curry Recipe",
+          "url": "https://www.vegrecipesofindia.com/veg-kofta-curry-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "095",
+      "name": "Mushroom Matar",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Matar Mushroom Recipe",
+          "url": "https://www.vegrecipesofindia.com/matar-mushroom-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Matar Mushroom Recipe Mutter Mushroom",
+          "url": "https://hebbarskitchen.com/matar-mushroom-recipe-mutter-mushroom/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "096",
+      "name": "Light Dal Makhani",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Instant Pot Dal Makhani",
+          "url": "https://www.vegrecipesofindia.com/instant-pot-dal-makhani/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Punjabi Dal Makhani Recipe",
+          "url": "https://hebbarskitchen.com/punjabi-dal-makhani-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Dal Makhani Restaurant Style Recipe",
+          "url": "https://www.vegrecipesofindia.com/dal-makhani-restaurant-style-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "097",
+      "name": "Mixed Vegetable Korma",
+      "inspirationReferences": [
+        {
+          "site": "Wikipedia",
+          "title": "Korma",
+          "url": "https://en.wikipedia.org/wiki/Korma",
+          "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
+          "referenceType": "dish-background",
+          "linkCheck": "loaded-ok (MediaWiki API)"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "098",
       "name": "Tinda Masala",
       "inspirationReferences": [
@@ -2607,6 +2768,21 @@
           "note": "A North Indian one-pot tinda preparation using ajwain, ginger, tomato, green chilli, amchur and kasuri methi. It informed the sour-spice profile and pressure-cooking approach; the Kitchen recipe's measured ingredients and protein adaptation remain original.",
           "referenceType": "culinary-inspiration",
           "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "099",
+      "name": "Cabbage Peas Sabzi",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Patta Gobhi Matar (Cabbage Peas)",
+          "url": "https://www.vegrecipesofindia.com/bandh-gobi-matar-recipe-patta-gobhi-matar/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
         }
       ],
       "inspirationStatus": "researched-exact-page"
