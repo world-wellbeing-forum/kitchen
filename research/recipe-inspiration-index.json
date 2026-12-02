@@ -2185,6 +2185,165 @@
       "inspirationStatus": "researched-exact-page"
     },
     {
+      "id": "071",
+      "name": "Pumpkin Chana Soup",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Pumpkin Soup Recipe",
+          "url": "https://www.vegrecipesofindia.com/pumpkin-soup-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "ಕುಂಬಳಕಾಯಿ ಸೂಪ್ ರೆಸಿಪಿ | pumpkin soup in kannada",
+          "url": "https://hebbarskitchen.com/easy-creamy-pumpkin-soup-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "072",
+      "name": "Sweet Corn Edamame Soup",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Sweet Corn Soup Recipe",
+          "url": "https://www.vegrecipesofindia.com/sweet-corn-soup-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "ಸ್ವೀಟ್ ಕಾರ್ನ್ ಸೂಪ್ ರೆಸಿಪಿ | sweet corn soup in kannada",
+          "url": "https://hebbarskitchen.com/easy-sweet-corn-soup-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "073",
+      "name": "Broccoli White Bean Soup",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Veg Cream Of Broccoli Soup",
+          "url": "https://www.vegrecipesofindia.com/veg-cream-of-broccoli-soup/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "074",
+      "name": "Clear Vegetable Manchow Soup",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Veg Manchow Soup Recipe",
+          "url": "https://www.vegrecipesofindia.com/veg-manchow-soup-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "manchow soup recipe | veg manchow soup | vegetable manchow recipe",
+          "url": "https://hebbarskitchen.com/veg-manchow-soup-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "075",
+      "name": "Mulligatawny Lentil Soup",
+      "inspirationReferences": [
+        {
+          "site": "Wikipedia",
+          "title": "Mulligatawny",
+          "url": "https://en.wikipedia.org/wiki/Mulligatawny",
+          "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
+          "referenceType": "dish-background",
+          "linkCheck": "loaded-ok (MediaWiki API)"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "076",
+      "name": "Beetroot Coconut Soup",
+      "inspirationReferences": [
+        {
+          "site": "Hebbars Kitchen",
+          "title": "beetroot soup recipe | beetroot and carrot soup| beet soup recipe",
+          "url": "https://hebbarskitchen.com/beetroot-soup-recipe-beet-carrot-soup/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "077",
+      "name": "Thai Tofu Vegetable Soup",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Tom Yum Soup Recipe",
+          "url": "https://www.vegrecipesofindia.com/tom-yum-soup-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "078",
+      "name": "Tuscan Bean Soup",
+      "inspirationReferences": [
+        {
+          "site": "Wikipedia",
+          "title": "Ribollita",
+          "url": "https://en.wikipedia.org/wiki/Ribollita",
+          "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
+          "referenceType": "dish-background",
+          "linkCheck": "loaded-ok (MediaWiki API)"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "079",
+      "name": "Miso Tofu Soup",
+      "inspirationReferences": [
+        {
+          "site": "Wikipedia",
+          "title": "Miso soup",
+          "url": "https://en.wikipedia.org/wiki/Miso_soup",
+          "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
+          "referenceType": "dish-background",
+          "linkCheck": "loaded-ok (MediaWiki API)"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "080",
       "name": "Cauliflower Pepper Soup",
       "inspirationReferences": [
