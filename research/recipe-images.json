@@ -234,14 +234,15 @@
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Methi_Paratha_by_Fatima.jpg/960px-Methi_Paratha_by_Fatima.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   "37": {
-    "creator": "Status 401",
+    "creator": "Status 401 (Wikimedia Commons username)",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "localFile": false,
     "match": "exact",
     "page": "https://commons.wikimedia.org/wiki/File:Homemade_masala_oats_India.jpg",
     "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Homemade_masala_oats_India.jpg/960px-Homemade_masala_oats_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Homemade_masala_oats_India.jpg/960px-Homemade_masala_oats_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "note": "The Commons file page identifies the uploader/author as the account “Status 401”; this is the actual account name, not an HTTP status code. CC BY-SA 4.0."
   },
   "41": {
     "creator": "Maharana7573",
@@ -1064,14 +1065,15 @@
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Tasty_Buddha_Bowl_with_Falafel_-_Dyke_Road_Park_Cafe_2025-05-09.jpg/960px-Tasty_Buddha_Bowl_with_Falafel_-_Dyke_Road_Park_Cafe_2025-05-09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   "185": {
-    "creator": "Unknown (see file page)",
+    "creator": "Stu Spivack (original photograph), modified by Rainer Zenz",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
     "localFile": false,
-    "match": "exact",
+    "match": "similar",
     "page": "https://commons.wikimedia.org/wiki/File:Bowl%27o%27Coleslaw_modified.jpg",
     "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Bowl%27o%27Coleslaw_modified.jpg/960px-Bowl%27o%27Coleslaw_modified.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Bowl%27o%27Coleslaw_modified.jpg/960px-Bowl%27o%27Coleslaw_modified.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "note": "The Commons file page identifies Stu Spivack as the original photographer and records this as a modified version edited by Rainer Zenz. The image depicts coleslaw, so it is marked as a similar illustration rather than an exact match for the Kitchen's edamame-and-tofu slaw. CC BY-SA 2.0."
   },
   "187": {
     "creator": "Kanikatwl",
@@ -1434,14 +1436,15 @@
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Vegan_Quinoa_Bowl_%2844040185371%29.jpg/960px-Vegan_Quinoa_Bowl_%2844040185371%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   "258": {
-    "creator": "Status 401",
+    "creator": "Status 401 (Wikimedia Commons username)",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "localFile": false,
     "match": "exact",
     "page": "https://commons.wikimedia.org/wiki/File:Homemade_Paneer_Bhurji_cooked_in_pan_India.jpg",
     "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Homemade_Paneer_Bhurji_cooked_in_pan_India.jpg/960px-Homemade_Paneer_Bhurji_cooked_in_pan_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Homemade_Paneer_Bhurji_cooked_in_pan_India.jpg/960px-Homemade_Paneer_Bhurji_cooked_in_pan_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "note": "The Commons file page identifies the uploader/author as the account “Status 401”; this is the actual account name, not an HTTP status code. CC BY-SA 4.0."
   },
   "261": {
     "creator": "Upendra Kanda",

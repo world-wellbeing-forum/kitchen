@@ -1567,6 +1567,29 @@
         }
       ],
       "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "304",
+      "name": "Bihari Dal Pitha with Soya-Chana Filling",
+      "inspirationReferences": [
+        {
+          "site": "Archana's Kitchen",
+          "title": "Bihari Dal Pitha Recipe (Traditional Bihari Delicacy)",
+          "url": "https://www.archanaskitchen.com/recipe/bihari-dal-pitha-recipe-traditional-bihari-delicacy",
+          "note": "Reviewed the Bihari rice-dough dumpling, spiced coarse chana-dal filling, low-oil pan-cooking of the filling and steaming method. The Kitchen version uses measured rice flour and adds hydrated soy granules; its quantities and steps are original.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        },
+        {
+          "site": "The Steaming Pot",
+          "title": "Pitha: Steamed Dumplings from Bihar",
+          "url": "https://www.steamingpot.com/pitha-steamed-dumplings-from-bihar/",
+          "note": "Reviewed the Bihar-specific half-moon rice-flour dumpling, coarse chana-dal filling, warm hot-water dough and stovetop steamer cues. The soy addition and measured formula are original; no source text or quantities are copied.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
     }
   ]
 }

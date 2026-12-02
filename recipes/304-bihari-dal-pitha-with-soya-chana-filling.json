@@ -1,0 +1,160 @@
+{
+  "id": 304,
+  "name": "Bihari Dal Pitha with Soya-Chana Filling",
+  "category": "Bihari Breakfast & Snacks",
+  "cuisine": "Bihari; Eastern Indian home cooking",
+  "region": "Bihar, India",
+  "servings": 6,
+  "portionSize": "2 small pithas per serving; 12 pithas total",
+  "vegan": true,
+  "eggFree": true,
+  "nutFree": true,
+  "allergens": [
+    "Contains soy; check packaged soy granules and asafoetida for added ingredients and cross-contact."
+  ],
+  "protein": 15,
+  "cal": 268,
+  "carbs": 46,
+  "fiber": 7,
+  "fat": 4,
+  "saturatedFat": 0.5,
+  "calorieCalculation": "fiber-adjusted-atwater",
+  "prep": 30,
+  "cook": 25,
+  "mins": 55,
+  "activeTimeMinutes": 55,
+  "soakTimeMinutes": 240,
+  "soakTimeLabel": "4 hours (passive)",
+  "totalElapsedMinutes": 295,
+  "totalElapsedLabel": "4 hours 55 minutes including the soak",
+  "totalTime": "4 hours 55 minutes including the 4-hour soak; 55 minutes active",
+  "methodLabel": "Stovetop + steamer method",
+  "equipment": [
+    "Kitchen scale and measuring spoons",
+    "Bowl for soaking chana dal",
+    "Heatproof bowl for hydrating soy granules",
+    "Mixer-grinder or small food processor",
+    "Wide kadai or heavy skillet",
+    "Large mixing bowl and sturdy spoon",
+    "Steamer basket with lid",
+    "Damp clean kitchen towel"
+  ],
+  "ingredients": [
+    "180 g white rice flour",
+    "150 g dry chana dal (split Bengal gram), rinsed and soaked for 4 hours; drain well",
+    "90 g dry fine soy granules (textured vegetable protein)",
+    "250 ml boiling water to hydrate the soy granules; drain and squeeze after soaking",
+    "300 ml boiling water to start the rice-flour dough, plus up to 40 ml extra hot water if needed",
+    "2 litres water for the steamer",
+    "10 ml (2 tsp) canola oil, divided",
+    "½ tsp cumin seeds",
+    "½ tsp ajwain (carom seeds)",
+    "¼ tsp ground turmeric",
+    "⅛ tsp asafoetida (hing); check the label for wheat-containing fillers",
+    "2 green chillies (about 10 g), finely chopped",
+    "12 g fresh ginger, finely grated",
+    "12 g garlic, finely chopped",
+    "¼ tsp freshly ground black pepper",
+    "1 tbsp chopped fresh coriander leaves",
+    "½ tsp fine salt, or to taste"
+  ],
+  "steps": [
+    "Rinse the chana dal and soak it in plenty of cool water for 4 hours. Drain thoroughly. Put the dry soy granules in a heatproof bowl, pour over 250 ml boiling water, cover for 8–10 minutes, then drain and squeeze out excess water.",
+    "Pulse the drained chana dal with the garlic, ginger, green chillies, cumin, ajwain, turmeric, black pepper and salt. Keep the mixture coarse and granular rather than making a smooth paste; add only 1–2 teaspoons of water if the grinder needs help.",
+    "Heat 1 teaspoon of the canola oil in a wide kadai over medium-low heat. Add the hing, then the coarse dal mixture. Cook for 8–10 minutes, stirring and scraping the pan. If the dal still feels firm, add 2 tablespoons of water, cover for 2–3 minutes and continue cooking until the filling is fully cooked and crumbly.",
+    "Add the hydrated soy granules and chopped coriander. Stir-fry for another 3–4 minutes so the soy is seasoned and the filling is fairly dry. Spread it on a plate to cool; a wet filling can split the rice wrappers.",
+    "Bring 300 ml water to a boil with the remaining 1 teaspoon of canola oil and a pinch of the measured salt. Put the rice flour in a heatproof bowl. Pour in the boiling water gradually while stirring with a sturdy spoon until a shaggy dough forms. Cover and rest for 10 minutes.",
+    "When the dough is warm enough to handle, knead until smooth and pliable. Add extra hot water a tablespoon at a time only if it cracks. Keep the dough covered with a damp clean towel while shaping so the surface does not dry out.",
+    "Divide the dough into 12 equal portions. Flatten each into a 3–4 inch disc, place about 1 heaped tablespoon of cooled filling in the centre, fold into a half-moon and pinch the edges firmly closed. If a wrapper cracks, smooth it with damp fingertips and reseal.",
+    "Lightly oil the steamer basket. Bring the steamer water to a steady boil, arrange the pithas in a single layer with a little space between them, cover and steam for about 15–18 minutes. They are ready when the wrapper no longer looks powdery, feels set and springs back gently when pressed. Check one; steam a few minutes longer if the centre or wrapper still looks underdone.",
+    "Serve hot with coriander-mint chutney and a generous side of non-starchy vegetables. Count the rice-flour wrapper and chana dal filling as carbohydrate foods; soy granules also contribute carbohydrate. Two pithas make one recipe serving."
+  ],
+  "note": "Bihari dal pitha is a regional steamed rice-flour dumpling traditionally filled with a coarse, spiced chana-dal mixture. This original World Wellbeing Kitchen adaptation adds hydrated soy granules for more plant protein, uses measured canola oil instead of ghee, and keeps the pithas steamed rather than fried. It is a modern adaptation, not a claim to reproduce every household or regional version.",
+  "adaptationNotes": [
+    "The soy granules are a non-traditional addition; the regional identity comes from the rice wrapper, coarse spiced chana-dal filling, half-moon shaping and steaming.",
+    "Canola oil replaces the small amount of ghee or oil used in some household versions; the measured total is 2 teaspoons for the full batch.",
+    "Keep the filling dry and fully cooked before shaping. A wet filling or a dry rice dough makes the pithas more likely to split.",
+    "The recipe is naturally vegan, egg-free and nut-free. Use a hing product without wheat flour if gluten avoidance is also required."
+  ],
+  "veganOption": "The base recipe is naturally vegan; no dairy, ghee or egg is used.",
+  "servingGuidance": "Serve 2 pithas with non-starchy vegetables and coriander-mint chutney. The rice-flour wrapper is a grain carbohydrate and the chana dal is both a protein and carbohydrate contributor; soy granules also contribute carbohydrate. Treat the two pithas as the meal's grain-and-pulse portion rather than automatically adding rice or roti. A practical plate can place non-starchy vegetables across about half the plate, with the pithas and their filling counted in the remaining carbohydrate/protein portions. Individual carbohydrate needs vary.",
+  "nutritionMethod": "Approximate per-serving values are calculated from weighed dry ingredients before hydration. Chana dal uses ICMR-NIN Indian Food Composition Tables 2017 code B001 (per 100 g: 21.55 g protein, 5.31 g fat, 15.15 g total dietary fibre, 46.72 g available carbohydrate and 1377 kJ energy); for total-carbohydrate reporting, available carbohydrate and fibre are added. White rice flour uses USDA FoodData Central SR Legacy FDC 169714; dry textured vegetable protein uses USDA FDC FNDDS 2707451; canola oil uses USDA FDC SR Legacy 172336. Small quantities of garlic, ginger, chillies and spices are estimated from standard USDA ingredient entries. Rounded values use a fibre-adjusted Atwater cross-check; they are approximate, not laboratory results. Hydration water is drained from the soy granules and does not add nutrients.",
+  "nutritionStatus": "ingredient-level estimate; not laboratory-tested",
+  "editorialStatus": "draft-requires-kitchen-testing",
+  "testingStatus": "not-kitchen-tested",
+  "image": null,
+  "imagePath": null,
+  "imageStatus": "pending-no-licensed-dish-specific-photo",
+  "imageCredit": null,
+  "inspirationStatus": "researched-exact-page",
+  "inspirationReferences": [
+    {
+      "site": "Archana's Kitchen",
+      "title": "Bihari Dal Pitha Recipe (Traditional Bihari Delicacy)",
+      "url": "https://www.archanaskitchen.com/recipe/bihari-dal-pitha-recipe-traditional-bihari-delicacy",
+      "note": "Reviewed the Bihari rice-dough dumpling, spiced coarse chana-dal filling, low-oil pan-cooking of the filling and steaming method. The Kitchen version uses measured rice flour and adds hydrated soy granules; its quantities and steps are original.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    },
+    {
+      "site": "The Steaming Pot",
+      "title": "Pitha: Steamed Dumplings from Bihar",
+      "url": "https://www.steamingpot.com/pitha-steamed-dumplings-from-bihar/",
+      "note": "Reviewed the Bihar-specific half-moon rice-flour dumpling, coarse chana-dal filling, warm hot-water dough and stovetop steamer cues. The soy addition and measured formula are original; no source text or quantities are copied.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    }
+  ],
+  "nutritionReferences": [
+    {
+      "publisher": "ICMR-National Institute of Nutrition",
+      "title": "Indian Food Composition Tables 2017 — Table 1, Bengal gram dal (B001)",
+      "url": "https://nin.res.in/ebooks/IFCT2017_16122024.pdf#page=2",
+      "referenceType": "ingredient-nutrition-data",
+      "note": "Official Indian food-composition data for dry Bengal gram dal: protein, total fat, total dietary fibre, available carbohydrate and energy. Total carbohydrate in this recipe is calculated as available carbohydrate plus fibre."
+    },
+    {
+      "publisher": "USDA FoodData Central",
+      "title": "Rice flour, white, unenriched — FDC 169714",
+      "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169714/nutrients",
+      "referenceType": "ingredient-nutrition-data",
+      "note": "Ingredient-level data scaled to 180 g dry rice flour."
+    },
+    {
+      "publisher": "USDA FoodData Central",
+      "title": "Textured vegetable protein, dry — FDC 2707451 (FNDDS)",
+      "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/2707451/nutrients",
+      "referenceType": "ingredient-nutrition-data",
+      "note": "Dry soy-granule data scaled to 90 g; hydration water is drained."
+    },
+    {
+      "publisher": "USDA FoodData Central",
+      "title": "Oil, canola — FDC 172336 (SR Legacy)",
+      "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/172336/nutrients",
+      "referenceType": "ingredient-nutrition-data",
+      "note": "Canola-oil data scaled to the measured 10 ml."
+    },
+    {
+      "publisher": "American Diabetes Association",
+      "title": "Plan Your Diabetes Plate",
+      "url": "https://diabetes.org/sites/default/files/2025-07/Nutrition_DFH_Diabetes-Plate-Flyer.pdf",
+      "referenceType": "dietary-guidance",
+      "note": "Used as a visual portion framework: non-starchy vegetables, protein foods and quality carbohydrate foods in separate plate portions."
+    },
+    {
+      "publisher": "American Diabetes Association",
+      "title": "Get to Know Carbs",
+      "url": "https://diabetes.org/food-nutrition/understanding-carbs/get-to-know-carbs",
+      "referenceType": "dietary-guidance",
+      "note": "Supports counting grains and legumes as carbohydrate foods as well as sources of protein and fibre."
+    },
+    {
+      "publisher": "ICMR-National Institute of Nutrition",
+      "title": "Dietary Guidelines for Indians (2024)",
+      "url": "https://nin.res.in/dietaryguidelines/pdfjs/locale/DGI_2024.pdf",
+      "referenceType": "dietary-guidance",
+      "note": "Applied guidance on dietary variety, combining cereal and pulse foods, vegetables, and using oils/fats in moderation."
+    }
+  ],
+  "originalDevelopment": true
+}
