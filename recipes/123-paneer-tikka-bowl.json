@@ -30,16 +30,9 @@
     "Add the paneer, drizzle with chutney and serve with lemon."
   ],
   "note": "A balanced bowl: protein, whole grain and raw vegetables.",
-  "inspirationReferences": [
-    {
-      "site": "Wikipedia",
-      "title": "Tikka",
-      "url": "https://en.wikipedia.org/wiki/Tikka",
-      "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
-      "referenceType": "dish-background",
-      "linkCheck": "loaded-ok (MediaWiki API)"
-    }
-  ],
+  "inspirationReferences": [],
   "editorialStatus": "draft-requires-kitchen-testing",
-  "nutritionStatus": "estimate"
+  "nutritionStatus": "estimate",
+  "inspirationStatus": "pending-individual-recipe-page",
+  "inspirationPendingReason": "The existing Wikipedia Tikka background page is not an individual recipe page. No specific paneer tikka bowl recipe page has been verified as culinary inspiration."
 }
