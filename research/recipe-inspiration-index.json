@@ -3065,6 +3065,37 @@
       "inspirationStatus": "researched-exact-page"
     },
     {
+      "id": "113",
+      "name": "Paneer Peas Masala",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Matar Paneer Recipe (Mutter Paneer)",
+          "url": "https://www.vegrecipesofindia.com/matar-paneer/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Aloo Matar Paneer Recipe",
+          "url": "https://www.vegrecipesofindia.com/aloo-matar-paneer-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Matar Paneer Recipe Restaurant Style",
+          "url": "https://hebbarskitchen.com/matar-paneer-recipe-restaurant-style/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "114",
       "name": "Crispy Tofu Bites",
       "inspirationReferences": [
@@ -3075,6 +3106,222 @@
           "note": "Reviewed the explicit tofu substitution, besan or cornstarch coating options and oven/stovetop grilling technique. This informed the baked tofu format; the paprika-cumin seasoning and bite-size coating are original.",
           "referenceType": "culinary-inspiration",
           "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "115",
+      "name": "Hariyali Paneer",
+      "inspirationReferences": [
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Hariyali Paneer Tikka Paneer Hariyali",
+          "url": "https://hebbarskitchen.com/hariyali-paneer-tikka-paneer-hariyali/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Hariyali Paneer Tikka Recipe",
+          "url": "https://www.vegrecipesofindia.com/hariyali-paneer-tikka-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "116",
+      "name": "Tofu Pepper Fry",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Mushroom Pepper Fry Recipe",
+          "url": "https://www.vegrecipesofindia.com/mushroom-pepper-fry-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Mushroom Pepper Fry Recipe Pepper",
+          "url": "https://hebbarskitchen.com/mushroom-pepper-fry-recipe-pepper/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "117",
+      "name": "Paneer Stuffed Peppers",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Stuffed Capsicum Recipe | Bharwa Shimla Mirch",
+          "url": "https://www.vegrecipesofindia.com/stuffed-capsicum-recipe-bharwan-shimla-mirch/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "s7ap1.scene7.com",
+          "title": "Protein-Packed Moong Dal Chilla With Stuffed Paneer Bhurji",
+          "url": "https://s7ap1.scene7.com/is/image/itcportalprod/Moong%20Dal%20Chilla%20With%20Stuffed%20Paneer%20Bhurji%20Banner%20web",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Stuffed Capsicum Recipe Bharwa Capsicum",
+          "url": "https://hebbarskitchen.com/stuffed-capsicum-recipe-bharwa-capsicum/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Stuffed Capsicum Bajji Recipe",
+          "url": "https://hebbarskitchen.com/stuffed-capsicum-bajji-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "118",
+      "name": "Smoky Tofu Kebabs",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Rajma Kebab",
+          "url": "https://www.vegrecipesofindia.com/rajma-kebab-recipe/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Veg Kabab Recipe Veg Kebab Recipe",
+          "url": "https://hebbarskitchen.com/veg-kabab-recipe-veg-kebab-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "119",
+      "name": "Paneer Lababdar Light",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Paneer Lababdar Recipe Restaurant Style",
+          "url": "https://www.vegrecipesofindia.com/paneer-lababdar-recipe-restaurant-style/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Restaurant Style Paneer Lababdar Recipe",
+          "url": "https://hebbarskitchen.com/restaurant-style-paneer-lababdar-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "120",
+      "name": "Tofu Saag",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Sarson Ka Saag",
+          "url": "https://www.vegrecipesofindia.com/sarson-ka-saag/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Sarson Ka Saag Recipe Sarson Da Saag",
+          "url": "https://hebbarskitchen.com/sarson-ka-saag-recipe-sarson-da-saag/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "121",
+      "name": "Paneer Mushroom Skillet",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Mushroom Paneer Masala Recipe",
+          "url": "https://www.vegrecipesofindia.com/mushroom-paneer-masala-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Dhingri Dolma Recipe Awadhi Mushroom Paneer Recipe",
+          "url": "https://www.vegrecipesofindia.com/dhingri-dolma-recipe-awadhi-mushroom-paneer-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "122",
+      "name": "Baked Tofu Manchurian",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Idli Manchurian",
+          "url": "https://www.vegrecipesofindia.com/idli-manchurian-recipe/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Gobi Manchurian Dry Recipe",
+          "url": "https://www.vegrecipesofindia.com/gobi-manchurian-dry-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Gobi Manchurian Gravy Recipe",
+          "url": "https://hebbarskitchen.com/gobi-manchurian-gravy-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Dry Gobi Manchurian Recipe",
+          "url": "https://hebbarskitchen.com/dry-gobi-manchurian-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
         }
       ],
       "inspirationStatus": "researched-exact-page"
