@@ -42,6 +42,15 @@ const inspirationPending=R.filter(r=>!Array.isArray(r.inspirationReferences)||!r
 const inspirationInvalid=R.flatMap(r=>(r.inspirationReferences||[]).filter(ref=>!ref.site||!ref.title||!ref.url||!ref.note||String(ref.url||'').includes('/search/')||/[?&]s=/i.test(String(ref.url||''))).map(ref=>r.id+' '+r.name+' -> '+(ref.url||'missing URL')));
 console.log('inspiration refs pending:',inspirationPending.length,inspirationPending.join('; ')||'none');
 console.log('invalid inspiration refs:',inspirationInvalid.length,inspirationInvalid.join('; ')||'none');
+
+const indexPath=root+'research/recipe-inspiration-index.json';
+const index=JSON.parse(fs.readFileSync(indexPath,'utf8'));
+const indexIds=new Set((index.recipes||[]).map(x=>String(x.id).padStart(3,'0')));
+const indexMissing=man.map(f=>f.match(/(\\d{3})-/)[1]).filter(id=>!indexIds.has(id));
+const indexInvalid=(index.recipes||[]).flatMap(x=>(x.inspirationReferences||[]).filter(ref=>!ref.site||!ref.title||!ref.url||!ref.note||/[?&]s=|\\/search(?:\\/|$)/i.test(ref.url||'')).map(ref=>String(x.id).padStart(3,'0')+' '+x.name+' -> '+(ref.url||'missing URL')));
+console.log('inspiration index coverage:',index.recipes.length,'of',man.length);
+console.log('inspiration index missing entries:',indexMissing.length,indexMissing.join(', ')||'none');
+console.log('inspiration index invalid refs:',indexInvalid.length,indexInvalid.join('; ')||'none');
 console.log('P>=15:',R.filter(r=>r.protein>=15).length,' P10-14:',R.filter(r=>r.protein>=10&&r.protein<15).length,' P<10:',R.filter(r=>r.protein<10).map(r=>r.id+' '+r.name+' '+r.protein).join('; ')||0);
 console.log('C>45:',R.filter(r=>r.carbs>45).map(r=>r.id+' '+r.name+' '+r.carbs).join('; ')||0);
 console.log('fibre<5:',R.filter(r=>r.fiber<5).length,' vegan:',R.filter(r=>r.vegan).length,' veg:',R.filter(r=>!r.vegan).length);
