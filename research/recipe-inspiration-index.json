@@ -2819,6 +2819,68 @@
       "inspirationStatus": "researched-exact-page"
     },
     {
+      "id": "101",
+      "name": "Methi Malai Tofu",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Methi Malai Paneer (Restaurant Style)",
+          "url": "https://www.vegrecipesofindia.com/methi-malai-paneer-recipe/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Methi Matar Malai Recipe Methi Matar Malai",
+          "url": "https://www.vegrecipesofindia.com/methi-matar-malai-recipe-methi-matar-malai/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Methi Matar Malai Recipe",
+          "url": "https://hebbarskitchen.com/methi-matar-malai-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "103",
+      "name": "Vegetable Kolhapuri",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Veg Kolhapuri Recipe",
+          "url": "https://www.vegrecipesofindia.com/veg-kolhapuri-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Paneer Kolhapuri Recipe",
+          "url": "https://www.vegrecipesofindia.com/paneer-kolhapuri-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Spicy Paneer Kolhapuri Recipe Gravy",
+          "url": "https://hebbarskitchen.com/spicy-paneer-kolhapuri-recipe-gravy/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "104",
       "name": "Sindhi Sai Bhaji",
       "inspirationReferences": [
@@ -2834,6 +2896,106 @@
       "inspirationStatus": "researched-exact-page"
     },
     {
+      "id": "105",
+      "name": "Gujarati Undhiyu",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Undhiyu Recipe Gujarati Undhiyu Recipe",
+          "url": "https://www.vegrecipesofindia.com/undhiyu-recipe-gujarati-undhiyu-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "106",
+      "name": "Tandoori Paneer Tikka",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Paneer Tikka Recipe (Oven & Tawa)",
+          "url": "https://www.vegrecipesofindia.com/paneer-tikka-recipe-paneer-tikka/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Hariyali Paneer Tikka Paneer Hariyali",
+          "url": "https://hebbarskitchen.com/hariyali-paneer-tikka-paneer-hariyali/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Malai Paneer Tikka Recipe",
+          "url": "https://www.vegrecipesofindia.com/malai-paneer-tikka-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "108",
+      "name": "Achari Paneer Skewers",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Achari Paneer Recipe",
+          "url": "https://www.vegrecipesofindia.com/achari-paneer-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Easy Achari Paneer Tikka Recipe Tawa",
+          "url": "https://hebbarskitchen.com/easy-achari-paneer-tikka-recipe-tawa/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "109",
+      "name": "Chilli Garlic Tofu",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Chilli Paneer Restaurant Style Recipe",
+          "url": "https://www.vegrecipesofindia.com/chilli-paneer-restaurant-style-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Easy Chilli Paneer Gravy Recipe",
+          "url": "https://hebbarskitchen.com/easy-chilli-paneer-gravy-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Restaurant Style Chilli Paneer Recipe",
+          "url": "https://hebbarskitchen.com/restaurant-style-chilli-paneer-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "110",
       "name": "Ginger Garlic Tofu Stir-Fry",
       "inspirationReferences": [
@@ -2844,6 +3006,60 @@
           "note": "Reviewed the explicit firm-tofu substitution, dry surface preparation, cornstarch seasoning and pan-frying approach, alongside ginger, garlic and soy-seasoned aromatics. The vegetable combination and low-oil stir-fry proportions here are original.",
           "referenceType": "culinary-inspiration",
           "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "111",
+      "name": "Paneer Bhurji Wrap",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Palak Paneer Bhurji",
+          "url": "https://www.vegrecipesofindia.com/palak-paneer-bhurji-recipe/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Paneer Bhurji Sandwich Recipe",
+          "url": "https://www.vegrecipesofindia.com/paneer-bhurji-sandwich-recipe/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Amritsari Paneer Bhurji Recipe",
+          "url": "https://hebbarskitchen.com/amritsari-paneer-bhurji-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Easy Dry Paneer Bhurji Recipe",
+          "url": "https://hebbarskitchen.com/easy-dry-paneer-bhurji-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "112",
+      "name": "Tofu Makhani",
+      "inspirationReferences": [
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Paneer Makhani Recipe Paneer Makhanwala",
+          "url": "https://hebbarskitchen.com/paneer-makhani-recipe-paneer-makhanwala/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
         }
       ],
       "inspirationStatus": "researched-exact-page"

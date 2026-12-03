@@ -32,16 +32,9 @@
     "Season with salt and finish with coriander."
   ],
   "note": "Jackfruit gives a meaty texture; the soy chunks lift the protein to a main-meal level.",
-  "inspirationReferences": [
-    {
-      "site": "Wikipedia",
-      "title": "Rogan josh",
-      "url": "https://en.wikipedia.org/wiki/Rogan_josh",
-      "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
-      "referenceType": "dish-background",
-      "linkCheck": "loaded-ok (MediaWiki API)"
-    }
-  ],
+  "inspirationReferences": [],
   "editorialStatus": "draft-requires-kitchen-testing",
-  "nutritionStatus": "estimate"
+  "nutritionStatus": "estimate",
+  "inspirationStatus": "pending-individual-recipe-page",
+  "inspirationPendingReason": "The existing Wikipedia background link is not an individual recipe page. No dish-specific recipe page has yet been verified; do not count this as completed culinary inspiration."
 }

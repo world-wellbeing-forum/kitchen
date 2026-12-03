@@ -31,16 +31,9 @@
   ],
   "note": "Pressing the tofu removes water so it browns and turns firm rather than steaming.",
   "methodLabel": "Air-fryer method",
-  "inspirationReferences": [
-    {
-      "site": "Wikipedia",
-      "title": "Tikka",
-      "url": "https://en.wikipedia.org/wiki/Tikka",
-      "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
-      "referenceType": "dish-background",
-      "linkCheck": "loaded-ok (MediaWiki API)"
-    }
-  ],
+  "inspirationReferences": [],
   "editorialStatus": "draft-requires-kitchen-testing",
-  "nutritionStatus": "estimate"
+  "nutritionStatus": "estimate",
+  "inspirationStatus": "pending-individual-recipe-page",
+  "inspirationPendingReason": "The existing Wikipedia background link is not an individual recipe page. No dish-specific recipe page has yet been verified; do not count this as completed culinary inspiration."
 }
