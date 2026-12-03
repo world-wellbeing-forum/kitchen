@@ -56,6 +56,6 @@
   "nutritionStatus": "estimate",
   "cal": 270,
   "mins": 30,
-  "imageStatus": "pending-exact-image",
-  "imagePendingReason": "Generated aloo-methi candidate did not visibly include the recipe's tofu and roasted-chana additions; held back rather than presenting an incomplete depiction as exact."
+  "imageStatus": "approved-ai-image-awaiting-repository-upload",
+  "imagePendingReason": "An accurate AI-generated illustrative candidate was created and validated locally on 2026-12-03; the binary has not yet been committed, so no active image path is assigned."
 }
