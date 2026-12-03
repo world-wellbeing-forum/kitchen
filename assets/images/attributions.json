@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-01",
+  "updatedOn": "2026-12-03",
   "policy": "Every prior external image reference is retained here for audit. Only unique exact images with complete creator, source and licence metadata remain active on the site. filePath null means the image has not been mirrored locally.",
   "summary": {
     "recipeCount": 303,
@@ -13,17 +13,17 @@
     "metadataIncompleteRecords": 4,
     "recipesWithNoImageReferenceBeforeCleanup": 70,
     "pendingRecipesAfterCleanup": 141,
-    "generatedThisRun": 0,
+    "generatedThisRun": 1,
     "sourcedAndIndividuallyVerifiedThisRun": 0,
-    "validatedThisRun": 2,
+    "validatedThisRun": 1,
     "localFilesAddedThisRun": 2,
-    "note": "Two AI-generated illustrative images created on 2026-11-29 were uploaded as local WebP assets and validated on 2026-12-01. They are illustrative images, not photographs of actual cooked batches. Both recipe JSON records and the image map reference the local files; no third-party photo licence is asserted.",
-    "lastRunDate": "2026-12-01",
+    "note": "One accurate AI-generated illustrative image for recipe 003 was created and validated locally on 2026-12-03. Binary upload is still pending; it is not active on the site.",
+    "lastRunDate": "2026-12-03",
     "exactLocalFilesAddedThisRun": 2,
     "similarLocalFilesAddedThisRun": 0,
-    "acceptedGeneratedAwaitingUpload": 0,
+    "acceptedGeneratedAwaitingUpload": 1,
     "heldOrRejectedGeneratedCandidates": 3,
-    "uploadedGeneratedThisRun": 2
+    "uploadedGeneratedThisRun": 0
   },
   "records": [
     {
@@ -3388,6 +3388,23 @@
       "sha256": "ba908a5fee88cbcfbe5bd95fee8597f035f2bb1b361ff3c3e124c66500fca46a",
       "generatedBy": "OpenAI image generation",
       "generationId": "8107782e-f08d-4b40-afa6-8c9b48ce0d53"
+    },
+    {
+      "recipeId": 3,
+      "filePath": null,
+      "creator": null,
+      "sourceUrl": null,
+      "licenseName": "AI-generated illustration (not a third-party licensed photograph)",
+      "licenseUrl": null,
+      "sourceTitle": "Aloo Methi with Tofu and Roasted Chana",
+      "match": "exact",
+      "status": "approved-awaiting-repository-upload",
+      "activeOnSite": false,
+      "sourceType": "ai-generated",
+      "generatedOn": "2026-12-03",
+      "generationId": "98a0454c-380a-4616-8aa8-98e47b2c9fc1",
+      "sha256": "2ffa809dd76f8449302f86fe04628fe0b293201377280351532b7ec92b2d4a0d",
+      "note": "Illustrative AI-generated food image. Depicts potato, methi, tofu and roasted chana; not a photograph of an actual cooked batch."
     }
   ]
 }
