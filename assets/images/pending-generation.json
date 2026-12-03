@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-01",
+  "updatedOn": "2026-12-03",
   "policy": "Only exact single-dish images are published. AI-generated images are labelled illustrative; reused images require verified creator and licence metadata.",
   "candidates": [
     {
@@ -28,15 +28,6 @@
       "generationId": "8107782e-f08d-4b40-afa6-8c9b48ce0d53"
     },
     {
-      "recipeId": 3,
-      "recipeName": "Aloo Methi with Tofu and Roasted Chana",
-      "stagedFilename": "recipe_003.webp",
-      "generationId": "344e4e08-370f-4371-9451-cd8e80a5a9db",
-      "generatedOn": "2026-11-29",
-      "status": "held-incomplete-ingredient-depiction",
-      "reason": "Tofu and roasted chana are not clearly visible."
-    },
-    {
       "recipeId": 4,
       "recipeName": "Gobhi Matar",
       "stagedFilename": "recipe_004.webp",
@@ -53,6 +44,16 @@
       "generatedOn": "2026-11-29",
       "status": "not-published",
       "reason": "Derived from a multi-panel render; the existing Commons reference remains preferable."
+    },
+    {
+      "recipeId": 3,
+      "recipeName": "Aloo Methi with Tofu and Roasted Chana",
+      "stagedFilename": "recipe_003.webp",
+      "generationId": "98a0454c-380a-4616-8aa8-98e47b2c9fc1",
+      "generatedOn": "2026-12-03",
+      "status": "approved-awaiting-repository-upload",
+      "validation": "WebP decoded successfully; 320x240; 16288 bytes; SHA-256 2ffa809dd76f8449302f86fe04628fe0b293201377280351532b7ec92b2d4a0d. AI-generated illustrative image, not a photograph of an actual cooked batch.",
+      "repositoryPath": "assets/images/recipes/003.webp"
     }
   ]
 }
