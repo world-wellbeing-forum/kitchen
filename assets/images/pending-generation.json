@@ -51,9 +51,8 @@
       "stagedFilename": "recipe_003.webp",
       "generationId": "98a0454c-380a-4616-8aa8-98e47b2c9fc1",
       "generatedOn": "2026-12-03",
-      "status": "committed-and-active",
-      "validation": "WebP decoded successfully; 320x240; 16288 bytes; SHA-256 2ffa809dd76f8449302f86fe04628fe0b293201377280351532b7ec92b2d4a0d.",
-      "repositoryPath": "assets/images/recipes/003.webp",
+      "status": "approved-awaiting-repository-upload",
+      "validation": "Local WebP decoded successfully; 320x240; 16288 bytes; SHA-256 2ffa809dd76f8449302f86fe04628fe0b293201377280351532b7ec92b2d4a0d. Binary transfer to GitHub not verified; not published.",
       "sha256": "2ffa809dd76f8449302f86fe04628fe0b293201377280351532b7ec92b2d4a0d",
       "bytes": 16288
     }

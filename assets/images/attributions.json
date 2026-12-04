@@ -16,14 +16,14 @@
     "generatedThisRun": 1,
     "sourcedAndIndividuallyVerifiedThisRun": 0,
     "validatedThisRun": 1,
-    "localFilesAddedThisRun": 1,
-    "note": "Recipe 003 AI-generated illustration uploaded as a local WebP and activated. It is illustrative, not an actual cooked-batch photograph.",
+    "localFilesAddedThisRun": 0,
+    "note": "Recipe 003 image is locally validated but not published; GitHub binary transfer was not verified, so no image is active.",
     "lastRunDate": "2026-12-04",
     "exactLocalFilesAddedThisRun": 2,
     "similarLocalFilesAddedThisRun": 0,
-    "acceptedGeneratedAwaitingUpload": 0,
+    "acceptedGeneratedAwaitingUpload": 1,
     "heldOrRejectedGeneratedCandidates": 3,
-    "uploadedGeneratedThisRun": 1
+    "uploadedGeneratedThisRun": 0
   },
   "records": [
     {
@@ -35,9 +35,9 @@
       "licenseName": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceTitle": "Aloo Methi Bhaji",
-      "match": "superseded",
+      "match": "similar",
       "duplicateSourceRecipeIds": [],
-      "status": "superseded-by-ai-generated-local-illustration",
+      "status": "not-used-similar-base-dish-does-not-show-tofu-or-roasted-chana",
       "activeOnSite": false
     },
     {
@@ -3388,23 +3388,6 @@
       "sha256": "ba908a5fee88cbcfbe5bd95fee8597f035f2bb1b361ff3c3e124c66500fca46a",
       "generatedBy": "OpenAI image generation",
       "generationId": "8107782e-f08d-4b40-afa6-8c9b48ce0d53"
-    },
-    {
-      "recipeId": 3,
-      "filePath": null,
-      "creator": null,
-      "sourceUrl": null,
-      "licenseName": "AI-generated illustration (not a third-party licensed photograph)",
-      "licenseUrl": null,
-      "sourceTitle": "Aloo Methi with Tofu and Roasted Chana",
-      "match": "exact",
-      "status": "approved-awaiting-repository-upload",
-      "activeOnSite": false,
-      "sourceType": "ai-generated",
-      "generatedOn": "2026-12-03",
-      "generationId": "98a0454c-380a-4616-8aa8-98e47b2c9fc1",
-      "sha256": "2ffa809dd76f8449302f86fe04628fe0b293201377280351532b7ec92b2d4a0d",
-      "note": "Illustrative AI-generated food image. Depicts potato, methi, tofu and roasted chana; not a photograph of an actual cooked batch."
     },
     {
       "recipeId": 3,
