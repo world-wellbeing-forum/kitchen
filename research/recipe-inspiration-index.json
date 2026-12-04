@@ -3350,6 +3350,122 @@
       "inspirationStatus": "researched-exact-page"
     },
     {
+      "id": "125",
+      "name": "Grilled Paneer Millet Bowl",
+      "inspirationReferences": [
+        {
+          "site": "Hebbars Kitchen",
+          "title": "paneer sandwich recipe | how to make grilled paneer sandwich recipe",
+          "url": "https://hebbarskitchen.com/grilled-paneer-sandwich-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "126",
+      "name": "Masoor Dal Tadka",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Moong Dal Recipe (Yellow Moong Dal Tadka)",
+          "url": "https://www.vegrecipesofindia.com/moong-dal-tadka/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Masoor Dal Easy Masoor Dal",
+          "url": "https://www.vegrecipesofindia.com/masoor-dal-easy-masoor-dal/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Lasooni Dal Tadka Recipe Dal Lasooni",
+          "url": "https://hebbarskitchen.com/lasooni-dal-tadka-recipe-dal-lasooni/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Dal Tadka Recipe Yellow Dal Tadka",
+          "url": "https://hebbarskitchen.com/dal-tadka-recipe-yellow-dal-tadka/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "128",
+      "name": "Panchmel Dal",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Panchmel Dal Panchratna Dal Rajasthani Dal",
+          "url": "https://www.vegrecipesofindia.com/panchmel-dal-panchratna-dal-rajasthani-dal/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Panchmel Dal Recipe Pancharatna Dal",
+          "url": "https://hebbarskitchen.com/panchmel-dal-recipe-pancharatna-dal/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "130",
+      "name": "Kala Chana Masala",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Kala Chana Chaat (Black Chickpeas Chaat)",
+          "url": "https://www.vegrecipesofindia.com/kala-chana-chaat/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Kala Chana Recipe (Black Chickpea Curry)",
+          "url": "https://www.vegrecipesofindia.com/kala-chana-curry-recipe/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "kala chana recipe | black chana masala recipe | black chickpeas curry",
+          "url": "https://hebbarskitchen.com/kala-chana-recipe-black-chana-masala/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "black chana chaat recipe | kala chana chaat | black chickpeas chaat",
+          "url": "https://hebbarskitchen.com/black-chana-chaat-recipe-kala-chana/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "131",
       "name": "White Bean Palak Curry",
       "inspirationReferences": [
@@ -3365,6 +3481,60 @@
       "inspirationStatus": "researched-exact-page"
     },
     {
+      "id": "132",
+      "name": "Moth Bean Usal",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Chawli Usal",
+          "url": "https://www.vegrecipesofindia.com/chawli-usal/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Usal Recipe Maharashtrian Usal Recipe",
+          "url": "https://www.vegrecipesofindia.com/usal-recipe-maharashtrian-usal-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "mugachi usal recipe | sprouted moong dal curry | spicy moong sprout sabzi",
+          "url": "https://hebbarskitchen.com/mugachi-usal-recipe-sprouted-moong-dal/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "133",
+      "name": "Light Matki Misal",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Misal Pav (Misal Recipe)",
+          "url": "https://www.vegrecipesofindia.com/misal-pav-recipe-misal-pav/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Spicy Maharashtrian Misal Pav Recipe",
+          "url": "https://hebbarskitchen.com/spicy-maharashtrian-misal-pav-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "134",
       "name": "Adzuki Bean Curry",
       "inspirationReferences": [
@@ -3375,6 +3545,21 @@
           "note": "Reviewed the Punjabi onion-ginger-tomato masala, whole-spice seasoning and slow simmer used for a North Indian bean curry. Adzuki beans are a deliberate non-traditional substitution; this is not presented as a traditional rajma or adzuki dish.",
           "referenceType": "culinary-inspiration",
           "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "136",
+      "name": "Chickpea Spinach Curry",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Palak Chole Recipe Palak Chole",
+          "url": "https://www.vegrecipesofindia.com/palak-chole-recipe-palak-chole/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
         }
       ],
       "inspirationStatus": "researched-exact-page"
