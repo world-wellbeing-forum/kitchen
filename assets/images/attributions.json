@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-03",
+  "updatedOn": "2026-12-04",
   "policy": "Every prior external image reference is retained here for audit. Only unique exact images with complete creator, source and licence metadata remain active on the site. filePath null means the image has not been mirrored locally.",
   "summary": {
     "recipeCount": 303,
@@ -16,14 +16,14 @@
     "generatedThisRun": 1,
     "sourcedAndIndividuallyVerifiedThisRun": 0,
     "validatedThisRun": 1,
-    "localFilesAddedThisRun": 2,
-    "note": "One accurate AI-generated illustrative image for recipe 003 was created and validated locally on 2026-12-03. Binary upload is still pending; it is not active on the site.",
-    "lastRunDate": "2026-12-03",
+    "localFilesAddedThisRun": 1,
+    "note": "Recipe 003 AI-generated illustration uploaded as a local WebP and activated. It is illustrative, not an actual cooked-batch photograph.",
+    "lastRunDate": "2026-12-04",
     "exactLocalFilesAddedThisRun": 2,
     "similarLocalFilesAddedThisRun": 0,
-    "acceptedGeneratedAwaitingUpload": 1,
+    "acceptedGeneratedAwaitingUpload": 0,
     "heldOrRejectedGeneratedCandidates": 3,
-    "uploadedGeneratedThisRun": 0
+    "uploadedGeneratedThisRun": 1
   },
   "records": [
     {
@@ -35,10 +35,10 @@
       "licenseName": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceTitle": "Aloo Methi Bhaji",
-      "match": "exact",
+      "match": "superseded",
       "duplicateSourceRecipeIds": [],
-      "status": "active-exact-metadata-present-not-reverified-this-run",
-      "activeOnSite": true
+      "status": "superseded-by-ai-generated-local-illustration",
+      "activeOnSite": false
     },
     {
       "recipeId": 4,
@@ -3405,6 +3405,24 @@
       "generationId": "98a0454c-380a-4616-8aa8-98e47b2c9fc1",
       "sha256": "2ffa809dd76f8449302f86fe04628fe0b293201377280351532b7ec92b2d4a0d",
       "note": "Illustrative AI-generated food image. Depicts potato, methi, tofu and roasted chana; not a photograph of an actual cooked batch."
+    },
+    {
+      "recipeId": 3,
+      "filePath": "assets/images/recipes/003.webp",
+      "creator": null,
+      "sourceUrl": null,
+      "licenseName": "AI-generated illustration (not a third-party licensed photograph)",
+      "licenseUrl": null,
+      "sourceTitle": "Aloo Methi with Tofu and Roasted Chana — AI-generated illustration",
+      "match": "exact",
+      "status": "ai-generated-local-validated",
+      "activeOnSite": true,
+      "generatedOn": "2026-12-03",
+      "generationId": "98a0454c-380a-4616-8aa8-98e47b2c9fc1",
+      "sha256": "2ffa809dd76f8449302f86fe04628fe0b293201377280351532b7ec92b2d4a0d",
+      "dimensions": "320x240",
+      "bytes": 16288,
+      "note": "Illustrative AI-generated image depicting potato, methi, tofu and roasted chana; not a photograph of an actual cooked batch."
     }
   ]
 }

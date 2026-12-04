@@ -56,6 +56,6 @@
   "nutritionStatus": "estimate",
   "cal": 270,
   "mins": 30,
-  "imageStatus": "approved-ai-image-awaiting-repository-upload",
-  "imagePendingReason": "An accurate AI-generated illustrative candidate was created and validated locally on 2026-12-03; the binary has not yet been committed, so no active image path is assigned."
+  "imageStatus": "ai-generated-illustration-local-validated",
+  "image": "/assets/images/recipes/003.webp"
 }

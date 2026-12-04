@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-03",
+  "updatedOn": "2026-12-04",
   "policy": "Only exact single-dish images are published. AI-generated images are labelled illustrative; reused images require verified creator and licence metadata.",
   "candidates": [
     {
@@ -51,9 +51,11 @@
       "stagedFilename": "recipe_003.webp",
       "generationId": "98a0454c-380a-4616-8aa8-98e47b2c9fc1",
       "generatedOn": "2026-12-03",
-      "status": "approved-awaiting-repository-upload",
-      "validation": "WebP decoded successfully; 320x240; 16288 bytes; SHA-256 2ffa809dd76f8449302f86fe04628fe0b293201377280351532b7ec92b2d4a0d. AI-generated illustrative image, not a photograph of an actual cooked batch.",
-      "repositoryPath": "assets/images/recipes/003.webp"
+      "status": "committed-and-active",
+      "validation": "WebP decoded successfully; 320x240; 16288 bytes; SHA-256 2ffa809dd76f8449302f86fe04628fe0b293201377280351532b7ec92b2d4a0d.",
+      "repositoryPath": "assets/images/recipes/003.webp",
+      "sha256": "2ffa809dd76f8449302f86fe04628fe0b293201377280351532b7ec92b2d4a0d",
+      "bytes": 16288
     }
   ]
 }

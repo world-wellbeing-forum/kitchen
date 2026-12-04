@@ -24,14 +24,18 @@
     "note": "Illustrative AI-generated image of coarse green-pea matar nimona with tofu cubes and soy granules; not a photograph of an actual cooked batch."
   },
   "3": {
-    "creator": "Fatimahope",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
+    "creator": null,
+    "license": "AI-generated illustration (not a third-party licensed photograph)",
+    "licenseUrl": null,
+    "localFile": true,
     "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Aloo_Methi_Bhaji.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Aloo_Methi_Bhaji.jpg/960px-Aloo_Methi_Bhaji.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    "page": null,
+    "sourceType": "ai-generated",
+    "url": "/assets/images/recipes/003.webp",
+    "generatedOn": "2026-12-03",
+    "generationId": "98a0454c-380a-4616-8aa8-98e47b2c9fc1",
+    "sha256": "2ffa809dd76f8449302f86fe04628fe0b293201377280351532b7ec92b2d4a0d",
+    "note": "Illustrative AI-generated image of aloo methi with visible tofu crumble and roasted chana; not a photograph of an actual cooked batch."
   },
   "4": {
     "creator": "やましこ",
