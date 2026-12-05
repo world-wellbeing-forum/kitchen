@@ -53,6 +53,6 @@
   ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "imageStatus": "sourced-external",
-  "imagePendingReason": "An existing individually licensed Commons kathal image remains active; a generated multi-panel crop was not published."
+  "imageStatus": "pending-exact-image",
+  "imagePendingReason": "The available Commons photograph depicts plain kathal sabzi and does not show the recipe's soy chunks; retained as a similar base-dish reference only, not an exact image."
 }
