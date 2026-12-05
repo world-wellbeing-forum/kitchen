@@ -3404,6 +3404,36 @@
       "inspirationStatus": "researched-exact-page"
     },
     {
+      "id": "127",
+      "name": "Whole Green Moong Curry",
+      "inspirationReferences": [
+        {
+          "title": "Moong Dal Dhokla | Green Gram Dhokla",
+          "site": "Dassana's Veg Recipes",
+          "url": "https://www.vegrecipesofindia.com/moong-dal-dhokla-recipe/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation."
+        },
+        {
+          "title": "Green Moong Dal (Green Gram Curry)",
+          "site": "Dassana's Veg Recipes",
+          "url": "https://www.vegrecipesofindia.com/whole-green-moong-dal-recipe/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation."
+        },
+        {
+          "title": "Green Peas Moong Dal Chilla – A Simple Indian Breakfast – Healthy Indian Kitchen",
+          "site": "healthyindi.wordpress.com",
+          "url": "https://healthyindi.wordpress.com/2026/11/19/green-peas-moong-dal-chilla/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation."
+        },
+        {
+          "title": "Green Moong Sprouts Dosa Recipe",
+          "site": "Hebbars Kitchen",
+          "url": "https://hebbarskitchen.com/green-moong-sprouts-dosa-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation."
+        }
+      ]
+    },
+    {
       "id": "128",
       "name": "Panchmel Dal",
       "inspirationReferences": [
@@ -3425,6 +3455,36 @@
         }
       ],
       "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "129",
+      "name": "Lobia Tomato Curry",
+      "inspirationReferences": [
+        {
+          "title": "Alasanda Vada Recipe Black Eyed Peas",
+          "site": "Hebbars Kitchen",
+          "url": "https://hebbarskitchen.com/alasanda-vada-recipe-black-eyed-peas/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation."
+        },
+        {
+          "title": "Chawli Usal",
+          "site": "Dassana's Veg Recipes",
+          "url": "https://www.vegrecipesofindia.com/chawli-usal/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation."
+        },
+        {
+          "title": "Lobia Recipe Punjabi Lobia",
+          "site": "Dassana's Veg Recipes",
+          "url": "https://www.vegrecipesofindia.com/lobia-recipe-punjabi-lobia/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation."
+        },
+        {
+          "title": "Lobia Recipe Lobia Masla Rongi Recipe",
+          "site": "Hebbars Kitchen",
+          "url": "https://hebbarskitchen.com/lobia-recipe-lobia-masla-rongi-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation."
+        }
+      ]
     },
     {
       "id": "130",
@@ -3563,6 +3623,138 @@
         }
       ],
       "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "137",
+      "name": "Urad Dal with Lauki",
+      "inspirationReferences": [
+        {
+          "title": "Lauki Chana Dal | Biharirasoi",
+          "site": "abhasbiharichowka.wordpress.com",
+          "url": "https://abhasbiharichowka.wordpress.com/2012/01/31/lauki-chana-dal/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation."
+        },
+        {
+          "title": "Lauki chana dal · JuntoPlan recipe",
+          "site": "juntoplan.com",
+          "url": "https://juntoplan.com/recipes/lauki-chana-dal",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation."
+        },
+        {
+          "title": "Lauki Chana Dal - Cook with Ambarish",
+          "site": "cookwithambarish.com",
+          "url": "https://www.cookwithambarish.com/recipes/lauki-chana-dal",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation."
+        },
+        {
+          "title": "Lauki Chana Dal Recipe - Whisk Affair",
+          "site": "Whisk Affair",
+          "url": "https://www.whiskaffair.com/lauki-chana-dal/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation."
+        }
+      ]
+    },
+    {
+      "id": "138",
+      "name": "Horse Gram Rasam",
+      "inspirationReferences": [
+        {
+          "title": "Kollu Rasam Recipe Kollu Soup Recipe",
+          "site": "Hebbars Kitchen",
+          "url": "https://hebbarskitchen.com/kollu-rasam-recipe-kollu-soup-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation."
+        }
+      ]
+    },
+    {
+      "id": "139",
+      "name": "Mixed Sprout Curry",
+      "inspirationReferences": [
+        {
+          "title": "Sprouts Curry Recipe",
+          "site": "Dassana's Veg Recipes",
+          "url": "https://www.vegrecipesofindia.com/mixed-sprouts-curry-recipe/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation."
+        },
+        {
+          "title": "Mixed Bean Sprouts Mixed Sprouts",
+          "site": "Dassana's Veg Recipes",
+          "url": "https://www.vegrecipesofindia.com/mixed-bean-sprouts-mixed-sprouts/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation."
+        },
+        {
+          "title": "स्प्राउट्स करी रेसिपी | sprouts curry in hindi | अंकुरित मूंग की सब्जी",
+          "site": "Hebbars Kitchen",
+          "url": "https://hebbarskitchen.com/sprouts-curry-recipe-moong-sprouts-sabzi/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation."
+        }
+      ]
+    },
+    {
+      "id": "140",
+      "name": "Green Pea Dal",
+      "inspirationReferences": [
+        {
+          "title": "Green Peas Moong Dal Chilla – A Simple Indian Breakfast – Healthy Indian Kitchen",
+          "site": "healthyindi.wordpress.com",
+          "url": "https://healthyindi.wordpress.com/2026/11/19/green-peas-moong-dal-chilla/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation."
+        },
+        {
+          "title": "Matar Ki Dal Recipe Green Peas Dal",
+          "site": "Hebbars Kitchen",
+          "url": "https://hebbarskitchen.com/matar-ki-dal-recipe-green-peas-dal/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation."
+        }
+      ]
+    },
+    {
+      "id": "141",
+      "name": "Toor Dal with Vegetables",
+      "inspirationReferences": [
+        {
+          "title": "Mullangi Sambar (Radish Sambar)",
+          "site": "Dassana's Veg Recipes",
+          "url": "https://www.vegrecipesofindia.com/radish-sambar-mullangi-sambar/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation."
+        },
+        {
+          "title": "Onion Sambar (Vengaya Sambar)",
+          "site": "Dassana's Veg Recipes",
+          "url": "https://www.vegrecipesofindia.com/vengaya-sambar-recipe-onion-sambar/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation."
+        },
+        {
+          "title": "Dal Fry Recipe Dal Recipe Arhar Dal Fry",
+          "site": "Hebbars Kitchen",
+          "url": "https://hebbarskitchen.com/dal-fry-recipe-dal-recipe-arhar-dal-fry/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation."
+        }
+      ]
+    },
+    {
+      "id": "145",
+      "name": "Baked Falafel with Yogurt Dip",
+      "inspirationReferences": [
+        {
+          "title": "Falafel Recipe Chickpea Falafel Recipe",
+          "site": "Dassana's Veg Recipes",
+          "url": "https://www.vegrecipesofindia.com/falafel-recipe-chickpea-falafel-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation."
+        },
+        {
+          "title": "Green Falafel Vegan Falafel",
+          "site": "Dassana's Veg Recipes",
+          "url": "https://www.vegrecipesofindia.com/green-falafel-vegan-falafel/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation."
+        },
+        {
+          "title": "Falafel Recipe Easy Chickpea Falafel",
+          "site": "Hebbars Kitchen",
+          "url": "https://hebbarskitchen.com/falafel-recipe-easy-chickpea-falafel/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation."
+        }
+      ]
     },
     {
       "id": "172",
