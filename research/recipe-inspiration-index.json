@@ -4104,6 +4104,36 @@
       "inspirationStatus": "researched-exact-page"
     },
     {
+      "id": "175",
+      "name": "Sprouted Moong Salad",
+      "inspirationReferences": [
+        {
+          "title": "Moong Sprouts Salad",
+          "site": "spicingyourlife.com",
+          "url": "https://www.spicingyourlife.com/moong-sprouts-salad/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation."
+        },
+        {
+          "title": "Sprouted Moong Salad - foodtopia",
+          "site": "foodtopia.co.in",
+          "url": "https://foodtopia.co.in/veg-recipes/salad-recipes/sprouted-moong-salad/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation."
+        },
+        {
+          "title": "Sprouted Moong Salad Recipe | VegAura",
+          "site": "vegaura.in",
+          "url": "https://www.vegaura.in/recipes/sprouted-moong-salad",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation."
+        },
+        {
+          "title": "Sprouted Moong Salad — Indian Recipe · FriendsPantry",
+          "site": "friendspantry.com",
+          "url": "https://friendspantry.com/recipes/sprouted-moong-salad/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation."
+        }
+      ]
+    },
+    {
       "id": "176",
       "name": "Black Bean Corn Bowl",
       "inspirationReferences": [
@@ -4140,6 +4170,48 @@
         }
       ],
       "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "182",
+      "name": "Millet Tabbouleh",
+      "inspirationReferences": [
+        {
+          "title": "Tabbouleh Tabouli",
+          "site": "Dassana's Veg Recipes",
+          "url": "https://www.vegrecipesofindia.com/tabbouleh-tabouli/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation."
+        }
+      ]
+    },
+    {
+      "id": "185",
+      "name": "Cabbage Carrot Slaw",
+      "inspirationReferences": [
+        {
+          "title": "Cabbage Coleslaw",
+          "site": "Dassana's Veg Recipes",
+          "url": "https://www.vegrecipesofindia.com/cabbage-coleslaw/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation."
+        },
+        {
+          "title": "Veg Coleslaw Sandwich Recipe",
+          "site": "Dassana's Veg Recipes",
+          "url": "https://www.vegrecipesofindia.com/veg-coleslaw-sandwich-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation."
+        }
+      ]
+    },
+    {
+      "id": "186",
+      "name": "Baked Methi Muthia",
+      "inspirationReferences": [
+        {
+          "title": "Methi Muthia Steamed Methi Muthia Fried",
+          "site": "Dassana's Veg Recipes",
+          "url": "https://www.vegrecipesofindia.com/methi-muthia-steamed-methi-muthia-fried/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation."
+        }
+      ]
     },
     {
       "id": "210",
