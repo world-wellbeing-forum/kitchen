@@ -3919,6 +3919,138 @@
       ]
     },
     {
+      "id": "162",
+      "name": "Barnyard Millet Pongal",
+      "inspirationReferences": [
+        {
+          "title": "Little Millet Pongal Recipe – Saame Pongal",
+          "site": "organicmandya.com",
+          "url": "https://organicmandya.com/blogs/recipes/millet-pongal",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation."
+        },
+        {
+          "title": "Millet Pongal Recipe - Ven & Sakkarai Pongal",
+          "site": "tpnmillets.com",
+          "url": "https://tpnmillets.com/recipes/millet-pongal/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation."
+        },
+        {
+          "title": "Little Millet Pongal Recipe | Samai Pongal | Millet Pongal",
+          "site": "thetastesofindia.com",
+          "url": "https://thetastesofindia.com/little-millet-pongal-recipe/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation."
+        },
+        {
+          "title": "Millet Ven Pongal — Recipe | Pasumai Thottam",
+          "site": "pasumaithottam.com",
+          "url": "https://pasumaithottam.com/recipes/millet-pongal",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation."
+        }
+      ]
+    },
+    {
+      "id": "164",
+      "name": "Millet Tomato Bath",
+      "inspirationReferences": [
+        {
+          "title": "Tomato Rice Recipe",
+          "site": "Dassana's Veg Recipes",
+          "url": "https://www.vegrecipesofindia.com/tomato-rice-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation."
+        },
+        {
+          "title": "Tomato Rice Recipe Easy Tomato Rice",
+          "site": "Dassana's Veg Recipes",
+          "url": "https://www.vegrecipesofindia.com/tomato-rice-recipe-easy-tomato-rice/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation."
+        },
+        {
+          "title": "Tomato Chitranna Recipe Tomato Rice",
+          "site": "Hebbars Kitchen",
+          "url": "https://hebbarskitchen.com/tomato-chitranna-recipe-tomato-rice/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation."
+        },
+        {
+          "title": "Tomato Rice Recipe Thakali Rice",
+          "site": "Hebbars Kitchen",
+          "url": "https://hebbarskitchen.com/tomato-rice-recipe-thakali-rice/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation."
+        }
+      ]
+    },
+    {
+      "id": "166",
+      "name": "Chickpea Cucumber Bowl",
+      "inspirationReferences": [
+        {
+          "title": "Chickpea Salad",
+          "site": "Dassana's Veg Recipes",
+          "url": "https://www.vegrecipesofindia.com/chickpea-salad/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation."
+        }
+      ]
+    },
+    {
+      "id": "169",
+      "name": "Warm Lentil Beet Salad",
+      "inspirationReferences": [
+        {
+          "title": "Roasted Caulilini, Paneer, Mixed Lentil Salad – Sach Foods",
+          "site": "sachfoods.com",
+          "url": "https://sachfoods.com/blogs/paneerrecipes/roasted-caulilini-paneer-mixed-lentil-salad",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation."
+        }
+      ]
+    },
+    {
+      "id": "170",
+      "name": "Mediterranean Bean Bowl",
+      "inspirationReferences": [
+        {
+          "title": "Sprouted Moong Beans Salad Recipe by Laxmi Deshmukh - Cookpad",
+          "site": "cookpad.com",
+          "url": "https://cookpad.com/eng/recipes/11588941",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation."
+        },
+        {
+          "title": "sprout salad recipe | how to make moong bean sprout salad - weight loss",
+          "site": "Hebbars Kitchen",
+          "url": "https://hebbarskitchen.com/sprout-salad-recipe-moong-bean-sprout/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation."
+        }
+      ]
+    },
+    {
+      "id": "171",
+      "name": "Indian Kachumber Protein Bowl",
+      "inspirationReferences": [
+        {
+          "title": "Moong Sprouts Salad",
+          "site": "spicingyourlife.com",
+          "url": "https://www.spicingyourlife.com/moong-sprouts-salad/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation."
+        },
+        {
+          "title": "Sprouted Moong Salad - foodtopia",
+          "site": "foodtopia.co.in",
+          "url": "https://foodtopia.co.in/veg-recipes/salad-recipes/sprouted-moong-salad/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation."
+        },
+        {
+          "title": "Sprouted Moong Salad Recipe | VegAura",
+          "site": "vegaura.in",
+          "url": "https://www.vegaura.in/recipes/sprouted-moong-salad",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation."
+        },
+        {
+          "title": "Sprouted Moong Salad — Indian Recipe · FriendsPantry",
+          "site": "friendspantry.com",
+          "url": "https://friendspantry.com/recipes/sprouted-moong-salad/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation."
+        }
+      ]
+    },
+    {
       "id": "172",
       "name": "Grilled Paneer Grain Bowl",
       "inspirationReferences": [
