@@ -3757,6 +3757,168 @@
       ]
     },
     {
+      "id": "148",
+      "name": "Brown Rice Peas Pulao",
+      "inspirationReferences": [
+        {
+          "title": "Matar Pulao Peas Pulao Recipe",
+          "site": "Dassana's Veg Recipes",
+          "url": "https://www.vegrecipesofindia.com/matar-pulao-peas-pulao-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation."
+        },
+        {
+          "title": "Aloo Matar Pulao Recipe",
+          "site": "Hebbars Kitchen",
+          "url": "https://hebbarskitchen.com/aloo-matar-pulao-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation."
+        }
+      ]
+    },
+    {
+      "id": "149",
+      "name": "Bajra Vegetable Khichdi",
+      "inspirationReferences": [
+        {
+          "title": "Bajra Khichdi Recipe",
+          "site": "Dassana's Veg Recipes",
+          "url": "https://www.vegrecipesofindia.com/bajra-khichdi-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation."
+        }
+      ]
+    },
+    {
+      "id": "153",
+      "name": "Millet Curd Rice",
+      "inspirationReferences": [
+        {
+          "title": "Curd Rice",
+          "site": "Dassana's Veg Recipes",
+          "url": "https://www.vegrecipesofindia.com/curd-rice/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation."
+        },
+        {
+          "title": "Daddojanam Recipe Andhra Style Curd Rice",
+          "site": "Hebbars Kitchen",
+          "url": "https://hebbarskitchen.com/daddojanam-recipe-andhra-style-curd-rice/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation."
+        }
+      ]
+    },
+    {
+      "id": "154",
+      "name": "Brown Rice Tofu Biryani",
+      "inspirationReferences": [
+        {
+          "title": "Kathal Biryani (Jackfruit Biryani)",
+          "site": "Dassana's Veg Recipes",
+          "url": "https://www.vegrecipesofindia.com/kathal-biryani-recipe-jackfruit-biryani-recipe/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation."
+        },
+        {
+          "title": "Aloo Biryani | Potato Biryani",
+          "site": "Dassana's Veg Recipes",
+          "url": "https://www.vegrecipesofindia.com/dum-aloo-biryani-recipe/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation."
+        },
+        {
+          "title": "Veg Biryani Cooker Vegetable Biryani",
+          "site": "Hebbars Kitchen",
+          "url": "https://hebbarskitchen.com/veg-biryani-cooker-vegetable-biryani/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation."
+        }
+      ]
+    },
+    {
+      "id": "155",
+      "name": "Quinoa Chickpea Biryani",
+      "inspirationReferences": [
+        {
+          "title": "Chole Biryani Recipe Chana Biryani",
+          "site": "Dassana's Veg Recipes",
+          "url": "https://www.vegrecipesofindia.com/chole-biryani-recipe-chana-biryani/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation."
+        }
+      ]
+    },
+    {
+      "id": "156",
+      "name": "Vegetable Dalia Khichdi",
+      "inspirationReferences": [
+        {
+          "title": "Dalia Recipe | Daliya Khichdi",
+          "site": "Dassana's Veg Recipes",
+          "url": "https://www.vegrecipesofindia.com/dalia-recipe/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation."
+        },
+        {
+          "title": "Daliya Khicdi Recipe Broken Wheat Recipe",
+          "site": "Hebbars Kitchen",
+          "url": "https://hebbarskitchen.com/daliya-khicdi-recipe-broken-wheat-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation."
+        },
+        {
+          "title": "Dalia Upma Recipe Broken Wheat Upma",
+          "site": "Hebbars Kitchen",
+          "url": "https://hebbarskitchen.com/dalia-upma-recipe-broken-wheat-upma/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation."
+        }
+      ]
+    },
+    {
+      "id": "157",
+      "name": "Ragi Mudde with Sambar",
+      "inspirationReferences": [
+        {
+          "title": "Ragi Mudde",
+          "site": "Dassana's Veg Recipes",
+          "url": "https://www.vegrecipesofindia.com/ragi-mudde/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation."
+        },
+        {
+          "title": "Ragi Mudde Recipe Ragi Ball Recipe",
+          "site": "Hebbars Kitchen",
+          "url": "https://hebbarskitchen.com/ragi-mudde-recipe-ragi-ball-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation."
+        }
+      ]
+    },
+    {
+      "id": "159",
+      "name": "Buckwheat Khichdi",
+      "inspirationReferences": [
+        {
+          "title": "Buckwheat Khichdi Recipe Kuttu Ki Khichdi",
+          "site": "Dassana's Veg Recipes",
+          "url": "https://www.vegrecipesofindia.com/buckwheat-khichdi-recipe-kuttu-ki-khichdi/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation."
+        }
+      ]
+    },
+    {
+      "id": "160",
+      "name": "Wild Rice Mushroom Pilaf",
+      "inspirationReferences": [
+        {
+          "title": "Mushroom Rice",
+          "site": "Dassana's Veg Recipes",
+          "url": "https://www.vegrecipesofindia.com/mushroom-rice/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation."
+        },
+        {
+          "title": "Mushroom Fried Rice Recipe",
+          "site": "Dassana's Veg Recipes",
+          "url": "https://www.vegrecipesofindia.com/mushroom-fried-rice-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation."
+        },
+        {
+          "title": "Mushroom Rice Recipe Mushroom Pulav",
+          "site": "Hebbars Kitchen",
+          "url": "https://hebbarskitchen.com/mushroom-rice-recipe-mushroom-pulav/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation."
+        }
+      ]
+    },
+    {
       "id": "172",
       "name": "Grilled Paneer Grain Bowl",
       "inspirationReferences": [
