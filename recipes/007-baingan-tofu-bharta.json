@@ -44,5 +44,9 @@
     }
   ],
   "editorialStatus": "draft-requires-kitchen-testing",
-  "nutritionStatus": "estimate"
+  "nutritionStatus": "estimate",
+  "image": null,
+  "imagePath": null,
+  "imageStatus": "pending-exact-image",
+  "imagePendingReason": "The prior Commons image depicts plain baingan bharta and does not show the recipe's tofu addition; retained as a non-active similar-dish source only."
 }
