@@ -56,6 +56,17 @@
       "sha256": "2ffa809dd76f8449302f86fe04628fe0b293201377280351532b7ec92b2d4a0d",
       "bytes": 16288,
       "repositoryPath": "assets/images/recipes/003.webp"
+    },
+    {
+      "recipeId": 4,
+      "recipeName": "Gobhi Matar",
+      "stagedFilename": "recipe_004.webp",
+      "generationId": "cf7f00c7-c429-49f3-81db-09a7286a2ad3",
+      "generatedOn": "2026-12-06",
+      "status": "approved-awaiting-repository-upload",
+      "validation": "WebP decoded successfully; 320x240; 11628 bytes; SHA-256 606b346a7eaee4776b3f08680e3ebe90f4e89d4ea12c8b28ee336c84d9ce4421.",
+      "sha256": "606b346a7eaee4776b3f08680e3ebe90f4e89d4ea12c8b28ee336c84d9ce4421",
+      "bytes": 11628
     }
   ]
 }
