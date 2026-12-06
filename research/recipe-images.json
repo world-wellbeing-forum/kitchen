@@ -23,40 +23,6 @@
     "generatedOn": "2026-11-29",
     "note": "Illustrative AI-generated image of coarse green-pea matar nimona with tofu cubes and soy granules; not a photograph of an actual cooked batch."
   },
-  "3": {
-    "creator": null,
-    "license": "AI-generated illustration (not a third-party licensed photograph)",
-    "licenseUrl": null,
-    "localFile": true,
-    "match": "exact",
-    "page": null,
-    "sourceType": "ai-generated",
-    "url": "/assets/images/recipes/003.webp",
-    "generatedOn": "2026-12-03",
-    "generationId": "98a0454c-380a-4616-8aa8-98e47b2c9fc1",
-    "sha256": "2ffa809dd76f8449302f86fe04628fe0b293201377280351532b7ec92b2d4a0d",
-    "note": "Illustrative AI-generated image showing potato, fresh methi, tofu crumble and crushed roasted chana; not a photograph of an actual cooked batch."
-  },
-  "4": {
-    "creator": "やましこ",
-    "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Aloo_Gobi_Matar_(49653225183).jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Aloo_Gobi_Matar_%2849653225183%29.jpg/960px-Aloo_Gobi_Matar_%2849653225183%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  "5": {
-    "creator": "Sapanabehl",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Kathal_ki_sabzi.jpg",
-    "sourceType": "commons",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Kathal_ki_sabzi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
-  },
   "6": {
     "creator": "Mdsmds0",
     "license": "CC BY-SA 4.0",
@@ -66,16 +32,6 @@
     "page": "https://commons.wikimedia.org/wiki/File:Pumpkin_Curry_(Kaddu_Ki_Sabzi).JPG",
     "sourceType": "commons",
     "url": "/assets/images/recipes/006.webp"
-  },
-  "7": {
-    "creator": "Zeel Patel",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "localFile": false,
-    "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Baingan_Ka_Bharta.JPG",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Baingan_Ka_Bharta.JPG/960px-Baingan_Ka_Bharta.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   "10": {
     "creator": "Neha Sonal",
