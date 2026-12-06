@@ -30,9 +30,25 @@
     "Add the paneer, drizzle with chutney and serve with lemon."
   ],
   "note": "A balanced bowl: protein, whole grain and raw vegetables.",
-  "inspirationReferences": [],
+  "inspirationReferences": [
+    {
+      "site": "Dassana's Veg Recipes",
+      "title": "Paneer Tikka Recipe (Oven & Tawa)",
+      "url": "https://www.vegrecipesofindia.com/paneer-tikka-recipe-paneer-tikka/",
+      "note": "Reviewed the North Indian yoghurt-spice marinade, paneer with capsicum and onion, and tawa/oven finishing. This informs the bowl's paneer component, not its complete assembly.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    },
+    {
+      "site": "Archana's Kitchen",
+      "title": "Paneer Tikka Pulao Recipe",
+      "url": "https://www.archanaskitchen.com/recipe/paneer-tikka-pulao-recipe",
+      "note": "Reviewed the combination of marinated, pan-roasted paneer tikka with a rice base. The Kitchen version separates the components into a brown-rice bowl with fresh salad rather than making a one-pot pulao.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    }
+  ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "inspirationStatus": "pending-individual-recipe-page",
-  "inspirationPendingReason": "The existing Wikipedia Tikka background page is not an individual recipe page. No specific paneer tikka bowl recipe page has been verified as culinary inspiration."
+  "inspirationStatus": "researched-exact-page"
 }
