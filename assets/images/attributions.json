@@ -5,25 +5,25 @@
   "summary": {
     "recipeCount": 304,
     "originalImageReferences": 231,
-    "activeUniqueExactImages": 160,
+    "activeUniqueExactImages": 155,
     "uniqueExactImageSources": 163,
     "removedFromSite": 71,
     "similarReferencesRemoved": 54,
     "duplicateAssignmentsRemoved": 18,
     "metadataIncompleteRecords": 4,
     "recipesWithNoImageReferenceBeforeCleanup": 70,
-    "pendingRecipesAfterCleanup": 144,
-    "generatedThisRun": 0,
+    "pendingRecipesAfterCleanup": 149,
+    "generatedThisRun": 1,
     "sourcedAndIndividuallyVerifiedThisRun": 0,
     "validatedThisRun": 1,
-    "localFilesAddedThisRun": 1,
-    "note": "Audited against 304 manifest recipes and recipe image map on 2026-12-06. Recipe 003 AI-generated WebP was uploaded as a Git blob and committed; local binary SHA-256 verified against the staged file.",
+    "localFilesAddedThisRun": 0,
+    "note": "Audited 304 manifest recipes. Three former Commons assignments (004, 005 and 007) were removed from active image map because the depicted ingredients do not match the adapted recipes. Recipe 003's non-matching Git blob was removed. A new exact AI illustration for recipe 004 is locally validated but awaits byte-verified upload.",
     "lastRunDate": "2026-12-06",
     "exactLocalFilesAddedThisRun": 2,
     "similarLocalFilesAddedThisRun": 0,
-    "acceptedGeneratedAwaitingUpload": 0,
+    "acceptedGeneratedAwaitingUpload": 2,
     "heldOrRejectedGeneratedCandidates": 3,
-    "uploadedGeneratedThisRun": 1
+    "uploadedGeneratedThisRun": 0
   },
   "records": [
     {
@@ -49,10 +49,10 @@
       "licenseName": "CC BY-SA 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
       "sourceTitle": "Aloo Gobi Matar (49653225183)",
-      "match": "exact",
+      "match": "similar",
       "duplicateSourceRecipeIds": [],
-      "status": "active-exact-metadata-present-not-reverified-this-run",
-      "activeOnSite": true
+      "status": "not-used-recipe-ingredient-mismatch",
+      "activeOnSite": false
     },
     {
       "recipeId": 5,
@@ -63,10 +63,10 @@
       "licenseName": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceTitle": "Kathal ki sabzi",
-      "match": "exact",
+      "match": "similar",
       "duplicateSourceRecipeIds": [],
-      "status": "active-exact-metadata-present-not-reverified-this-run",
-      "activeOnSite": true
+      "status": "not-used-recipe-ingredient-mismatch",
+      "activeOnSite": false
     },
     {
       "recipeId": 6,
@@ -94,12 +94,12 @@
       "licenseName": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceTitle": "Baingan Ka Bharta",
-      "match": "exact",
+      "match": "similar",
       "duplicateSourceRecipeIds": [
         91
       ],
-      "status": "active-exact-metadata-present-not-reverified-this-run",
-      "activeOnSite": true
+      "status": "not-used-recipe-ingredient-mismatch",
+      "activeOnSite": false
     },
     {
       "recipeId": 10,
@@ -3391,21 +3391,39 @@
     },
     {
       "recipeId": 3,
-      "filePath": "assets/images/recipes/003.webp",
+      "filePath": null,
       "creator": null,
       "sourceUrl": null,
       "licenseName": "AI-generated illustration (not a third-party licensed photograph)",
       "licenseUrl": null,
       "sourceTitle": "Aloo Methi with Tofu and Roasted Chana — AI-generated illustration",
       "match": "exact",
-      "status": "ai-generated-illustrative-local-active",
-      "activeOnSite": true,
+      "status": "approved-awaiting-byte-verified-upload",
+      "activeOnSite": false,
       "generatedOn": "2026-12-03",
       "generationId": "98a0454c-380a-4616-8aa8-98e47b2c9fc1",
       "sha256": "2ffa809dd76f8449302f86fe04628fe0b293201377280351532b7ec92b2d4a0d",
       "dimensions": "320x240",
       "bytes": 16288,
       "note": "Illustrative AI-generated image depicting potato, methi, tofu and roasted chana; not a photograph of an actual cooked batch."
+    },
+    {
+      "recipeId": 4,
+      "filePath": null,
+      "creator": null,
+      "sourceUrl": null,
+      "licenseName": "AI-generated illustration (not a third-party licensed photograph)",
+      "licenseUrl": null,
+      "sourceTitle": "Gobhi Matar — AI-generated illustration",
+      "match": "exact",
+      "status": "approved-awaiting-binary-upload",
+      "activeOnSite": false,
+      "generatedOn": "2026-12-06",
+      "generationId": "cf7f00c7-c429-49f3-81db-09a7286a2ad3",
+      "sha256": "606b346a7eaee4776b3f08680e3ebe90f4e89d4ea12c8b28ee336c84d9ce4421",
+      "dimensions": "320x240",
+      "bytes": 11628,
+      "note": "Illustrative AI-generated image depicting cauliflower florets, green peas, tofu cubes and light tomato masala; not a photograph of an actual cooked batch."
     }
   ]
 }
