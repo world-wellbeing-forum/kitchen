@@ -31,9 +31,17 @@
   ],
   "note": "Pressing the tofu removes water so it browns and turns firm rather than steaming.",
   "methodLabel": "Air-fryer method",
-  "inspirationReferences": [],
+  "inspirationReferences": [
+    {
+      "site": "Indian Veggie Delight",
+      "title": "Tandoori Tofu - Air Fryer/ Oven/ Grill/ Tawa",
+      "url": "https://www.indianveggiedelight.com/tandoori-tofu/",
+      "note": "Reviewed the tofu tikka marinade, use of besan to help the coating adhere, and the page's distinct air-fryer, oven, grill and tawa methods. The Kitchen version uses soy yogurt and its own timing; appliance instructions remain untested in our kitchen.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    }
+  ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "inspirationStatus": "pending-individual-recipe-page",
-  "inspirationPendingReason": "The existing Wikipedia background link is not an individual recipe page. No dish-specific recipe page has yet been verified; do not count this as completed culinary inspiration."
+  "inspirationStatus": "researched-exact-page"
 }
