@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-04",
+  "updatedOn": "2026-12-06",
   "policy": "Only exact single-dish images are published. AI-generated images are labelled illustrative; reused images require verified creator and licence metadata.",
   "candidates": [
     {
@@ -51,8 +51,8 @@
       "stagedFilename": "recipe_003.webp",
       "generationId": "98a0454c-380a-4616-8aa8-98e47b2c9fc1",
       "generatedOn": "2026-12-03",
-      "status": "committed-and-active",
-      "validation": "WebP decoded successfully; 320x240; 16288 bytes; SHA-256 2ffa809dd76f8449302f86fe04628fe0b293201377280351532b7ec92b2d4a0d. Git blob committed and verified.",
+      "status": "approved-awaiting-repository-upload",
+      "validation": "Local WebP decoded successfully; 320x240; 16288 bytes; SHA-256 2ffa809dd76f8449302f86fe04628fe0b293201377280351532b7ec92b2d4a0d. An earlier mismatching Git blob was removed; re-upload must match this exact digest.",
       "sha256": "2ffa809dd76f8449302f86fe04628fe0b293201377280351532b7ec92b2d4a0d",
       "bytes": 16288,
       "repositoryPath": "assets/images/recipes/003.webp"
