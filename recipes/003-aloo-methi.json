@@ -56,7 +56,8 @@
   "nutritionStatus": "estimate",
   "cal": 270,
   "mins": 30,
-  "imageStatus": "ai-generated-illustrative-local-active",
-  "image": "/assets/images/recipes/003.webp",
-  "imagePath": "assets/images/recipes/003.webp"
+  "imageStatus": "approved-ai-image-awaiting-binary-upload",
+  "image": null,
+  "imagePath": null,
+  "imagePendingReason": "The earlier GitHub blob did not match the local WebP Git blob SHA and was removed. The original local image remains validated; it must be re-uploaded byte-for-byte before publication."
 }
