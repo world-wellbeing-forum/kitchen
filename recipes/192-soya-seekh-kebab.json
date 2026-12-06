@@ -34,14 +34,23 @@
   "methodLabel": "Grill-pan or oven method",
   "inspirationReferences": [
     {
-      "site": "Wikipedia",
-      "title": "Seekh kebab",
-      "url": "https://en.wikipedia.org/wiki/Seekh_kebab",
-      "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
-      "referenceType": "dish-background",
-      "linkCheck": "loaded-ok (MediaWiki API)"
+      "site": "NDTV Food",
+      "title": "Soya Seekh Recipe",
+      "url": "https://food.ndtv.com/recipe-soya-seekh-314318",
+      "note": "Reviewed the soya-nugget base, squeezing after hydration, aromatic ginger-garlic and spice mixture, shaping on skewers and grilling. The Kitchen version uses chickpeas and roasted besan as its own binder and is dairy-free.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    },
+    {
+      "site": "Sizzling Tastebuds",
+      "title": "Soya Seekh Kebab – How to make Vegetarian Seekh Kebab | Video Recipe",
+      "url": "https://www.sizzlingtastebuds.com/soya-seekh-kebab-how-to-make-vegetarian/",
+      "note": "Reviewed the Lucknowi/Awadhi-style vegetarian seekh framing, soaking and squeezing soy, mint-coriander seasoning and shaping technique. The Kitchen version uses chickpeas instead of the source's potato and keeps its own pan-grill method.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
     }
   ],
   "editorialStatus": "draft-requires-kitchen-testing",
-  "nutritionStatus": "estimate"
+  "nutritionStatus": "estimate",
+  "inspirationStatus": "researched-exact-page"
 }
