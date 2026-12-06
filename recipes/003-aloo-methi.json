@@ -56,6 +56,7 @@
   "nutritionStatus": "estimate",
   "cal": 270,
   "mins": 30,
-  "imageStatus": "approved-ai-image-awaiting-binary-upload",
-  "imagePendingReason": "The generated WebP is validated in the working environment, but its exact binary transfer has not been verified in GitHub; no local image is published."
+  "imageStatus": "ai-generated-illustrative-local-active",
+  "image": "/assets/images/recipes/003.webp",
+  "imagePath": "assets/images/recipes/003.webp"
 }
