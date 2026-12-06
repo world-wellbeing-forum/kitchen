@@ -3733,6 +3733,45 @@
       ]
     },
     {
+      "id": "143",
+      "name": "Chana Dal Spinach",
+      "inspirationReferences": [
+        {
+          "site": "subbuskitchen.com",
+          "title": "Moong Dal Cheela | Moong Dal Chilla | Moong Dal Cheela With Palak |Spinach Moong Crepes - Subbus Kitchen",
+          "url": "https://www.subbuskitchen.com/palak-moong-dal-cheela-spinach-moong/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "foodsandflavorsbyshilpi.com",
+          "title": "Moong Dal Palak Cheela Recipe | Healthy Breakfast Cheela made with Moong Dal & Spinach - Foods And Flavors",
+          "url": "https://foodsandflavorsbyshilpi.com/2017/11/21/moong-dal-palak-cheela-recipe-moong-dal-cheela-spinach-spinach-moong-dal-cheella/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Palak Dal Spinach Dal",
+          "url": "https://www.vegrecipesofindia.com/palak-dal-spinach-dal/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Palak Khichdi Recipe Palak Dal Khichdi",
+          "url": "https://hebbarskitchen.com/palak-khichdi-recipe-palak-dal-khichdi/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "145",
       "name": "Baked Falafel with Yogurt Dip",
       "inspirationReferences": [
@@ -4214,6 +4253,122 @@
       ]
     },
     {
+      "id": "187",
+      "name": "Air-Fryer Hara Bhara Kebabs",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Hara Bhara Kabab",
+          "url": "https://www.vegrecipesofindia.com/hara-bhara-kabab/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Veg Hara Bhara Kabab Recipe Veg Kabab",
+          "url": "https://hebbarskitchen.com/veg-hara-bhara-kabab-recipe-veg-kabab/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "188",
+      "name": "Baked Moong Dal Kachori",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Urad Dal Kachori",
+          "url": "https://www.vegrecipesofindia.com/urad-dal-kachori-recipe/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Moong Dal Ki Kachori Recipe",
+          "url": "https://hebbarskitchen.com/moong-dal-ki-kachori-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "189",
+      "name": "Steamed Ragi Dhokla",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "White Dhokla | Khatta Dhokla",
+          "url": "https://www.vegrecipesofindia.com/khatta-dhokla-recipe-white-dhokla/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Moong Dal Dhokla | Green Gram Dhokla",
+          "url": "https://www.vegrecipesofindia.com/moong-dal-dhokla-recipe/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "dhokla in microwave | instant dhokla recipe | microwave gujarati dhokla",
+          "url": "https://hebbarskitchen.com/dhokla-microwave-instant-dhokla-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "ढोकला रेसिपी | dhokla in hindi | खमन ढोकला | इंस्टेंट खमन ढोकला कैसे बनाएं",
+          "url": "https://hebbarskitchen.com/instant-khaman-dhokla-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "190",
+      "name": "Chana Jor Chaat",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Chana Chaat Recipe",
+          "url": "https://www.vegrecipesofindia.com/chana-chaat-recipe-chana-chaat/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Aloo Chana Chaat",
+          "url": "https://www.vegrecipesofindia.com/aloo-chana-chaat-recipe/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Chana Chaat Recipe Chole Chaat Recipe",
+          "url": "https://hebbarskitchen.com/chana-chaat-recipe-chole-chaat-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "210",
       "name": "Stuffed Zucchini Boats",
       "inspirationReferences": [
@@ -4541,5 +4696,6 @@
       ],
       "inspirationStatus": "researched-exact-page"
     }
-  ]
+  ],
+  "updatedOn": "2026-12-06"
 }
