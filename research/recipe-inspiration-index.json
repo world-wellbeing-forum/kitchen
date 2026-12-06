@@ -2850,6 +2850,21 @@
       "inspirationStatus": "researched-exact-page"
     },
     {
+      "id": "102",
+      "name": "Jackfruit Rogan Josh",
+      "inspirationReferences": [
+        {
+          "site": "Veganuary (recipe provided by Vegan First)",
+          "title": "Vegan Rogan Josh",
+          "url": "https://veganuary.com/en-in/recipes/vegan-rogan-josh/",
+          "note": "Reviewed the jackfruit-based Rogan Josh adaptation, including whole spices, browned onion, tomato masala and slow simmering. The Kitchen version adds soy chunks and soy yogurt with its own measured oil and spice balance.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "103",
       "name": "Vegetable Kolhapuri",
       "inspirationReferences": [
@@ -2937,6 +2952,21 @@
           "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
           "referenceType": "culinary-inspiration",
           "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "107",
+      "name": "Air-Fryer Tofu Tikka",
+      "inspirationReferences": [
+        {
+          "site": "Indian Veggie Delight",
+          "title": "Tandoori Tofu - Air Fryer/ Oven/ Grill/ Tawa",
+          "url": "https://www.indianveggiedelight.com/tandoori-tofu/",
+          "note": "Reviewed the tofu tikka marinade, use of besan to help the coating adhere, and the page's distinct air-fryer, oven, grill and tawa methods. The Kitchen version uses soy yogurt and its own timing; appliance instructions remain untested in our kitchen.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
         }
       ],
       "inspirationStatus": "researched-exact-page"
@@ -3322,6 +3352,29 @@
           "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
           "referenceType": "culinary-inspiration",
           "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "123",
+      "name": "Paneer Tikka Bowl",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Paneer Tikka Recipe (Oven & Tawa)",
+          "url": "https://www.vegrecipesofindia.com/paneer-tikka-recipe-paneer-tikka/",
+          "note": "Reviewed the North Indian yoghurt-spice marinade, paneer with capsicum and onion, and tawa/oven finishing. This informs the bowl's paneer component, not its complete assembly.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        },
+        {
+          "site": "Archana's Kitchen",
+          "title": "Paneer Tikka Pulao Recipe",
+          "url": "https://www.archanaskitchen.com/recipe/paneer-tikka-pulao-recipe",
+          "note": "Reviewed the combination of marinated, pan-roasted paneer tikka with a rice base. The Kitchen version separates the components into a brown-rice bowl with fresh salad rather than making a one-pot pulao.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
         }
       ],
       "inspirationStatus": "researched-exact-page"
@@ -4395,6 +4448,29 @@
           "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
           "referenceType": "culinary-inspiration",
           "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "192",
+      "name": "Soya Seekh Kebab",
+      "inspirationReferences": [
+        {
+          "site": "NDTV Food",
+          "title": "Soya Seekh Recipe",
+          "url": "https://food.ndtv.com/recipe-soya-seekh-314318",
+          "note": "Reviewed the soya-nugget base, squeezing after hydration, aromatic ginger-garlic and spice mixture, shaping on skewers and grilling. The Kitchen version uses chickpeas and roasted besan as its own binder and is dairy-free.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        },
+        {
+          "site": "Sizzling Tastebuds",
+          "title": "Soya Seekh Kebab – How to make Vegetarian Seekh Kebab | Video Recipe",
+          "url": "https://www.sizzlingtastebuds.com/soya-seekh-kebab-how-to-make-vegetarian/",
+          "note": "Reviewed the Lucknowi/Awadhi-style vegetarian seekh framing, soaking and squeezing soy, mint-coriander seasoning and shaping technique. The Kitchen version uses chickpeas instead of the source's potato and keeps its own pan-grill method.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
         }
       ],
       "inspirationStatus": "researched-exact-page"
