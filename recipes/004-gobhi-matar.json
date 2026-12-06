@@ -37,6 +37,8 @@
   ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "imageStatus": "pending-exact-image",
-  "imagePendingReason": "Generated gobhi-matar candidate included potato and did not clearly show tofu; held back rather than misrepresenting the recipe."
+  "imageStatus": "approved-ai-image-awaiting-binary-upload",
+  "imagePendingReason": "A dish-specific AI-generated image was generated and locally validated on 2026-12-06; it is not yet committed to the repository.",
+  "image": null,
+  "imagePath": null
 }
