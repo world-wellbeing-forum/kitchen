@@ -32,9 +32,17 @@
     "Season with salt and finish with coriander."
   ],
   "note": "Jackfruit gives a meaty texture; the soy chunks lift the protein to a main-meal level.",
-  "inspirationReferences": [],
+  "inspirationReferences": [
+    {
+      "site": "Veganuary (recipe provided by Vegan First)",
+      "title": "Vegan Rogan Josh",
+      "url": "https://veganuary.com/en-in/recipes/vegan-rogan-josh/",
+      "note": "Reviewed the jackfruit-based Rogan Josh adaptation, including whole spices, browned onion, tomato masala and slow simmering. The Kitchen version adds soy chunks and soy yogurt with its own measured oil and spice balance.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    }
+  ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "inspirationStatus": "pending-individual-recipe-page",
-  "inspirationPendingReason": "The existing Wikipedia background link is not an individual recipe page. No dish-specific recipe page has yet been verified; do not count this as completed culinary inspiration."
+  "inspirationStatus": "researched-exact-page"
 }
