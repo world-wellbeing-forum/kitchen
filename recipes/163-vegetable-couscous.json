@@ -33,17 +33,10 @@
     "Finish with lemon juice, salt and parsley."
   ],
   "note": "Whole-wheat couscous cooks in minutes and has more fibre than regular.",
-  "inspirationReferences": [
-    {
-      "site": "Wikipedia",
-      "title": "Couscous",
-      "url": "https://en.wikipedia.org/wiki/Couscous",
-      "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
-      "referenceType": "dish-background",
-      "linkCheck": "loaded-ok (MediaWiki API)"
-    }
-  ],
+  "inspirationReferences": [],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "rebalanced": true
+  "rebalanced": true,
+  "inspirationStatus": "pending",
+  "inspirationPendingReason": "The existing source is a general couscous background page, not an individual vegetable couscous recipe."
 }
