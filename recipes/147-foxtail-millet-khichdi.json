@@ -33,17 +33,10 @@
     "Finish with pepper and coriander."
   ],
   "note": "Foxtail millet is rich in fibre and has a lower glycaemic response than polished rice.",
-  "inspirationReferences": [
-    {
-      "site": "Wikipedia",
-      "title": "Khichdi",
-      "url": "https://en.wikipedia.org/wiki/Khichdi",
-      "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
-      "referenceType": "dish-background",
-      "linkCheck": "loaded-ok (MediaWiki API)"
-    }
-  ],
+  "inspirationReferences": [],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "rebalanced": true
+  "rebalanced": true,
+  "inspirationStatus": "pending",
+  "inspirationPendingReason": "The existing source is a general khichdi background page, not an individual foxtail millet khichdi recipe."
 }
