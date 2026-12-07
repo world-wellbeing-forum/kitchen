@@ -30,16 +30,9 @@
     "Finish with pepper and lemon juice."
   ],
   "note": "Browning the mushrooms in a dry pan concentrates the umami flavour.",
-  "inspirationReferences": [
-    {
-      "site": "Wikipedia",
-      "title": "Farro",
-      "url": "https://en.wikipedia.org/wiki/Farro",
-      "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
-      "referenceType": "dish-background",
-      "linkCheck": "loaded-ok (MediaWiki API)"
-    }
-  ],
+  "inspirationReferences": [],
   "editorialStatus": "draft-requires-kitchen-testing",
-  "nutritionStatus": "estimate"
+  "nutritionStatus": "estimate",
+  "inspirationStatus": "pending",
+  "inspirationPendingReason": "The existing source is a general farro background page, not an individual warm mushroom farro bowl recipe."
 }
