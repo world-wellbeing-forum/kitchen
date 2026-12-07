@@ -4668,6 +4668,126 @@
       "inspirationStatus": "researched-exact-page"
     },
     {
+      "id": "201",
+      "name": "Baked Ragi Murukku",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Chakli Recipe (Instant & Easy)",
+          "url": "https://www.vegrecipesofindia.com/chakli-recipe-instant-chakli-recipe/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Murukku Recipe",
+          "url": "https://www.vegrecipesofindia.com/murukku-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Thenkuzhal Murukku Recipe",
+          "url": "https://hebbarskitchen.com/thenkuzhal-murukku-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ]
+    },
+    {
+      "id": "203",
+      "name": "Tofu Frankie Roll",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Paneer Kathi Roll Recipe (Easy Paneer Wrap)",
+          "url": "https://www.vegrecipesofindia.com/paneer-kathi-roll-recipe/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Veg Kathi Roll Recipe",
+          "url": "https://www.vegrecipesofindia.com/veg-kathi-roll-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Noodles Frankie Recipe Kathi Roll",
+          "url": "https://hebbarskitchen.com/noodles-frankie-recipe-kathi-roll/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "पनीर फ्रैंकी रेसिपी | paneer frankie in hindi | पनीर काठी रोल | पनीर रैप रेसिपी",
+          "url": "https://hebbarskitchen.com/paneer-frankie-recipe-paneer-kathi-roll/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        }
+      ]
+    },
+    {
+      "id": "204",
+      "name": "Vegetable Idli Fry",
+      "inspirationReferences": [
+        {
+          "site": "blessmyfoodbypayal.com",
+          "title": "Masala idli recipe with vegetables",
+          "url": "https://blessmyfoodbypayal.com/masala-idli-recipe-with-vegetables/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "traditionallymodernfood.com",
+          "title": "Masala Idli - Traditionally Modern Food",
+          "url": "https://traditionallymodernfood.com/masala-idli/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "oetker.in",
+          "title": "Masala Mayo Idli Recipe | Dr. Oetker",
+          "url": "https://www.oetker.in/recipes/r/masala-mayo-idli",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Fried Idli | Idli Fry",
+          "url": "https://www.vegrecipesofindia.com/idli-fry-recipe-idli-recipes/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ]
+    },
+    {
+      "id": "206",
+      "name": "Baked Eggplant Parmigiana",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Eggplant Parmigiana Recipe",
+          "url": "https://www.vegrecipesofindia.com/eggplant-parmigiana-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ]
+    },
+    {
       "id": "210",
       "name": "Stuffed Zucchini Boats",
       "inspirationReferences": [
