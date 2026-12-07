@@ -29,32 +29,9 @@
     "Top with the tofu and pomegranate seeds."
   ],
   "note": "Barley contains beta-glucan, a soluble fibre studied for its effect on LDL cholesterol.",
-  "inspirationReferences": [
-    {
-      "site": "Dassana's Veg Recipes",
-      "title": "Pomegranate Juice Recipe",
-      "url": "https://www.vegrecipesofindia.com/pomegranate-juice-recipe/",
-      "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
-      "referenceType": "culinary-inspiration",
-      "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
-    },
-    {
-      "site": "Dassana's Veg Recipes",
-      "title": "Pomegranate Smoothie Recipe",
-      "url": "https://www.vegrecipesofindia.com/pomegranate-smoothie-recipe/",
-      "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
-      "referenceType": "culinary-inspiration",
-      "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
-    },
-    {
-      "site": "Hebbars Kitchen",
-      "title": "Pomegranate Peel Tambli",
-      "url": "https://hebbarskitchen.com/pomegranate-peel-tambli/",
-      "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
-      "referenceType": "culinary-inspiration",
-      "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
-    }
-  ],
+  "inspirationReferences": [],
   "editorialStatus": "draft-requires-kitchen-testing",
-  "nutritionStatus": "estimate"
+  "nutritionStatus": "estimate",
+  "inspirationStatus": "pending",
+  "inspirationPendingReason": "The existing individual pages concern pomegranate juice, smoothie and peel tambli, not a barley-pomegranate bowl; they do not substantiate the bowl's preparation."
 }
