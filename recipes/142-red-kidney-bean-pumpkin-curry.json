@@ -31,16 +31,9 @@
     "Finish with coriander and salt."
   ],
   "note": "Pumpkin adds natural sweetness that balances the earthy beans.",
-  "inspirationReferences": [
-    {
-      "site": "Wikipedia",
-      "title": "Rajma",
-      "url": "https://en.wikipedia.org/wiki/Rajma",
-      "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
-      "referenceType": "dish-background",
-      "linkCheck": "loaded-ok (MediaWiki API)"
-    }
-  ],
+  "inspirationReferences": [],
   "editorialStatus": "draft-requires-kitchen-testing",
-  "nutritionStatus": "estimate"
+  "nutritionStatus": "estimate",
+  "inspirationStatus": "pending",
+  "inspirationPendingReason": "The existing source is a general rajma background page, not an individual recipe page for red kidney bean and pumpkin curry."
 }
