@@ -32,16 +32,9 @@
     "Finish with vinegar, pepper and salt."
   ],
   "note": "A Southern-style stew: smoked paprika provides the smoky note without any meat.",
-  "inspirationReferences": [
-    {
-      "site": "Hebbars Kitchen",
-      "title": "Alasanda Vada Recipe Black Eyed Peas",
-      "url": "https://hebbarskitchen.com/alasanda-vada-recipe-black-eyed-peas/",
-      "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
-      "referenceType": "culinary-inspiration",
-      "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
-    }
-  ],
+  "inspirationReferences": [],
   "editorialStatus": "draft-requires-kitchen-testing",
-  "nutritionStatus": "estimate"
+  "nutritionStatus": "estimate",
+  "inspirationStatus": "pending",
+  "inspirationPendingReason": "The existing individual page is for alasanda vada, not a black-eyed pea stew; it does not substantiate the stew method or dish identity."
 }
