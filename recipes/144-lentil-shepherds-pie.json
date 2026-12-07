@@ -34,16 +34,9 @@
   ],
   "note": "A hearty plant-based version of the British classic; replacing part of the potato with cauliflower reduces the carbohydrate load.",
   "methodLabel": "Stovetop and oven method",
-  "inspirationReferences": [
-    {
-      "site": "Wikipedia",
-      "title": "Shepherd's pie",
-      "url": "https://en.wikipedia.org/wiki/Shepherd%27s_pie",
-      "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
-      "referenceType": "dish-background",
-      "linkCheck": "loaded-ok (MediaWiki API)"
-    }
-  ],
+  "inspirationReferences": [],
   "editorialStatus": "draft-requires-kitchen-testing",
-  "nutritionStatus": "estimate"
+  "nutritionStatus": "estimate",
+  "inspirationStatus": "pending",
+  "inspirationPendingReason": "The existing source is a general shepherd's pie background page, not an individual vegetarian lentil shepherd's pie recipe."
 }
