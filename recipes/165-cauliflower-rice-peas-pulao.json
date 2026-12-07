@@ -31,16 +31,9 @@
     "Finish with lemon juice and coriander."
   ],
   "note": "A lower-carbohydrate pulao; the cauliflower is cooked briefly to keep it from turning soggy.",
-  "inspirationReferences": [
-    {
-      "site": "Wikipedia",
-      "title": "Cauliflower",
-      "url": "https://en.wikipedia.org/wiki/Cauliflower",
-      "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
-      "referenceType": "dish-background",
-      "linkCheck": "loaded-ok (MediaWiki API)"
-    }
-  ],
+  "inspirationReferences": [],
   "editorialStatus": "draft-requires-kitchen-testing",
-  "nutritionStatus": "estimate"
+  "nutritionStatus": "estimate",
+  "inspirationStatus": "pending",
+  "inspirationPendingReason": "The existing source is a cauliflower background page, not an individual cauliflower-rice-and-peas pulao recipe."
 }
