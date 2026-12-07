@@ -27,16 +27,9 @@
     "Rest for 10 minutes before serving."
   ],
   "note": "Quick and make-ahead friendly; keeps for two days in the fridge.",
-  "inspirationReferences": [
-    {
-      "site": "Wikipedia",
-      "title": "Bean salad",
-      "url": "https://en.wikipedia.org/wiki/Bean_salad",
-      "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
-      "referenceType": "dish-background",
-      "linkCheck": "loaded-ok (MediaWiki API)"
-    }
-  ],
+  "inspirationReferences": [],
   "editorialStatus": "draft-requires-kitchen-testing",
-  "nutritionStatus": "estimate"
+  "nutritionStatus": "estimate",
+  "inspirationStatus": "pending",
+  "inspirationPendingReason": "The existing source is a general bean-salad background page, not an individual lemon-herb white-bean salad recipe."
 }
