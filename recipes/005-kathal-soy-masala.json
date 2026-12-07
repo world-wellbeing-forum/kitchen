@@ -53,8 +53,8 @@
   ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "imageStatus": "pending-exact-image",
-  "imagePendingReason": "The previous Commons image shows plain jackfruit curry and does not depict the recipe's soy chunks; no exact replacement is approved.",
+  "imageStatus": "approved-ai-image-awaiting-binary-upload",
+  "imagePendingReason": "Dish-specific AI illustration generated 2026-12-07 depicts fibrous raw jackfruit chunks and visible soy chunks in tomato-onion masala; awaiting binary upload and checksum verification.",
   "image": null,
   "imagePath": null
 }
