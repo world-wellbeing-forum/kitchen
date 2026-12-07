@@ -33,25 +33,10 @@
     "Finish with lemon juice."
   ],
   "note": "Amaranth is a gluten-free pseudo-grain with more protein than most cereals.",
-  "inspirationReferences": [
-    {
-      "site": "Dassana's Veg Recipes",
-      "title": "Rajgira Paratha Recipe",
-      "url": "https://www.vegrecipesofindia.com/rajgira-paratha-recipe/",
-      "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
-      "referenceType": "culinary-inspiration",
-      "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
-    },
-    {
-      "site": "Dassana's Veg Recipes",
-      "title": "Rajgira Ki Poori Amaranth Poori",
-      "url": "https://www.vegrecipesofindia.com/rajgira-ki-poori-amaranth-poori/",
-      "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
-      "referenceType": "culinary-inspiration",
-      "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
-    }
-  ],
+  "inspirationReferences": [],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "rebalanced": true
+  "rebalanced": true,
+  "inspirationStatus": "pending",
+  "inspirationPendingReason": "The existing individual pages describe amaranth paratha and poori, not amaranth khichdi; they do not substantiate this dish's preparation."
 }
