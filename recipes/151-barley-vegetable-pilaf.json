@@ -32,17 +32,10 @@
     "Fluff and finish with pepper, lemon juice and parsley."
   ],
   "note": "Barley is high in beta-glucan, a soluble fibre associated with lower LDL cholesterol.",
-  "inspirationReferences": [
-    {
-      "site": "Wikipedia",
-      "title": "Pilaf",
-      "url": "https://en.wikipedia.org/wiki/Pilaf",
-      "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
-      "referenceType": "dish-background",
-      "linkCheck": "loaded-ok (MediaWiki API)"
-    }
-  ],
+  "inspirationReferences": [],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "rebalanced": true
+  "rebalanced": true,
+  "inspirationStatus": "pending",
+  "inspirationPendingReason": "The existing source is a general pilaf background page, not an individual barley vegetable pilaf recipe."
 }
