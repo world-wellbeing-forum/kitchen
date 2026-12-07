@@ -38,7 +38,7 @@
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
   "imageStatus": "approved-ai-image-awaiting-binary-upload",
-  "imagePendingReason": "A dish-specific AI-generated image was generated and locally validated on 2026-12-06; it is not yet committed to the repository.",
+  "imagePendingReason": "Dish-specific AI illustration generated 2026-12-07; local WebP candidate depicts cauliflower, peas and tofu. Awaiting binary upload and repository checksum verification.",
   "image": null,
   "imagePath": null
 }
