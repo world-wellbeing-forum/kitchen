@@ -34,41 +34,10 @@
     "Top with the roasted chana and coriander."
   ],
   "note": "Nut-free: roasted chana provides the crunch usually given by peanuts.",
-  "inspirationReferences": [
-    {
-      "site": "thetastesofindia.com",
-      "title": "Little Millet Pongal Recipe | Samai Pongal | Millet Pongal",
-      "url": "https://thetastesofindia.com/little-millet-pongal-recipe/",
-      "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
-      "referenceType": "culinary-inspiration",
-      "linkCheck": "loaded-ok"
-    },
-    {
-      "site": "orggu.com",
-      "title": "Little Millet Pongal (Samai Pongal) Recipe | Orggu",
-      "url": "https://www.orggu.com/recipes/little-millet-pongal/",
-      "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
-      "referenceType": "culinary-inspiration",
-      "linkCheck": "loaded-ok"
-    },
-    {
-      "site": "kraftedmillets.com",
-      "title": "Little Millet Pongal | Sama Pongal | Samai Pongal | Khara Pongal | Ven – Krafted Millets",
-      "url": "https://kraftedmillets.com/blogs/recipes/little-millet-pongal-sama-pongal-samai-pongal-khara-pongal-ven-pongal-millets-pongal",
-      "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
-      "referenceType": "culinary-inspiration",
-      "linkCheck": "loaded-ok"
-    },
-    {
-      "site": "herbsandpulses.com",
-      "title": "Little Millet Pongal / Samai Pongal - Herbs and Pulses",
-      "url": "https://herbsandpulses.com/2021/01/26/little-millet-pongal-samai-pongal/",
-      "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
-      "referenceType": "culinary-inspiration",
-      "linkCheck": "loaded-ok"
-    }
-  ],
+  "inspirationReferences": [],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "rebalanced": true
+  "rebalanced": true,
+  "inspirationStatus": "pending",
+  "inspirationPendingReason": "The existing individual pages describe little-millet pongal, not little-millet lemon rice; the cooking methods and seasoning are materially different."
 }
