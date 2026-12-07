@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-06",
+  "updatedOn": "2026-12-07",
   "policy": "Every prior external image reference is retained here for audit. Only unique exact images with complete creator, source and licence metadata remain active on the site. filePath null means the image has not been mirrored locally.",
   "summary": {
     "recipeCount": 304,
@@ -13,15 +13,15 @@
     "metadataIncompleteRecords": 4,
     "recipesWithNoImageReferenceBeforeCleanup": 70,
     "pendingRecipesAfterCleanup": 148,
-    "generatedThisRun": 1,
+    "generatedThisRun": 2,
     "sourcedAndIndividuallyVerifiedThisRun": 0,
-    "validatedThisRun": 1,
+    "validatedThisRun": 2,
     "localFilesAddedThisRun": 0,
-    "note": "Audited 304 manifest recipes. Active image map has 156 exact and 2 similar references; 148 recipes lack an exact image. Three former Commons assignments (004, 005 and 007) were removed from active use due to ingredient mismatches. Recipe 003's unverified binary was removed. A new exact AI illustration for recipe 004 is locally validated but awaits byte-verified upload.",
-    "lastRunDate": "2026-12-06",
+    "note": "Two new exact AI illustrations were generated and locally validated for recipes 004 and 005. Recipe 003 remains an earlier approved candidate. None of these new binaries has been uploaded to GitHub, so they are not active on the website. Existing Commons records are retained.",
+    "lastRunDate": "2026-12-07",
     "exactLocalFilesAddedThisRun": 0,
     "similarLocalFilesAddedThisRun": 0,
-    "acceptedGeneratedAwaitingUpload": 2,
+    "acceptedGeneratedAwaitingUpload": 3,
     "heldOrRejectedGeneratedCandidates": 7,
     "uploadedGeneratedThisRun": 0
   },
@@ -3410,6 +3410,7 @@
     {
       "recipeId": 4,
       "filePath": null,
+      "imageUrl": null,
       "creator": null,
       "sourceUrl": null,
       "licenseName": "AI-generated illustration (not a third-party licensed photograph)",
@@ -3418,12 +3419,31 @@
       "match": "exact",
       "status": "approved-awaiting-binary-upload",
       "activeOnSite": false,
-      "generatedOn": "2026-12-06",
+      "generatedOn": "2026-12-07",
       "generationId": "cf7f00c7-c429-49f3-81db-09a7286a2ad3",
-      "sha256": "606b346a7eaee4776b3f08680e3ebe90f4e89d4ea12c8b28ee336c84d9ce4421",
+      "sha256": "8241e2eea5a1956f830344952648bb718f7e34b99a12202795f18500fab91850",
       "dimensions": "320x240",
-      "bytes": 11628,
-      "note": "Illustrative AI-generated image depicting cauliflower florets, green peas, tofu cubes and light tomato masala; not a photograph of an actual cooked batch."
+      "bytes": 25292,
+      "note": "AI-generated illustrative image depicting cauliflower florets, green peas and tofu cubes in a light tomato masala; not a photograph of an actual cooked batch."
+    },
+    {
+      "recipeId": 5,
+      "filePath": null,
+      "imageUrl": null,
+      "creator": null,
+      "sourceUrl": null,
+      "licenseName": "AI-generated illustration (not a third-party licensed photograph)",
+      "licenseUrl": null,
+      "sourceTitle": "Kathal Soy Masala — AI-generated illustration",
+      "match": "exact",
+      "status": "approved-awaiting-binary-upload",
+      "activeOnSite": false,
+      "generatedOn": "2026-12-07",
+      "generationId": "cb609f69-eef3-421f-8d7d-dbea24b163b3",
+      "sha256": "857e50fd1f3b50b7a16dd29460394c53b142943d11e85a2bc75eb389b2b6b85e",
+      "dimensions": "320x213",
+      "bytes": 23438,
+      "note": "AI-generated illustrative image depicting fibrous raw jackfruit and visible soy chunks in tomato-onion masala; not a photograph of an actual cooked batch."
     }
   ]
 }
