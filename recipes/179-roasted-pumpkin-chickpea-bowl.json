@@ -31,16 +31,9 @@
   ],
   "note": "Pumpkin is lower in carbohydrate than sweet potato; the legumes and tofu keep protein high.",
   "methodLabel": "Oven method",
-  "inspirationReferences": [
-    {
-      "site": "Wikipedia",
-      "title": "Buddha bowl",
-      "url": "https://en.wikipedia.org/wiki/Buddha_bowl",
-      "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
-      "referenceType": "dish-background",
-      "linkCheck": "loaded-ok (MediaWiki API)"
-    }
-  ],
+  "inspirationReferences": [],
   "editorialStatus": "draft-requires-kitchen-testing",
-  "nutritionStatus": "estimate"
+  "nutritionStatus": "estimate",
+  "inspirationStatus": "pending",
+  "inspirationPendingReason": "The existing source is a general Buddha-bowl background page, not an individual roasted pumpkin and chickpea bowl recipe."
 }
