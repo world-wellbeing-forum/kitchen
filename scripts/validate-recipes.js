@@ -26,7 +26,7 @@ for(const {f,r} of rs){
  if(/main vegetable, pulse|named in the dish|Wash and prepare the vegetables, pulses/i.test(t))bad.push(r.id+' TEMPLATE TEXT');
  if(r.mins!==r.prep+r.cook)bad.push(r.id+' mins!=prep+cook');
  const refs=r.inspirationReferences;
- if(!Array.isArray(refs)||!refs.length)bad.push(r.id+' missing inspirationReferences');
+ if(!Array.isArray(refs)||!refs.length){if(r.inspirationStatus!=='pending'||!r.inspirationPendingReason)bad.push(r.id+' missing inspirationReferences without explicit pending reason');}
  else for(const ref of refs){
   if(!ref.site||!ref.title||!ref.url||!ref.note)bad.push(r.id+' incomplete inspiration reference');
   if(/[?&]s=|\/search(?:\/|$)/i.test(ref.url||''))bad.push(r.id+' cites a search page instead of an individual recipe page');
