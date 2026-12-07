@@ -33,17 +33,10 @@
     "Cover and cook on low for 8 minutes. Finish with lemon juice and coriander."
   ],
   "note": "A gluten-free alternative to rava upma, with more fibre.",
-  "inspirationReferences": [
-    {
-      "site": "Wikipedia",
-      "title": "Upma",
-      "url": "https://en.wikipedia.org/wiki/Upma",
-      "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
-      "referenceType": "dish-background",
-      "linkCheck": "loaded-ok (MediaWiki API)"
-    }
-  ],
+  "inspirationReferences": [],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "rebalanced": true
+  "rebalanced": true,
+  "inspirationStatus": "pending",
+  "inspirationPendingReason": "The existing source is a general upma background page, not an individual jowar vegetable upma recipe."
 }
