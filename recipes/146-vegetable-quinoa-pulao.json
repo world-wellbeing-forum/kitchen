@@ -31,16 +31,9 @@
     "Rest for 5 minutes, fluff, and finish with lemon juice and coriander."
   ],
   "note": "Quinoa is a complete protein; rinsing removes its natural bitter coating.",
-  "inspirationReferences": [
-    {
-      "site": "Wikipedia",
-      "title": "Pilaf",
-      "url": "https://en.wikipedia.org/wiki/Pilaf",
-      "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
-      "referenceType": "dish-background",
-      "linkCheck": "loaded-ok (MediaWiki API)"
-    }
-  ],
+  "inspirationReferences": [],
   "editorialStatus": "draft-requires-kitchen-testing",
-  "nutritionStatus": "estimate"
+  "nutritionStatus": "estimate",
+  "inspirationStatus": "pending",
+  "inspirationPendingReason": "The existing source is a general pilaf background page, not an individual vegetable quinoa pulao recipe."
 }
