@@ -31,16 +31,9 @@
     "Rest 5 minutes. Top with the golden onion and a squeeze of lemon."
   ],
   "note": "A simple Middle Eastern combination; lentils and grain together give a complete protein.",
-  "inspirationReferences": [
-    {
-      "site": "Wikipedia",
-      "title": "Mujaddara",
-      "url": "https://en.wikipedia.org/wiki/Mujaddara",
-      "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
-      "referenceType": "dish-background",
-      "linkCheck": "loaded-ok (MediaWiki API)"
-    }
-  ],
+  "inspirationReferences": [],
   "editorialStatus": "draft-requires-kitchen-testing",
-  "nutritionStatus": "estimate"
+  "nutritionStatus": "estimate",
+  "inspirationStatus": "pending",
+  "inspirationPendingReason": "The existing source is a general mujaddara background page, not an individual lentil-bulgur pilaf recipe."
 }
