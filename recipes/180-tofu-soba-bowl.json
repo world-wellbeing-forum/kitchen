@@ -30,16 +30,9 @@
     "Top with the tofu, spring onion and chilli flakes."
   ],
   "note": "Soba has more protein and fibre than regular wheat noodles; keep the portion to about 30 g dry per person.",
-  "inspirationReferences": [
-    {
-      "site": "Wikipedia",
-      "title": "Soba",
-      "url": "https://en.wikipedia.org/wiki/Soba",
-      "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
-      "referenceType": "dish-background",
-      "linkCheck": "loaded-ok (MediaWiki API)"
-    }
-  ],
+  "inspirationReferences": [],
   "editorialStatus": "draft-requires-kitchen-testing",
-  "nutritionStatus": "estimate"
+  "nutritionStatus": "estimate",
+  "inspirationStatus": "pending",
+  "inspirationPendingReason": "The existing source is a general soba-noodle background page, not an individual tofu soba bowl recipe."
 }
