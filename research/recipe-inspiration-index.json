@@ -5258,6 +5258,121 @@
       "inspirationStatus": "researched-exact-page"
     },
     {
+      "id": "231",
+      "name": "Air-Fryer Beetroot Tikki",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Beetroot Tikki",
+          "url": "https://www.vegrecipesofindia.com/beetroot-tikki/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Beetroot Cutlet Recipe Beetroot Tikki",
+          "url": "https://hebbarskitchen.com/beetroot-cutlet-recipe-beetroot-tikki/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "232",
+      "name": "Air-Fryer Falafel",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Falafel Recipe Chickpea Falafel Recipe",
+          "url": "https://www.vegrecipesofindia.com/falafel-recipe-chickpea-falafel-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Green Falafel Vegan Falafel",
+          "url": "https://www.vegrecipesofindia.com/green-falafel-vegan-falafel/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Falafel Recipe Easy Chickpea Falafel",
+          "url": "https://hebbarskitchen.com/falafel-recipe-easy-chickpea-falafel/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "233",
+      "name": "Air-Fryer Sweet Potato Wedges with White Bean Dip",
+      "inspirationReferences": [
+        {
+          "site": "Wikipedia",
+          "title": "Fried sweet potato",
+          "url": "https://en.wikipedia.org/wiki/Fried_sweet_potato",
+          "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
+          "referenceType": "dish-background",
+          "linkCheck": "loaded-ok (MediaWiki API)"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "234",
+      "name": "Air-Fryer Okra and Chickpea Fries",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Bhindi Fry",
+          "url": "https://www.vegrecipesofindia.com/bhindi-fry/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Bhindi Stir Fry Recipe",
+          "url": "https://www.vegrecipesofindia.com/bhindi-stir-fry-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Kurkuri Bhindi Recipe Crispy Bhindi",
+          "url": "https://hebbarskitchen.com/kurkuri-bhindi-recipe-crispy-bhindi/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "235",
+      "name": "Air-Fryer Zucchini Coins",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Zucchini Fritters",
+          "url": "https://www.vegrecipesofindia.com/zucchini-fritters/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "not-fetched: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "236",
       "name": "Air-Fryer Broccoli Bites",
       "inspirationReferences": [
@@ -5268,6 +5383,129 @@
           "note": "Reviewed the finely chopped broccoli, binder and shaping technique used for small nuggets. The Kitchen version uses besan and paneer with cumin and garam masala; its air-fryer timing remains an untested adaptation.",
           "referenceType": "culinary-inspiration",
           "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "237",
+      "name": "Air-Fryer Soya Nuggets",
+      "inspirationReferences": [
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Soya Roast Recipe | Kerala Style Soya Chunks Dry Roasted",
+          "url": "https://hebbarskitchen.com/SOYA-ROAST-RECIPE-KERALA-STYLE/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "soya keema recipe | soybean keema | how to make soya chunks keema",
+          "url": "https://hebbarskitchen.com/soya-keema-recipe-soybean-keema/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Meal Maker Curry | Soya Chunks Curry",
+          "url": "https://www.vegrecipesofindia.com/soya-chunks-curry/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Soya Chunks Fry (Kerala Style Meal Maker Fry)",
+          "url": "https://www.vegrecipesofindia.com/soya-chunks-fry/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "238",
+      "name": "Air-Fryer Vegetable Cutlets",
+      "inspirationReferences": [
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Veg Cutlet Recipe Vegetable Cutlet",
+          "url": "https://hebbarskitchen.com/veg-cutlet-recipe-vegetable-cutlet/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Poha Cutlet Recipe Vegetable Poha Cutlet",
+          "url": "https://hebbarskitchen.com/poha-cutlet-recipe-vegetable-poha-cutlet/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "239",
+      "name": "Air-Fryer Stuffed Parwal",
+      "inspirationReferences": [
+        {
+          "site": "magictadka.com",
+          "title": "Parwal Bharwa Recipe - Magic Tadka",
+          "url": "https://magictadka.com/recipe/parwal-bharwa/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "cookpad.com",
+          "title": "Parwal Ki Bharwa Recipe by Neha Ranjan - Cookpad",
+          "url": "https://cookpad.com/eng/recipes/12356519",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "cookpad.com",
+          "title": "भरवां परवल (bharwa parwal recipe in Hindi) रेसिपी बनाने की विधि in Hindi by Madhvi Dwivedi - Cookpad",
+          "url": "https://cookpad.com/in-hi/recipes/16263171",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "240",
+      "name": "Air-Fryer Lauki Methi Muthiya",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Methi Muthia Steamed Methi Muthia Fried",
+          "url": "https://www.vegrecipesofindia.com/methi-muthia-steamed-methi-muthia-fried/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "241",
+      "name": "Air-Fryer Chickpea Patties",
+      "inspirationReferences": [
+        {
+          "site": "Wikipedia",
+          "title": "Veggie burger",
+          "url": "https://en.wikipedia.org/wiki/Veggie_burger",
+          "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
+          "referenceType": "dish-background",
+          "linkCheck": "loaded-ok (MediaWiki API)"
         }
       ],
       "inspirationStatus": "researched-exact-page"
