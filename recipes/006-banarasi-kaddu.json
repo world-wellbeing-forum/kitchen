@@ -59,6 +59,14 @@
       "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
       "referenceType": "culinary-inspiration",
       "linkCheck": "loaded-ok"
+    },
+    {
+      "site": "Archana's Kitchen",
+      "title": "Yellow Pumpkin Dal Recipe",
+      "url": "https://www.archanaskitchen.com/recipe/yellow-pumpkin-dal",
+      "note": "Consulted for the pumpkin-and-lentil pairing and North Indian presentation of a substantial pumpkin-based dal; this recipe instead keeps pumpkin pieces in a Banarasi-style sabzi and adds chana dal and soy granules.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "loaded-ok"
     }
   ],
   "editorialStatus": "draft-requires-kitchen-testing",
