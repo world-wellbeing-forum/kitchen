@@ -4698,6 +4698,21 @@
       ]
     },
     {
+      "id": "202",
+      "name": "Matar Kebab",
+      "inspirationReferences": [
+        {
+          "site": "Wikipedia",
+          "title": "Kebab",
+          "url": "https://en.wikipedia.org/wiki/Kebab",
+          "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
+          "referenceType": "dish-background",
+          "linkCheck": "loaded-ok (MediaWiki API)"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "203",
       "name": "Tofu Frankie Roll",
       "inspirationReferences": [
@@ -4774,6 +4789,29 @@
       ]
     },
     {
+      "id": "205",
+      "name": "Baked Spinach Corn Cutlets",
+      "inspirationReferences": [
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Spinach Corn Sandwich Recipe",
+          "url": "https://hebbarskitchen.com/spinach-corn-sandwich-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Palak Corn Recipe Spinach Corn Curry",
+          "url": "https://www.vegrecipesofindia.com/palak-corn-recipe-spinach-corn-curry/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "206",
       "name": "Baked Eggplant Parmigiana",
       "inspirationReferences": [
@@ -4788,6 +4826,51 @@
       ]
     },
     {
+      "id": "207",
+      "name": "Vegetable Lasagna",
+      "inspirationReferences": [
+        {
+          "site": "Wikipedia",
+          "title": "Lasagna",
+          "url": "https://en.wikipedia.org/wiki/Lasagna",
+          "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
+          "referenceType": "dish-background",
+          "linkCheck": "loaded-ok (MediaWiki API)"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "208",
+      "name": "Spinach Ricotta Cannelloni",
+      "inspirationReferences": [
+        {
+          "site": "Wikipedia",
+          "title": "Cannelloni",
+          "url": "https://en.wikipedia.org/wiki/Cannelloni",
+          "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
+          "referenceType": "dish-background",
+          "linkCheck": "loaded-ok (MediaWiki API)"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "209",
+      "name": "Baked Tofu Fajita Tray",
+      "inspirationReferences": [
+        {
+          "site": "Wikipedia",
+          "title": "Fajita",
+          "url": "https://en.wikipedia.org/wiki/Fajita",
+          "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
+          "referenceType": "dish-background",
+          "linkCheck": "loaded-ok (MediaWiki API)"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "210",
       "name": "Stuffed Zucchini Boats",
       "inspirationReferences": [
@@ -4798,6 +4881,97 @@
           "note": "Reviewed the hollowed-zucchini technique and lentil, spinach and tomato filling baked inside the squash. This informed the boat format and lentil stuffing; the World Wellbeing Kitchen version adds crumbled tofu and its own cumin-paprika seasoning.",
           "referenceType": "culinary-inspiration",
           "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "211",
+      "name": "Cauliflower Cheese Bake",
+      "inspirationReferences": [
+        {
+          "site": "Wikipedia",
+          "title": "Cauliflower cheese",
+          "url": "https://en.wikipedia.org/wiki/Cauliflower_cheese",
+          "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
+          "referenceType": "dish-background",
+          "linkCheck": "loaded-ok (MediaWiki API)"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "212",
+      "name": "Chickpea Shepherd's Pie",
+      "inspirationReferences": [
+        {
+          "site": "Wikipedia",
+          "title": "Shepherd's pie",
+          "url": "https://en.wikipedia.org/wiki/Shepherd%27s_pie",
+          "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
+          "referenceType": "dish-background",
+          "linkCheck": "loaded-ok (MediaWiki API)"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "213",
+      "name": "Vegetable Moussaka",
+      "inspirationReferences": [
+        {
+          "site": "Wikipedia",
+          "title": "Moussaka",
+          "url": "https://en.wikipedia.org/wiki/Moussaka",
+          "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
+          "referenceType": "dish-background",
+          "linkCheck": "loaded-ok (MediaWiki API)"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "214",
+      "name": "Baked Paneer Kofta",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Malai Kofta",
+          "url": "https://www.vegrecipesofindia.com/malai-kofta/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Paneer Kofta Recipe Paneer Kofta Curry",
+          "url": "https://hebbarskitchen.com/paneer-kofta-recipe-paneer-kofta-curry/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Malai Kofta Recipe Malai Kofta Curry",
+          "url": "https://hebbarskitchen.com/malai-kofta-recipe-malai-kofta-curry/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "215",
+      "name": "Roasted Vegetable Couscous Tray",
+      "inspirationReferences": [
+        {
+          "site": "Wikipedia",
+          "title": "Couscous",
+          "url": "https://en.wikipedia.org/wiki/Couscous",
+          "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
+          "referenceType": "dish-background",
+          "linkCheck": "loaded-ok (MediaWiki API)"
         }
       ],
       "inspirationStatus": "researched-exact-page"
