@@ -5511,6 +5511,252 @@
       "inspirationStatus": "researched-exact-page"
     },
     {
+      "id": "242",
+      "name": "Air-Fryer Eggplant Slices with Tofu Dip",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Baingan Fry Baingan Bhaja Eggplant Fries",
+          "url": "https://www.vegrecipesofindia.com/baingan-fry-baingan-bhaja-eggplant-fries/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "243",
+      "name": "Air-Fryer Paneer Popcorn",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Paneer Popcorn Recipe",
+          "url": "https://www.vegrecipesofindia.com/paneer-popcorn-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Paneer Popcorn Recipe Paneer Snacks",
+          "url": "https://hebbarskitchen.com/paneer-popcorn-recipe-paneer-snacks/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "244",
+      "name": "Air-Fryer Cauliflower Wings",
+      "inspirationReferences": [
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Gobi Pepper Fry Recipe Cauliflower",
+          "url": "https://hebbarskitchen.com/gobi-pepper-fry-recipe-cauliflower/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "245",
+      "name": "Air-Fryer Millet Croquettes",
+      "inspirationReferences": [
+        {
+          "site": "Wikipedia",
+          "title": "Croquette",
+          "url": "https://en.wikipedia.org/wiki/Croquette",
+          "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
+          "referenceType": "dish-background",
+          "linkCheck": "loaded-ok (MediaWiki API)"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "246",
+      "name": "Microwave Moong Dal Khichdi",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Dalia Recipe | Daliya Khichdi",
+          "url": "https://www.vegrecipesofindia.com/dalia-recipe/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Moong Dal Khichdi Recipe",
+          "url": "https://www.vegrecipesofindia.com/moong-dal-khichdi-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Khichdi Recipe Moong Dal Khichdi",
+          "url": "https://hebbarskitchen.com/khichdi-recipe-moong-dal-khichdi/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Moong Dal Khichdi Recipe",
+          "url": "https://hebbarskitchen.com/moong-dal-khichdi-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "247",
+      "name": "Microwave Vegetable Pulao",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Methi Pulao | Methi Rice",
+          "url": "https://www.vegrecipesofindia.com/methi-pulao-recipe/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Vegetable Pulao Recipe Veg Pulao",
+          "url": "https://www.vegrecipesofindia.com/vegetable-pulao-recipe-veg-pulao/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Shahi Pulao Recipe Shahi Veg Pulao",
+          "url": "https://hebbarskitchen.com/shahi-pulao-recipe-shahi-veg-pulao/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "248",
+      "name": "Microwave Palak Tofu",
+      "inspirationReferences": [
+        {
+          "site": "Indian Veggie Delight",
+          "title": "Palak Tofu (Spinach Tofu Curry) - Instant Pot - Indian Veggie Delight",
+          "url": "https://www.indianveggiedelight.com/palak-tofu-instant-pot/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "249",
+      "name": "Microwave Masoor Dal",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Masoor Dal Easy Masoor Dal",
+          "url": "https://www.vegrecipesofindia.com/masoor-dal-easy-masoor-dal/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Masoor Dal Recipe Masoor Ki Daal Tadka Recipe",
+          "url": "https://hebbarskitchen.com/masoor-dal-recipe-masoor-ki-daal-tadka-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "250",
+      "name": "Microwave Mug Dhokla",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "White Dhokla | Khatta Dhokla",
+          "url": "https://www.vegrecipesofindia.com/khatta-dhokla-recipe-white-dhokla/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Moong Dal Dhokla | Green Gram Dhokla",
+          "url": "https://www.vegrecipesofindia.com/moong-dal-dhokla-recipe/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "dhokla in microwave | instant dhokla recipe | microwave gujarati dhokla",
+          "url": "https://hebbarskitchen.com/dhokla-microwave-instant-dhokla-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "ढोकला रेसिपी | dhokla in hindi | खमन ढोकला | इंस्टेंट खमन ढोकला कैसे बनाएं",
+          "url": "https://hebbarskitchen.com/instant-khaman-dhokla-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "251",
+      "name": "Microwave Stuffed Potato",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Baked Potato",
+          "url": "https://www.vegrecipesofindia.com/baked-potato/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Baked Potato Wedges Recipe",
+          "url": "https://www.vegrecipesofindia.com/baked-potato-wedges-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Aloo Stuffed Bread Pakora Bread Bajji",
+          "url": "https://hebbarskitchen.com/aloo-stuffed-bread-pakora-bread-bajji/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "259",
       "name": "Microwave Steamed Broccoli and Tofu",
       "inspirationReferences": [
