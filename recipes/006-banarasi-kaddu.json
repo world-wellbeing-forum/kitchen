@@ -72,13 +72,15 @@
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
   "rebalanced": true,
-  "image": "/assets/images/recipes/006.webp",
-  "imageStatus": "licensed-commons-local-similar-reference",
+  "image": null,
+  "imageStatus": "pending-exact-image",
   "imageAttribution": {
     "creator": "Mdsmds0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pumpkin_Curry_(Kaddu_Ki_Sabzi).JPG",
     "licenseName": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "match": "exact"
-  }
+  },
+  "imagePath": null,
+  "imagePendingReason": "The previously assigned Commons pumpkin-curry image is only a similar base-dish reference: it does not visibly show the chana dal and soy granules in this recipe."
 }
