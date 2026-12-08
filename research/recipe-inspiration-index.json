@@ -4977,6 +4977,52 @@
       "inspirationStatus": "researched-exact-page"
     },
     {
+      "id": "216",
+      "name": "Lentil Stuffed Peppers",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Stuffed Capsicum Recipe | Bharwa Shimla Mirch",
+          "url": "https://www.vegrecipesofindia.com/stuffed-capsicum-recipe-bharwan-shimla-mirch/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Stuffed Capsicum Recipe Bharwa Capsicum",
+          "url": "https://hebbarskitchen.com/stuffed-capsicum-recipe-bharwa-capsicum/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Stuffed Capsicum Bajji Recipe",
+          "url": "https://hebbarskitchen.com/stuffed-capsicum-bajji-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "217",
+      "name": "Baked Ratatouille with White Beans",
+      "inspirationReferences": [
+        {
+          "site": "Wikipedia",
+          "title": "Ratatouille",
+          "url": "https://en.wikipedia.org/wiki/Ratatouille",
+          "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
+          "referenceType": "dish-background",
+          "linkCheck": "loaded-ok (MediaWiki API)"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "218",
       "name": "Broccoli Tofu Casserole",
       "inspirationReferences": [
@@ -5015,6 +5061,21 @@
       "inspirationStatus": "researched-exact-page"
     },
     {
+      "id": "220",
+      "name": "Baked Bean Enchiladas",
+      "inspirationReferences": [
+        {
+          "site": "Wikipedia",
+          "title": "Enchilada",
+          "url": "https://en.wikipedia.org/wiki/Enchilada",
+          "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
+          "referenceType": "dish-background",
+          "linkCheck": "loaded-ok (MediaWiki API)"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "221",
       "name": "Spinach Corn Pasta Bake",
       "inspirationReferences": [
@@ -5025,6 +5086,51 @@
           "note": "Reviewed the spinach-sweetcorn pairing, garlic seasoning and whole-wheat pasta context. The Kitchen version uses passata, chickpea pasta and tofu, then bakes the assembled dish; the source's white sauce and measurements are not copied.",
           "referenceType": "culinary-inspiration",
           "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "222",
+      "name": "Roasted Pumpkin Barley Risotto",
+      "inspirationReferences": [
+        {
+          "site": "Wikipedia",
+          "title": "Risotto",
+          "url": "https://en.wikipedia.org/wiki/Risotto",
+          "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
+          "referenceType": "dish-background",
+          "linkCheck": "loaded-ok (MediaWiki API)"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "223",
+      "name": "Baked Pasta with Roasted Vegetables and White Beans",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Baked Ziti Tomato Pasta",
+          "url": "https://www.vegrecipesofindia.com/baked-ziti-tomato-pasta/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "224",
+      "name": "Paneer Tikka Sheet Pan",
+      "inspirationReferences": [
+        {
+          "site": "Wikipedia",
+          "title": "Tikka",
+          "url": "https://en.wikipedia.org/wiki/Tikka",
+          "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
+          "referenceType": "dish-background",
+          "linkCheck": "loaded-ok (MediaWiki API)"
         }
       ],
       "inspirationStatus": "researched-exact-page"
@@ -5045,6 +5151,36 @@
       "inspirationStatus": "researched-exact-page"
     },
     {
+      "id": "226",
+      "name": "Air-Fryer Gobi and Tofu 65",
+      "inspirationReferences": [
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Gobi 65 Recipe Cauliflower 65",
+          "url": "https://hebbarskitchen.com/gobi-65-recipe-cauliflower-65/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "227",
+      "name": "Air-Fryer Paneer Fingers",
+      "inspirationReferences": [
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Paneer 65 Recipe Paneer Fry Recipe",
+          "url": "https://hebbarskitchen.com/paneer-65-recipe-paneer-fry-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "not-fetched: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "228",
       "name": "Crispy Air-Fryer Tofu",
       "inspirationReferences": [
@@ -5055,6 +5191,68 @@
           "note": "Reviewed the firm-tofu pressing, light cornstarch coating, single-layer air-fryer arrangement and shaking during cooking. The Kitchen recipe uses its own cumin, smoked-paprika and garlic seasoning and a measured oil amount.",
           "referenceType": "culinary-inspiration",
           "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "229",
+      "name": "Air-Fryer Tofu Stuffed Mushrooms",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Stuffed Mushrooms Recipe",
+          "url": "https://www.vegrecipesofindia.com/stuffed-mushrooms-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Cheesy Stuffed Mushroom Recipe Stuffed Mushroom Recipe",
+          "url": "https://hebbarskitchen.com/cheesy-stuffed-mushroom-recipe-stuffed-mushroom-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "230",
+      "name": "Air-Fryer Masala Corn and Chickpeas",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Masala Corn Recipe",
+          "url": "https://www.vegrecipesofindia.com/masala-corn-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Corn Chaat Or Masala Corn",
+          "url": "https://www.vegrecipesofindia.com/corn-chaat-or-masala-corn/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Corn Chaat Recipe Masala Corn Recipe",
+          "url": "https://hebbarskitchen.com/corn-chaat-recipe-masala-corn-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Corn Capsicum Masala Recipe",
+          "url": "https://hebbarskitchen.com/corn-capsicum-masala-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
         }
       ],
       "inspirationStatus": "researched-exact-page"
