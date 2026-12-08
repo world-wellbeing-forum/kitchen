@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-07",
+  "updatedOn": "2026-12-08",
   "policy": "Every prior external image reference is retained here for audit. Only unique exact images with complete creator, source and licence metadata remain active on the site. filePath null means the image has not been mirrored locally.",
   "summary": {
     "recipeCount": 304,
@@ -17,8 +17,8 @@
     "sourcedAndIndividuallyVerifiedThisRun": 0,
     "validatedThisRun": 2,
     "localFilesAddedThisRun": 0,
-    "note": "Two new exact AI illustrations were generated and locally validated for recipes 004 and 005. Recipe 003 remains an earlier approved candidate. None of these new binaries has been uploaded to GitHub, so they are not active on the website. Existing Commons records are retained.",
-    "lastRunDate": "2026-12-07",
+    "note": "Recipe 006's Commons pumpkin curry image has been removed from the active image map because it does not show the recipe's chana dal and soy granules. Three approved AI candidates for recipes 003–005 remain locally validated but are not active until their exact binaries are committed.",
+    "lastRunDate": "2026-12-08",
     "exactLocalFilesAddedThisRun": 0,
     "similarLocalFilesAddedThisRun": 0,
     "acceptedGeneratedAwaitingUpload": 3,
@@ -79,8 +79,8 @@
       "sourceTitle": "Pumpkin Curry (Kaddu Ki Sabzi)",
       "match": "similar",
       "duplicateSourceRecipeIds": [],
-      "status": "licensed-commons-local-similar-reference",
-      "activeOnSite": true,
+      "status": "not-used-similar-base-dish-does-not-show-chana-dal-or-soy",
+      "activeOnSite": false,
       "localCopyDate": "2026-11-28",
       "localFileSha256": "9c8458186b73e65c286c2f9141eb7392a3d92a6e9441a311714ff8f648bf80d5",
       "matchNote": "The photograph shows the pumpkin-curry base; the recipe's chana dal and soy granules are not visible."
