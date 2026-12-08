@@ -5833,6 +5833,180 @@
       "inspirationStatus": "researched-exact-page"
     },
     {
+      "id": "276",
+      "name": "Turkish Imam Bayildi",
+      "inspirationReferences": [
+        {
+          "site": "Wikipedia",
+          "title": "İmam bayıldı",
+          "url": "https://en.wikipedia.org/wiki/%C4%B0mam_bay%C4%B1ld%C4%B1",
+          "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
+          "referenceType": "dish-background",
+          "linkCheck": "loaded-ok (MediaWiki API)"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "277",
+      "name": "Spanish Vegetable Paella",
+      "inspirationReferences": [
+        {
+          "site": "Wikipedia",
+          "title": "Paella",
+          "url": "https://en.wikipedia.org/wiki/Paella",
+          "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
+          "referenceType": "dish-background",
+          "linkCheck": "loaded-ok (MediaWiki API)"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "278",
+      "name": "Stovetop Ratatouille with Puy Lentils",
+      "inspirationReferences": [
+        {
+          "site": "Wikipedia",
+          "title": "Ratatouille",
+          "url": "https://en.wikipedia.org/wiki/Ratatouille",
+          "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
+          "referenceType": "dish-background",
+          "linkCheck": "loaded-ok (MediaWiki API)"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "279",
+      "name": "Indonesian Tempeh Stir-Fry",
+      "inspirationReferences": [
+        {
+          "site": "Wikipedia",
+          "title": "Tempeh",
+          "url": "https://en.wikipedia.org/wiki/Tempeh",
+          "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
+          "referenceType": "dish-background",
+          "linkCheck": "loaded-ok (MediaWiki API)"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "280",
+      "name": "Sri Lankan Parippu",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Lauki Chana Dal | Dudhi Chana Dal",
+          "url": "https://www.vegrecipesofindia.com/lauki-chana-dal-curry-recipe/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Nishamadhulika",
+          "title": "Chana Dal with Lauki Curry Recipe | Nisha Madhulika",
+          "url": "https://www.nishamadhulika.com/en/1146-chana-dal-with-lauki-curry-recipe.html",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "notoutofthebox.in",
+          "title": "Lauki Chana Dal/Bottle Gourd Chana Dal Curry | Not Out of the Box",
+          "url": "https://notoutofthebox.in/2017/07/lauki-chana-dal/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Green Moong Dal (Green Gram Curry)",
+          "url": "https://www.vegrecipesofindia.com/whole-green-moong-dal-recipe/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "281",
+      "name": "Nepalese Vegetable Thukpa",
+      "inspirationReferences": [
+        {
+          "site": "Wikipedia",
+          "title": "Thukpa",
+          "url": "https://en.wikipedia.org/wiki/Thukpa",
+          "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
+          "referenceType": "dish-background",
+          "linkCheck": "loaded-ok (MediaWiki API)"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "282",
+      "name": "Peruvian Quinoa Vegetable Stew",
+      "inspirationReferences": [
+        {
+          "site": "Wikipedia",
+          "title": "Quinoa",
+          "url": "https://en.wikipedia.org/wiki/Quinoa",
+          "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
+          "referenceType": "dish-background",
+          "linkCheck": "loaded-ok (MediaWiki API)"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "283",
+      "name": "Middle Eastern Falafel Bowl",
+      "inspirationReferences": [
+        {
+          "site": "Wikipedia",
+          "title": "Falafel",
+          "url": "https://en.wikipedia.org/wiki/Falafel",
+          "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
+          "referenceType": "dish-background",
+          "linkCheck": "loaded-ok (MediaWiki API)"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "284",
+      "name": "Vegetarian Mapo Tofu",
+      "inspirationReferences": [
+        {
+          "site": "Wikipedia",
+          "title": "Mapo tofu",
+          "url": "https://en.wikipedia.org/wiki/Mapo_tofu",
+          "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
+          "referenceType": "dish-background",
+          "linkCheck": "loaded-ok (MediaWiki API)"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "285",
+      "name": "Caribbean Callaloo and Beans",
+      "inspirationReferences": [
+        {
+          "site": "Wikipedia",
+          "title": "Callaloo",
+          "url": "https://en.wikipedia.org/wiki/Callaloo",
+          "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
+          "referenceType": "dish-background",
+          "linkCheck": "loaded-ok (MediaWiki API)"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "286",
       "name": "Baked Apple Cinnamon Oats",
       "inspirationReferences": [
