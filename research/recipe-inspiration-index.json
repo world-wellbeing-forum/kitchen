@@ -5757,6 +5757,169 @@
       "inspirationStatus": "researched-exact-page"
     },
     {
+      "id": "253",
+      "name": "Microwave Pumpkin Soup",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Pumpkin Soup Recipe",
+          "url": "https://www.vegrecipesofindia.com/pumpkin-soup-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "ಕುಂಬಳಕಾಯಿ ಸೂಪ್ ರೆಸಿಪಿ | pumpkin soup in kannada",
+          "url": "https://hebbarskitchen.com/easy-creamy-pumpkin-soup-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "254",
+      "name": "Microwave Chickpea Curry",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Kala Chana Recipe (Black Chickpea Curry)",
+          "url": "https://www.vegrecipesofindia.com/kala-chana-curry-recipe/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Aloo Chole Recipe (Aloo Chana Sabji)",
+          "url": "https://www.vegrecipesofindia.com/aloo-chole-masala-aloo-chana/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "chana masala recipe | chickpea masala | chana masala curry | chana curry",
+          "url": "https://hebbarskitchen.com/chana-masala-recipe-chickpea-masala/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "256",
+      "name": "Microwave Oats Idli",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Instant Idli Recipe | Instant Idli Mix",
+          "url": "https://www.vegrecipesofindia.com/instant-idli-mix-recipe/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Instant Bread Idli Instant Idli Recipe",
+          "url": "https://hebbarskitchen.com/instant-bread-idli-instant-idli-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Instant Oats Idli Recipe",
+          "url": "https://hebbarskitchen.com/instant-oats-idli-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "257",
+      "name": "Microwave Lauki Chana Dal",
+      "inspirationReferences": [
+        {
+          "site": "abhasbiharichowka.wordpress.com",
+          "title": "Lauki Chana Dal | Biharirasoi",
+          "url": "https://abhasbiharichowka.wordpress.com/2012/01/31/lauki-chana-dal/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "juntoplan.com",
+          "title": "Lauki chana dal · JuntoPlan recipe",
+          "url": "https://juntoplan.com/recipes/lauki-chana-dal",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "cookwithambarish.com",
+          "title": "Lauki Chana Dal - Cook with Ambarish",
+          "url": "https://www.cookwithambarish.com/recipes/lauki-chana-dal",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Whisk Affair",
+          "title": "Lauki Chana Dal Recipe - Whisk Affair",
+          "url": "https://www.whiskaffair.com/lauki-chana-dal/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "258",
+      "name": "Microwave Paneer Bhurji",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Palak Paneer Bhurji",
+          "url": "https://www.vegrecipesofindia.com/palak-paneer-bhurji-recipe/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Paneer Bhurji Sandwich Recipe",
+          "url": "https://www.vegrecipesofindia.com/paneer-bhurji-sandwich-recipe/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Amritsari Paneer Bhurji Recipe",
+          "url": "https://hebbarskitchen.com/amritsari-paneer-bhurji-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Easy Dry Paneer Bhurji Recipe",
+          "url": "https://hebbarskitchen.com/easy-dry-paneer-bhurji-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "259",
       "name": "Microwave Steamed Broccoli and Tofu",
       "inspirationReferences": [
@@ -5775,6 +5938,68 @@
           "note": "Reviewed the covered-bowl microwave steaming of broccoli with a little water and separate microwave heating of tofu. The Kitchen version uses its own ginger-soy dressing and remains marked as untested.",
           "referenceType": "culinary-inspiration",
           "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "260",
+      "name": "Microwave Sweet Potato Chaat",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Sweet Potato Chaat Recipe",
+          "url": "https://www.vegrecipesofindia.com/sweet-potato-chaat-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Sweet Potato Halwa Shakarkandi Halwa",
+          "url": "https://www.vegrecipesofindia.com/sweet-potato-halwa-shakarkandi-halwa/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "261",
+      "name": "Microwave Tomato Rice with Tofu",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Tomato Rice Recipe",
+          "url": "https://www.vegrecipesofindia.com/tomato-rice-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Tomato Rice Recipe Easy Tomato Rice",
+          "url": "https://www.vegrecipesofindia.com/tomato-rice-recipe-easy-tomato-rice/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Tomato Chitranna Recipe Tomato Rice",
+          "url": "https://hebbarskitchen.com/tomato-chitranna-recipe-tomato-rice/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Tomato Rice Recipe Thakali Rice",
+          "url": "https://hebbarskitchen.com/tomato-rice-recipe-thakali-rice/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
         }
       ],
       "inspirationStatus": "researched-exact-page"
