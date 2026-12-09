@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-08",
+  "updatedOn": "2026-12-09",
   "policy": "Every prior external image reference is retained here for audit. Only unique exact images with complete creator, source and licence metadata remain active on the site. filePath null means the image has not been mirrored locally.",
   "summary": {
     "recipeCount": 304,
@@ -17,8 +17,8 @@
     "sourcedAndIndividuallyVerifiedThisRun": 0,
     "validatedThisRun": 3,
     "localFilesAddedThisRun": 0,
-    "note": "No new images were generated or sourced in this run. Three previously approved AI WebP candidates (recipes 003–005) were decoded and SHA-256 checked locally; none has been uploaded to GitHub. Recipe 006's similar Commons image was removed from the active image map because it omits the recipe's chana dal and soy granules.",
-    "lastRunDate": "2026-12-08",
+    "note": "Run 11 re-opened and decoded the three approved WebP candidates for recipes 003–005. All three passed image decoding and SHA-256 verification against their existing provenance records; the two newer candidates were visually checked for dish accuracy. No new images were generated or sourced in this run, and no binaries were uploaded. The three candidates remain inactive until byte-verified GitHub upload.",
+    "lastRunDate": "2026-12-09",
     "exactLocalFilesAddedThisRun": 0,
     "similarLocalFilesAddedThisRun": 0,
     "acceptedGeneratedAwaitingUpload": 3,
