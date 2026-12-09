@@ -6005,6 +6005,52 @@
       "inspirationStatus": "researched-exact-page"
     },
     {
+      "id": "263",
+      "name": "Microwave Mushroom Barley",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Mushroom Barley Soup",
+          "url": "https://www.vegrecipesofindia.com/mushroom-barley-soup/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "265",
+      "name": "Microwave Ragi Halwa (No Added Sugar)",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Ragi Malt | Ragi Java | Ragi Porridge",
+          "url": "https://www.vegrecipesofindia.com/ragi-malt/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Ragi Halwa | Nachni Halwa",
+          "url": "https://www.vegrecipesofindia.com/ragi-halwa-recipe/",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Ragi Malt Recipe Ragi Porridge Recipe",
+          "url": "https://hebbarskitchen.com/ragi-malt-recipe-ragi-porridge-recipe/",
+          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "268",
       "name": "Korean Gochujang Tofu",
       "inspirationReferences": [
