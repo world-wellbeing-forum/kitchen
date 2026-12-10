@@ -13,15 +13,15 @@
     "metadataIncompleteRecords": 4,
     "recipesWithNoImageReferenceBeforeCleanup": 70,
     "pendingRecipesAfterCleanup": 148,
-    "generatedThisRun": 0,
+    "generatedThisRun": 1,
     "sourcedAndIndividuallyVerifiedThisRun": 0,
-    "validatedThisRun": 2,
+    "validatedThisRun": 3,
     "localFilesAddedThisRun": 0,
-    "note": "Run 11 (2026-12-10): decoded and verified the current local WebP binaries for recipes 004 and 005. SHA-256, dimensions and byte sizes now match the recorded generation provenance. Both remain approved but inactive pending repository binary upload. Recipe 003 remains an earlier approved candidate pending upload. No new images were generated or externally sourced; no binaries were committed.",
+    "note": "Run 11: revalidated the 004 and 005 WebP files against recorded checksums and generated a new dish-specific Banarasi Kaddu illustration for recipe 006. The 006 image passed local WebP decoding and checksum recording. All four approved candidates (003–006) remain inactive pending binary upload. No Commons images were sourced and no binary files were committed.",
     "lastRunDate": "2026-12-10",
     "exactLocalFilesAddedThisRun": 0,
     "similarLocalFilesAddedThisRun": 0,
-    "acceptedGeneratedAwaitingUpload": 3,
+    "acceptedGeneratedAwaitingUpload": 4,
     "heldOrRejectedGeneratedCandidates": 7,
     "uploadedGeneratedThisRun": 0
   },
@@ -3444,6 +3444,25 @@
       "dimensions": "320x213",
       "bytes": 23438,
       "note": "AI-generated illustrative image depicting fibrous raw jackfruit and visible soy chunks in tomato-onion masala; not a photograph of an actual cooked batch."
+    },
+    {
+      "recipeId": 6,
+      "filePath": null,
+      "imageUrl": null,
+      "creator": null,
+      "sourceUrl": null,
+      "licenseName": "AI-generated illustration (not a third-party licensed photograph)",
+      "licenseUrl": null,
+      "sourceTitle": "Banarasi Kaddu with Chana Dal and Soy Granules — AI-generated illustration",
+      "match": "exact",
+      "status": "approved-awaiting-binary-upload",
+      "activeOnSite": false,
+      "generatedOn": "2026-12-10",
+      "generationId": "79bf2209-6eee-4a01-804f-4af2fbb4e921",
+      "sha256": "c2ac2d83865e6ccf1eb999f529fef3a9d51f147a3b51825e6fde0a2ea84056d9",
+      "dimensions": "640x480",
+      "bytes": 54980,
+      "note": "AI-generated illustrative image depicting orange pumpkin chunks, visible chana dal and soy granules with a spiced pumpkin masala; not a photograph of an actual cooked batch."
     }
   ]
 }
