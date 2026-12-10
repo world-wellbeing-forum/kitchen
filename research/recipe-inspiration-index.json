@@ -3663,6 +3663,21 @@
       "inspirationStatus": "researched-exact-page"
     },
     {
+      "id": "135",
+      "name": "Black-Eyed Pea Stew",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Lobia Recipe | Lobia Masala (Curried Black Eyed Beans)",
+          "url": "https://www.vegrecipesofindia.com/lobia-recipe-punjabi-lobia/",
+          "note": "Reviewed the individual Punjabi lobia recipe for black-eyed-pea identity, onion-tomato bhunao, cumin and coriander seasoning, and medium-gravy finish. The Kitchen stew's vegetable additions, measured formula and stovetop method remain original.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "136",
       "name": "Chickpea Spinach Curry",
       "inspirationReferences": [
