@@ -32,9 +32,17 @@
     "Finish with vinegar, pepper and salt."
   ],
   "note": "A Southern-style stew: smoked paprika provides the smoky note without any meat.",
-  "inspirationReferences": [],
+  "inspirationReferences": [
+    {
+      "site": "Dassana's Veg Recipes",
+      "title": "Lobia Recipe | Lobia Masala (Curried Black Eyed Beans)",
+      "url": "https://www.vegrecipesofindia.com/lobia-recipe-punjabi-lobia/",
+      "note": "Reviewed the individual Punjabi lobia recipe for black-eyed-pea identity, onion-tomato bhunao, cumin and coriander seasoning, and medium-gravy finish. The Kitchen stew's vegetable additions, measured formula and stovetop method remain original.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    }
+  ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "inspirationStatus": "pending",
-  "inspirationPendingReason": "The existing individual page is for alasanda vada, not a black-eyed pea stew; it does not substantiate the stew method or dish identity."
+  "inspirationStatus": "researched-exact-page"
 }
