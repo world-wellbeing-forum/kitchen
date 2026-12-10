@@ -46,7 +46,7 @@
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
   "imageStatus": "approved-ai-image-awaiting-binary-upload",
-  "imagePendingReason": "Dish-specific AI illustration generated 2026-12-07 depicts fibrous raw jackfruit chunks and visible soy chunks in tomato-onion masala; awaiting binary upload and checksum verification.",
+  "imagePendingReason": "AI-generated illustrative WebP validated locally on 2026-12-10: 320x213, 23,438 bytes, SHA-256 857e50fd1f3b50b7a16dd29460394c53b142943d11e85a2bc75eb389b2b6b85e. Generation date 2026-12-07; generation ID cb609f69-eef3-421f-8d7d-dbea24b163b3. Awaiting verified binary commit; not active on site.",
   "image": null,
   "imagePath": null
 }
