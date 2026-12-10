@@ -5757,6 +5757,45 @@
       "inspirationStatus": "researched-exact-page"
     },
     {
+      "id": "252",
+      "name": "Microwave Vegetable Upma",
+      "inspirationReferences": [
+        {
+          "site": "Archana's Kitchen",
+          "title": "Vegetable Oats Upma Recipe",
+          "url": "https://www.archanaskitchen.com/recipe/vegetable-oats-upma",
+          "note": "Reviewed as an individual vegetable-oats upma page: dry-roasted oats, mustard and urad-dal tempering, vegetables, and brief covered steaming. It informs the vegetable-upma structure; this microwave adaptation and its formula are original.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "vasusvegkitchen.blogspot.com",
+          "title": "Vasusvegkitchen: Vegetable oats upma - Diabetic friendly oats recipe",
+          "url": "https://vasusvegkitchen.blogspot.com/2025/02/vegetable-oats-upma-diabetic-friendly.html",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "notbroken.io",
+          "title": "Vegetable Oats Upma — Recipe & Video | Notbroken",
+          "url": "https://notbroken.io/eat/vegetable-oats-upma/index.html",
+          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Hebbars Kitchen",
+          "title": "Dalia Upma Recipe Broken Wheat Upma",
+          "url": "https://hebbarskitchen.com/dalia-upma-recipe-broken-wheat-upma/",
+          "note": "Reviewed as an individual broken-wheat upma page for roasting grain, tempering and staged moisture addition. It is a related upma technique reference, not a microwave recipe; the microwave method is original.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "253",
       "name": "Microwave Pumpkin Soup",
       "inspirationReferences": [
@@ -6447,6 +6486,29 @@
       "inspirationStatus": "researched-exact-page"
     },
     {
+      "id": "296",
+      "name": "Egg-Free Banana Oat Muffins",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Orange Muffins Recipe",
+          "url": "https://www.vegrecipesofindia.com/eggless-orange-muffins-recipe/",
+          "note": "Reviewed the individual egg-free, whole-wheat orange muffin page for an eggless batter structure and citrus moisture/flavour. This banana-oat formula is a distinct original adaptation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Eggless Blueberry Muffins (Whole Wheat)",
+          "url": "https://www.vegrecipesofindia.com/eggless-blueberry-muffins-recipe/",
+          "note": "Reviewed the individual eggless whole-wheat muffin page for leavening balance, gentle mixing and fruit-folding technique. The banana-oat formula and measured ingredients here are original.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "299",
       "name": "Raspberry Chia Yogurt Jar",
       "inspirationReferences": [
@@ -6625,5 +6687,5 @@
       "inspirationStatus": "researched-exact-page"
     }
   ],
-  "updatedOn": "2026-12-08"
+  "updatedOn": "2026-12-10"
 }
