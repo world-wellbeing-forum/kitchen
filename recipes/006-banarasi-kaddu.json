@@ -73,7 +73,7 @@
   "nutritionStatus": "estimate",
   "rebalanced": true,
   "image": null,
-  "imageStatus": "pending-exact-image",
+  "imageStatus": "approved-ai-image-awaiting-binary-upload",
   "imageAttribution": {
     "creator": "Mdsmds0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pumpkin_Curry_(Kaddu_Ki_Sabzi).JPG",
@@ -82,5 +82,5 @@
     "match": "exact"
   },
   "imagePath": null,
-  "imagePendingReason": "The previously assigned Commons pumpkin-curry image is only a similar base-dish reference: it does not visibly show the chana dal and soy granules in this recipe."
+  "imagePendingReason": "New AI-generated illustrative WebP candidate generated 2026-12-10 and validated locally: 640x480, 54,980 bytes, SHA-256 c2ac2d83865e6ccf1eb999f529fef3a9d51f147a3b51825e6fde0a2ea84056d9; generation ID 79bf2209-6eee-4a01-804f-4af2fbb4e921. Shows pumpkin chunks, chana dal and soy granules; awaiting binary upload and checksum verification in GitHub."
 }
