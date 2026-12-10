@@ -38,7 +38,7 @@
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
   "imageStatus": "approved-ai-image-awaiting-binary-upload",
-  "imagePendingReason": "Dish-specific AI illustration generated 2026-12-07; local WebP candidate depicts cauliflower, peas and tofu. Awaiting binary upload and repository checksum verification.",
+  "imagePendingReason": "AI-generated illustrative WebP validated locally on 2026-12-10: 320x240, 25,292 bytes, SHA-256 8241e2eea5a1956f830344952648bb718f7e34b99a12202795f18500fab91850. Generation date 2026-12-07; generation ID cf7f00c7-c429-49f3-81db-09a7286a2ad3. Awaiting verified binary commit; not active on site.",
   "image": null,
   "imagePath": null
 }
