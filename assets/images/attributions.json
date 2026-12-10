@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-09",
+  "updatedOn": "2026-12-10",
   "policy": "Every prior external image reference is retained here for audit. Only unique exact images with complete creator, source and licence metadata remain active on the site. filePath null means the image has not been mirrored locally.",
   "summary": {
     "recipeCount": 304,
@@ -15,10 +15,10 @@
     "pendingRecipesAfterCleanup": 148,
     "generatedThisRun": 0,
     "sourcedAndIndividuallyVerifiedThisRun": 0,
-    "validatedThisRun": 3,
+    "validatedThisRun": 2,
     "localFilesAddedThisRun": 0,
-    "note": "Run 11 re-opened and decoded the three approved WebP candidates for recipes 003–005. All three passed image decoding and SHA-256 verification against their existing provenance records; the two newer candidates were visually checked for dish accuracy. No new images were generated or sourced in this run, and no binaries were uploaded. The three candidates remain inactive until byte-verified GitHub upload.",
-    "lastRunDate": "2026-12-09",
+    "note": "Run 11 (2026-12-10): decoded and verified the current local WebP binaries for recipes 004 and 005. SHA-256, dimensions and byte sizes now match the recorded generation provenance. Both remain approved but inactive pending repository binary upload. Recipe 003 remains an earlier approved candidate pending upload. No new images were generated or externally sourced; no binaries were committed.",
+    "lastRunDate": "2026-12-10",
     "exactLocalFilesAddedThisRun": 0,
     "similarLocalFilesAddedThisRun": 0,
     "acceptedGeneratedAwaitingUpload": 3,
