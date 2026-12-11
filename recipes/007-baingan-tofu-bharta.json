@@ -28,9 +28,9 @@
   "inspirationReferences": [
     {
       "site": "Dassana's Veg Recipes",
-      "title": "Baingan Bharta Recipe (Smoky Mashed Eggplant)",
+      "title": "Baingan Bharta Recipe (Mashed Eggplant)",
       "url": "https://www.vegrecipesofindia.com/baingan-bharta-recipe-punjabi-baingan-bharta-recipe/",
-      "note": "Open-flame roasting and smoky eggplant-mash technique; tofu addition and measured oil are our adaptation.",
+      "note": "The individual page documents direct-flame roasting, peeling and mashing for smoky texture, followed by onion-tomato masala; tofu and measured oil are this recipe's original adaptation.",
       "referenceType": "culinary-inspiration",
       "linkCheck": "loaded-ok"
     },
@@ -38,7 +38,7 @@
       "site": "Hebbars Kitchen",
       "title": "Baingan Ka Bharta | Smoky Eggplant Stir Fry Mash",
       "url": "https://hebbarskitchen.com/baingan-bharta-recipe-baingan-ka-bharta/",
-      "note": "Fire-roasting a large eggplant, peeling and mashing the smoky flesh, then folding it into a tomato-onion masala; tofu is our distinct protein addition.",
+      "note": "The individual Punjabi recipe page corroborates large eggplant flame-roasting, garlic/chilli infusion and folding the mash into a spiced onion-tomato base; tofu is our protein addition.",
       "referenceType": "culinary-inspiration",
       "linkCheck": "loaded-ok"
     }
@@ -47,6 +47,6 @@
   "nutritionStatus": "estimate",
   "image": null,
   "imagePath": null,
-  "imageStatus": "pending-exact-image",
-  "imagePendingReason": "The prior Commons image depicts plain baingan bharta and does not show the recipe's tofu addition; retained as a non-active similar-dish source only."
+  "imageStatus": "approved-ai-image-awaiting-binary-upload",
+  "imagePendingReason": "AI-generated illustrative WebP candidate generated 2026-12-11; locally validated 320x213, 15910 bytes, SHA-256 eab6e2bf8a05c84993e024853e8f47695440d806933232f2fc485d3ef95ff47a; generation ID c8001ecf-ae17-4fec-81ab-06011ab3293f. Depicts smoky mashed eggplant with crumbled tofu, tomato, onion, chilli and cilantro. Not a photograph of an actual cooked batch. Awaiting binary upload."
 }
