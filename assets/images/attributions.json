@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-10",
+  "updatedOn": "2026-12-11",
   "policy": "Every prior external image reference is retained here for audit. Only unique exact images with complete creator, source and licence metadata remain active on the site. filePath null means the image has not been mirrored locally.",
   "summary": {
     "recipeCount": 304,
@@ -15,13 +15,13 @@
     "pendingRecipesAfterCleanup": 148,
     "generatedThisRun": 1,
     "sourcedAndIndividuallyVerifiedThisRun": 0,
-    "validatedThisRun": 3,
+    "validatedThisRun": 1,
     "localFilesAddedThisRun": 0,
-    "note": "Run 11: revalidated the 004 and 005 WebP files against recorded checksums and generated a new dish-specific Banarasi Kaddu illustration for recipe 006. The 006 image passed local WebP decoding and checksum recording. All four approved candidates (003–006) remain inactive pending binary upload. No Commons images were sourced and no binary files were committed.",
-    "lastRunDate": "2026-12-10",
+    "note": "Run 11: generated and locally validated a dish-specific Baingan Tofu Bharta illustration (recipe 007). Reconciled recipe 006's obsolete Commons attribution: its pumpkin-curry source does not show chana dal or soy, so it remains non-active. Recipes 003–007 have approved AI candidates pending binary transfer; no new image binary was committed in this run.",
+    "lastRunDate": "2026-12-11",
     "exactLocalFilesAddedThisRun": 0,
     "similarLocalFilesAddedThisRun": 0,
-    "acceptedGeneratedAwaitingUpload": 4,
+    "acceptedGeneratedAwaitingUpload": 5,
     "heldOrRejectedGeneratedCandidates": 7,
     "uploadedGeneratedThisRun": 0
   },
@@ -70,7 +70,7 @@
     },
     {
       "recipeId": 6,
-      "filePath": "assets/images/recipes/006.webp",
+      "filePath": null,
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Pumpkin_Curry_%28Kaddu_Ki_Sabzi%29.JPG/960px-Pumpkin_Curry_%28Kaddu_Ki_Sabzi%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "creator": "Mdsmds0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pumpkin_Curry_(Kaddu_Ki_Sabzi).JPG",
@@ -83,7 +83,7 @@
       "activeOnSite": false,
       "localCopyDate": "2026-11-28",
       "localFileSha256": "9c8458186b73e65c286c2f9141eb7392a3d92a6e9441a311714ff8f648bf80d5",
-      "matchNote": "The photograph shows the pumpkin-curry base; the recipe's chana dal and soy granules are not visible."
+      "matchNote": "Prior Commons image depicts pumpkin curry but not the recipe's defining chana dal and soy granules; retained for audit only."
     },
     {
       "recipeId": 7,
@@ -3454,15 +3454,36 @@
       "licenseName": "AI-generated illustration (not a third-party licensed photograph)",
       "licenseUrl": null,
       "sourceTitle": "Banarasi Kaddu with Chana Dal and Soy Granules — AI-generated illustration",
-      "match": "exact",
-      "status": "approved-awaiting-binary-upload",
+      "match": "similar",
+      "status": "not-used-similar-base-dish-does-not-show-chana-dal-or-soy",
       "activeOnSite": false,
       "generatedOn": "2026-12-10",
       "generationId": "79bf2209-6eee-4a01-804f-4af2fbb4e921",
       "sha256": "c2ac2d83865e6ccf1eb999f529fef3a9d51f147a3b51825e6fde0a2ea84056d9",
       "dimensions": "640x480",
       "bytes": 54980,
-      "note": "AI-generated illustrative image depicting orange pumpkin chunks, visible chana dal and soy granules with a spiced pumpkin masala; not a photograph of an actual cooked batch."
+      "note": "AI-generated illustrative image depicting orange pumpkin chunks, visible chana dal and soy granules with a spiced pumpkin masala; not a photograph of an actual cooked batch.",
+      "matchNote": "Prior Commons image depicts pumpkin curry but not the recipe's defining chana dal and soy granules; retained for audit only."
+    },
+    {
+      "recipeId": 7,
+      "filePath": null,
+      "imageUrl": null,
+      "creator": null,
+      "sourceUrl": null,
+      "licenseName": "AI-generated illustration (not a third-party licensed photograph)",
+      "licenseUrl": null,
+      "sourceTitle": "Baingan Tofu Bharta — AI-generated illustration",
+      "match": "exact",
+      "status": "approved-awaiting-binary-upload",
+      "activeOnSite": false,
+      "sourceType": "ai-generated",
+      "generatedOn": "2026-12-11",
+      "generationId": "c8001ecf-ae17-4fec-81ab-06011ab3293f",
+      "localDimensions": "320x213",
+      "localBytes": 15910,
+      "localFileSha256": "eab6e2bf8a05c84993e024853e8f47695440d806933232f2fc485d3ef95ff47a",
+      "note": "Illustrative image of smoky mashed eggplant with tofu, tomato, onion, chilli and cilantro; not a photograph of an actual cooked batch."
     }
   ]
 }
