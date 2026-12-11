@@ -74,13 +74,6 @@
   "rebalanced": true,
   "image": null,
   "imageStatus": "approved-ai-image-awaiting-binary-upload",
-  "imageAttribution": {
-    "creator": "Mdsmds0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pumpkin_Curry_(Kaddu_Ki_Sabzi).JPG",
-    "licenseName": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "match": "exact"
-  },
   "imagePath": null,
-  "imagePendingReason": "New AI-generated illustrative WebP candidate generated 2026-12-10 and validated locally: 640x480, 54,980 bytes, SHA-256 c2ac2d83865e6ccf1eb999f529fef3a9d51f147a3b51825e6fde0a2ea84056d9; generation ID 79bf2209-6eee-4a01-804f-4af2fbb4e921. Shows pumpkin chunks, chana dal and soy granules; awaiting binary upload and checksum verification in GitHub."
+  "imagePendingReason": "AI-generated illustrative WebP candidate generated 2026-12-10; local validation recorded as 960x720, 163702 bytes, SHA-256 1c92b10a32002ea73120a3c87bde49e530f674f98a0bf5b668737a03f95c054c; generation ID 79bf2209-6eee-4a01-804f-4af2fbb4e921. Depicts pumpkin pieces, chana dal and soy granules. Not a photograph of an actual cooked batch. Awaiting binary upload."
 }
