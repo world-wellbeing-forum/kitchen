@@ -69,6 +69,14 @@
       "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
       "referenceType": "culinary-inspiration",
       "linkCheck": "loaded-ok"
+    },
+    {
+      "site": "Archana's Kitchen",
+      "title": "Green Peas Nimona Recipe",
+      "url": "https://www.archanaskitchen.com/recipe/green-peas-nimona-recipe",
+      "note": "Reviewed the individual Awadhi/UP page for winter-pea nimona, coarsely ground peas, cumin-ginger tempering and the separate urad-badi element. The Kitchen version keeps peas in two textures and adds tofu, soy granules and spinach; its measured formula is original.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
     }
   ],
   "editorialStatus": "draft-requires-kitchen-testing",
