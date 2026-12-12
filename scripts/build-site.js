@@ -30,7 +30,7 @@ const COLLECTIONS=[
  {slug:'bihari-eastern-classics',title:'Bihari & Eastern Indian Home Cooking',group:'everyday',range:[304,304],blurb:'Steamed rice-flour pithas and pulse-filled regional home cooking from Bihar and eastern India.',tile:'linear-gradient(135deg,#8a5a3b,#c58b56)',glyph:'पि'}
 ];
 const GROUPS={everyday:['Everyday Indian cooking','From the home kitchens of India, rebuilt for steady energy and plenty of plant protein.'],modern:['The modern kitchen','The same flavours, cooked the way many of us cook today: oven, air fryer and microwave.'],beyond:['Beyond the thali','Dishes from elsewhere, and a few sweet things.']};
-for(const r of recipes){const c=COLLECTIONS.find(c=>r.id>=c.range[0]&&r.id<=c.range[1]);r.collection=c;r.slug=slugify(r.name);const im=images[r.id];if(im||r.imagePath||r.image){r.photo={...(im||{}),url:r.imagePath||r.image||(im&&im.url)}}}
+for(const r of recipes){const c=COLLECTIONS.find(c=>r.id>=c.range[0]&&r.id<=c.range[1]);r.collection=c;r.slug=slugify(r.name);const im=images[r.id];const photoUrl=r.imagePath||r.image||(im&&im.url);if(typeof photoUrl==='string'&&photoUrl.trim()){r.photo={...(im||{}),url:photoUrl}}}
 const bySlug={};recipes.forEach(r=>{if(bySlug[r.slug])throw new Error('duplicate slug '+r.slug);bySlug[r.slug]=r});
 COLLECTIONS.forEach(c=>c.items=recipes.filter(r=>r.collection===c));
 
@@ -38,7 +38,7 @@ COLLECTIONS.forEach(c=>c.items=recipes.filter(r=>r.collection===c));
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const methodOf=r=>r.methodLabel||'Stovetop method';
 const methodKey=r=>/air/i.test(methodOf(r))?'air-fryer':/microwave/i.test(methodOf(r))?'microwave':/oven|grill/i.test(methodOf(r))?'oven':/no-cook|no-bake/i.test(methodOf(r))?'no-cook':'stovetop';
-const thumb=(url,w)=>url.replace(/\/\d+px-/,`/${w}px-`);
+const thumb=(url,w)=>typeof url==='string'?url.replace(/\/\d+px-/,`/${w}px-`):null;
 const tags=r=>[r.protein>=15&&'High protein',r.fiber>=8&&'High fibre',r.carbs<=35&&'Moderate carbs'].filter(Boolean);
 const TASTES=[['Sweet','madhura',/pumpkin|carrot|sweet potato|banana|corn|coconut|beetroot|apple|pear|mango|plum|strawberr|raspberr|berries|rice|millet|oats|quinoa|barley|ragi|pomegranate|dalia|couscous|soy milk|jowar|bajra/i],
  ['Sour','amla',/lemon|lime|tamarind|amchur|yogurt|curd|vinegar|tomato|pomegranate|raw mango/i],
