@@ -34,10 +34,18 @@
     "Top with the roasted chana and coriander."
   ],
   "note": "Nut-free: roasted chana provides the crunch usually given by peanuts.",
-  "inspirationReferences": [],
+  "inspirationReferences": [
+    {
+      "site": "Indian Veggie Delight",
+      "title": "Little Millet Lemon Rice (Samai Lemon Rice)",
+      "url": "https://www.indianveggiedelight.com/little-millet-lemon-rice/",
+      "note": "Reviewed the individual South Indian samai lemon-rice page for cooking little millet separately, then finishing it with mustard, cumin, urad dal, curry leaves, turmeric and lemon. The Kitchen version is independently measured, omits peanuts, and adds tofu and roasted chana for protein and crunch.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    }
+  ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
   "rebalanced": true,
-  "inspirationStatus": "pending",
-  "inspirationPendingReason": "The existing individual pages describe little-millet pongal, not little-millet lemon rice; the cooking methods and seasoning are materially different."
+  "inspirationStatus": "researched-exact-page"
 }
