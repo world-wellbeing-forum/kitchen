@@ -75,5 +75,5 @@
   "image": null,
   "imageStatus": "approved-ai-image-awaiting-binary-upload",
   "imagePath": null,
-  "imagePendingReason": "AI-generated illustrative WebP candidate generated 2026-12-10; local validation recorded as 960x720, 163702 bytes, SHA-256 1c92b10a32002ea73120a3c87bde49e530f674f98a0bf5b668737a03f95c054c; generation ID 79bf2209-6eee-4a01-804f-4af2fbb4e921. Depicts pumpkin pieces, chana dal and soy granules. Not a photograph of an actual cooked batch. Awaiting binary upload."
+  "imagePendingReason": "AI-generated illustration generated 2026-12-10; converted and validated locally as 320x240 WebP, 19006 bytes, SHA-256 8fc018dd1d4aafc4eaff92c468b18e25cafaa9b8cbd47e8e02ff58a47acca0f0; generation ID 79bf2209-6eee-4a01-804f-4af2fbb4e921. Depicts pumpkin chunks, chana dal and soy granules. Not an actual cooked-batch photograph. Awaiting binary upload."
 }
