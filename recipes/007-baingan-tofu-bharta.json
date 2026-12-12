@@ -48,5 +48,5 @@
   "image": null,
   "imagePath": null,
   "imageStatus": "approved-ai-image-awaiting-binary-upload",
-  "imagePendingReason": "AI-generated illustration generated 2026-12-11; converted and validated locally as 320x213 WebP, 0 bytes pending final file-size confirmation, SHA-256 unavailable in repository record; generation ID c8001ecf-ae17-4fec-81ab-06011ab3293f. Depicts smoky mashed eggplant with tofu. Not an actual cooked-batch photograph. Awaiting binary upload."
+  "imagePendingReason": "AI-generated illustration generated 2026-12-11; converted and validated locally as 320x213 WebP, 19904 bytes, SHA-256 791d6e4b6dc018f86160ade70ea6d084d74745e43e433c12a1fe87744c3d892e; generation ID c8001ecf-ae17-4fec-81ab-06011ab3293f. Depicts smoky mashed eggplant with tofu. Not an actual cooked-batch photograph. Awaiting binary upload."
 }
