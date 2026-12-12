@@ -3886,6 +3886,21 @@
       ]
     },
     {
+      "id": "150",
+      "name": "Little Millet Lemon Rice",
+      "inspirationReferences": [
+        {
+          "site": "Indian Veggie Delight",
+          "title": "Little Millet Lemon Rice (Samai Lemon Rice)",
+          "url": "https://www.indianveggiedelight.com/little-millet-lemon-rice/",
+          "note": "Reviewed the individual South Indian samai lemon-rice page for cooking little millet separately, then finishing it with mustard, cumin, urad dal, curry leaves, turmeric and lemon. The Kitchen version is independently measured, omits peanuts, and adds tofu and roasted chana for protein and crunch.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "153",
       "name": "Millet Curd Rice",
       "inspirationReferences": [
@@ -6694,5 +6709,5 @@
       "inspirationStatus": "researched-exact-page"
     }
   ],
-  "updatedOn": "2026-12-11"
+  "updatedOn": "2026-12-12"
 }
