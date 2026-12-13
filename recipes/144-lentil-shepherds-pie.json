@@ -34,9 +34,17 @@
   ],
   "note": "A hearty plant-based version of the British classic; replacing part of the potato with cauliflower reduces the carbohydrate load.",
   "methodLabel": "Stovetop and oven method",
-  "inspirationReferences": [],
+  "inspirationReferences": [
+    {
+      "site": "BBC Food",
+      "title": "Lentil shepherd's pie",
+      "url": "https://www.bbc.co.uk/food/recipes/lentilshepherdspiewi_93532",
+      "note": "Reviewed the exact vegetarian lentil shepherd's pie for its lentil-and-vegetable filling, herb seasoning and mashed potato topping. The Kitchen version uses its own brown/green lentil, mushroom, pea and cauliflower-soy mash formula; quantities and method are independently written.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    }
+  ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "inspirationStatus": "pending",
-  "inspirationPendingReason": "The existing source is a general shepherd's pie background page, not an individual vegetarian lentil shepherd's pie recipe."
+  "inspirationStatus": "researched-exact-page"
 }
