@@ -30,27 +30,31 @@
       "site": "Dassana's Veg Recipes",
       "title": "Aloo Rasedar Recipe",
       "url": "https://www.vegrecipesofindia.com/aloo-rasedar-recipe/",
-      "note": "North Indian potato-in-gravy technique; our kala-chana-forward balance is an original variation.",
+      "note": "Consulted for the North Indian rasedar gravy structure: potato simmered in a lightly spiced, tomato-based sauce. This version makes kala chana the main ingredient and uses chickpea mashing for body.",
       "referenceType": "culinary-inspiration",
-      "linkCheck": "loaded-ok"
+      "linkCheck": "listed-in-recipe-research-index"
     },
     {
       "site": "Dassana's Veg Recipes",
       "title": "Aloo Chana Chaat",
       "url": "https://www.vegrecipesofindia.com/aloo-chana-chaat-recipe/",
-      "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+      "note": "Consulted for the potato-and-chickpea pairing and balance of earthy chickpeas with fresh coriander and tangy seasoning; this recipe is a warm gravy rather than a chaat.",
       "referenceType": "culinary-inspiration",
-      "linkCheck": "loaded-ok"
+      "linkCheck": "listed-in-recipe-research-index"
     },
     {
       "site": "Hebbars Kitchen",
-      "title": "aloo chana chat recipe | aloo chole chaat | aloo chanay ki chaat",
+      "title": "Aloo Chana Chaat Recipe | Aloo Chole Chaat | Aloo Chanay Ki Chaat",
       "url": "https://hebbarskitchen.com/aloo-chana-chat-recipe-aloo-chole-chaat/",
-      "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+      "note": "Reviewed as a related potato-and-chickpea preparation for ingredient pairing and seasoning contrast; the rasedar gravy and simmering method here remain distinct.",
       "referenceType": "culinary-inspiration",
-      "linkCheck": "loaded-ok"
+      "linkCheck": "listed-in-recipe-research-index"
     }
   ],
   "editorialStatus": "draft-requires-kitchen-testing",
-  "nutritionStatus": "estimate"
+  "nutritionStatus": "estimate",
+  "image": null,
+  "imagePath": null,
+  "imageStatus": "approved-ai-image-awaiting-binary-upload",
+  "imagePendingReason": "AI-generated illustrative image generated 2026-12-13; locally converted to WebP at 640x480, 110328 bytes, SHA-256 9742517ea1f2f09cc42d918bc6d72b6c99e553bf48d478075ea6c5bb99d7dbad; generation ID c77e2802-1347-41bf-9105-ae0f9541a620. Depicts kala chana and potato in tomato-ginger gravy. Not a photograph of an actual cooked batch. Awaiting verified binary upload."
 }
