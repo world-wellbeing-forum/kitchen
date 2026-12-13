@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-12",
+  "updatedOn": "2026-12-13",
   "policy": "Every prior external image reference is retained here for audit. Only unique exact images with complete creator, source and licence metadata remain active on the site. filePath null means the image has not been mirrored locally.",
   "summary": {
     "recipeCount": 304,
@@ -15,13 +15,13 @@
     "pendingRecipesAfterCleanup": 148,
     "generatedThisRun": 1,
     "sourcedAndIndividuallyVerifiedThisRun": 0,
-    "validatedThisRun": 2,
+    "validatedThisRun": 1,
     "localFilesAddedThisRun": 0,
-    "note": "Run 12: generated Baingan Tofu Bharta illustration (recipe 007), converted it to WebP, and re-encoded the existing Banarasi Kaddu candidate (recipe 006) to 320x240 WebP. Validated both conversions locally. Reconciled recorded dimensions/checksum for recipe 006. No binary upload was made; all candidates remain inactive pending binary transfer.",
-    "lastRunDate": "2026-12-12",
+    "note": "Run 13: generated and locally validated the Aloo Chana Rasedar illustration (recipe 008), converted to 640x480 WebP. Its recipe JSON and provenance are recorded; binary remains pending upload. Previously approved candidates 003–007 remain inactive until binary integrity and GitHub transfer are verified.",
+    "lastRunDate": "2026-12-13",
     "exactLocalFilesAddedThisRun": 0,
     "similarLocalFilesAddedThisRun": 0,
-    "acceptedGeneratedAwaitingUpload": 5,
+    "acceptedGeneratedAwaitingUpload": 6,
     "heldOrRejectedGeneratedCandidates": 7,
     "uploadedGeneratedThisRun": 0
   },
@@ -3487,6 +3487,25 @@
       "localBytes": 19904,
       "localFileSha256": "791d6e4b6dc018f86160ade70ea6d084d74745e43e433c12a1fe87744c3d892e",
       "note": "AI-generated illustrative image of smoky mashed eggplant with visible tofu, tomato, onion, chilli and cilantro; original generation 2026-12-11. Awaiting verified binary upload."
+    },
+    {
+      "recipeId": 8,
+      "filePath": "assets/images/recipes/008.webp",
+      "sourceType": "ai-generated",
+      "creator": null,
+      "sourceUrl": null,
+      "licenseName": "AI-generated illustration (not a third-party licensed photograph)",
+      "licenseUrl": null,
+      "match": "exact",
+      "status": "approved-awaiting-binary-upload",
+      "activeOnSite": false,
+      "generatedOn": "2026-12-13",
+      "generationId": "c77e2802-1347-41bf-9105-ae0f9541a620",
+      "width": 640,
+      "height": 480,
+      "bytes": 110328,
+      "sha256": "9742517ea1f2f09cc42d918bc6d72b6c99e553bf48d478075ea6c5bb99d7dbad",
+      "note": "Illustrative Aloo Chana Rasedar image with kala chana and potato in tomato-ginger gravy; not a photograph of an actual cooked batch."
     }
   ]
 }
