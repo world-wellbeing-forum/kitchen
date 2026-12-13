@@ -31,9 +31,17 @@
     "Finish with coriander and salt."
   ],
   "note": "Pumpkin adds natural sweetness that balances the earthy beans.",
-  "inspirationReferences": [],
+  "inspirationReferences": [
+    {
+      "site": "The Steaming Pot",
+      "title": "Kaddu Rajma: Pumpkin with Red Kidney Beans",
+      "url": "https://www.steamingpot.com/kaddu-rajma-pumpkin-kidney-beans/",
+      "note": "Reviewed the exact pumpkin-and-rajma preparation: pumpkin is cooked with panch phoron, whole spices, garlic and dried chilli, then finished with tamarind and cooked kidney beans. This supports the dish pairing and sweet-sour-spiced profile; the Kitchen recipe uses its own tomato-onion masala, measured oil and ingredient quantities.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    }
+  ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "inspirationStatus": "pending",
-  "inspirationPendingReason": "The existing source is a general rajma background page, not an individual recipe page for red kidney bean and pumpkin curry."
+  "inspirationStatus": "researched-exact-page"
 }
