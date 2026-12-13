@@ -3793,6 +3793,21 @@
       ]
     },
     {
+      "id": "142",
+      "name": "Red Kidney Bean Pumpkin Curry",
+      "inspirationReferences": [
+        {
+          "site": "The Steaming Pot",
+          "title": "Kaddu Rajma: Pumpkin with Red Kidney Beans",
+          "url": "https://www.steamingpot.com/kaddu-rajma-pumpkin-kidney-beans/",
+          "note": "Reviewed the exact pumpkin-and-rajma preparation: pumpkin is cooked with panch phoron, whole spices, garlic and dried chilli, then finished with tamarind and cooked kidney beans. This supports the dish pairing and sweet-sour-spiced profile; the Kitchen recipe uses its own tomato-onion masala, measured oil and ingredient quantities.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "143",
       "name": "Chana Dal Spinach",
       "inspirationReferences": [
@@ -6709,5 +6724,5 @@
       "inspirationStatus": "researched-exact-page"
     }
   ],
-  "updatedOn": "2026-12-12"
+  "updatedOn": "2026-12-13"
 }
