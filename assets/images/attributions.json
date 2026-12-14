@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-13",
+  "updatedOn": "2026-12-14",
   "policy": "Every prior external image reference is retained here for audit. Only unique exact images with complete creator, source and licence metadata remain active on the site. filePath null means the image has not been mirrored locally.",
   "summary": {
     "recipeCount": 304,
@@ -17,11 +17,11 @@
     "sourcedAndIndividuallyVerifiedThisRun": 0,
     "validatedThisRun": 1,
     "localFilesAddedThisRun": 0,
-    "note": "Run 13: generated and locally validated the Aloo Chana Rasedar illustration (recipe 008), converted to 640x480 WebP. Its recipe JSON and provenance are recorded; binary remains pending upload. Previously approved candidates 003–007 remain inactive until binary integrity and GitHub transfer are verified.",
-    "lastRunDate": "2026-12-13",
+    "note": "Run 14: generated the Bharwa Parwal Tofu illustration (recipe 009), converted and validated locally as WebP. Re-encoded prior approved candidates 006–008 for consistent 960px maximum dimension and recorded their new checksums. All candidates remain inactive pending GitHub binary upload.",
+    "lastRunDate": "2026-12-14",
     "exactLocalFilesAddedThisRun": 0,
     "similarLocalFilesAddedThisRun": 0,
-    "acceptedGeneratedAwaitingUpload": 6,
+    "acceptedGeneratedAwaitingUpload": 7,
     "heldOrRejectedGeneratedCandidates": 7,
     "uploadedGeneratedThisRun": 0
   },
@@ -3471,41 +3471,140 @@
     {
       "recipeId": 7,
       "filePath": null,
-      "imageUrl": null,
       "creator": null,
       "sourceUrl": null,
       "licenseName": "AI-generated illustration (not a third-party licensed photograph)",
       "licenseUrl": null,
-      "sourceTitle": "Baingan Tofu Bharta — AI-generated illustration",
+      "sourceTitle": null,
       "match": "exact",
-      "status": "approved-awaiting-binary-upload",
+      "status": "approved-ai-image-awaiting-binary-upload",
       "activeOnSite": false,
       "sourceType": "ai-generated",
       "generatedOn": "2026-12-11",
       "generationId": "c8001ecf-ae17-4fec-81ab-06011ab3293f",
-      "localDimensions": "320x213",
-      "localBytes": 19904,
-      "localFileSha256": "791d6e4b6dc018f86160ade70ea6d084d74745e43e433c12a1fe87744c3d892e",
-      "note": "AI-generated illustrative image of smoky mashed eggplant with visible tofu, tomato, onion, chilli and cilantro; original generation 2026-12-11. Awaiting verified binary upload."
+      "localCandidate": {
+        "fileName": "007.webp",
+        "sha256": "acfe91066f079bc62b802f90bc2284e93cda5519fde3207677e1145dd3a138c0",
+        "bytes": 173962,
+        "width": 960,
+        "height": 640
+      },
+      "note": "Baingan Tofu Bharta with smoky mashed eggplant and visible tofu; AI-generated illustration, not an actual cooked-batch photograph."
     },
     {
       "recipeId": 8,
-      "filePath": "assets/images/recipes/008.webp",
-      "sourceType": "ai-generated",
+      "filePath": null,
       "creator": null,
       "sourceUrl": null,
       "licenseName": "AI-generated illustration (not a third-party licensed photograph)",
       "licenseUrl": null,
+      "sourceTitle": null,
       "match": "exact",
-      "status": "approved-awaiting-binary-upload",
+      "status": "approved-ai-image-awaiting-binary-upload",
       "activeOnSite": false,
+      "sourceType": "ai-generated",
       "generatedOn": "2026-12-13",
       "generationId": "c77e2802-1347-41bf-9105-ae0f9541a620",
-      "width": 640,
-      "height": 480,
-      "bytes": 110328,
-      "sha256": "9742517ea1f2f09cc42d918bc6d72b6c99e553bf48d478075ea6c5bb99d7dbad",
-      "note": "Illustrative Aloo Chana Rasedar image with kala chana and potato in tomato-ginger gravy; not a photograph of an actual cooked batch."
+      "localCandidate": {
+        "fileName": "008.webp",
+        "sha256": "0321853e01434aa796772b4a5b95cf39279caf038aa0baaf69452299cfe8632d",
+        "bytes": 218062,
+        "width": 960,
+        "height": 720
+      },
+      "note": "Aloo Chana Rasedar with kala chana and potato in tomato-ginger gravy; AI-generated illustration, not an actual cooked-batch photograph."
+    },
+    {
+      "recipeId": 4,
+      "filePath": null,
+      "creator": null,
+      "sourceUrl": null,
+      "licenseName": "AI-generated illustration (not a third-party licensed photograph)",
+      "licenseUrl": null,
+      "sourceTitle": null,
+      "match": "exact",
+      "status": "approved-ai-image-awaiting-binary-upload",
+      "activeOnSite": false,
+      "sourceType": "ai-generated",
+      "generatedOn": "2026-12-07",
+      "generationId": "cf7f00c7-c429-49f3-81db-09a7286a2ad3",
+      "localCandidate": {
+        "fileName": "004.webp",
+        "sha256": "8241e2eea5a1956f830344952648bb718f7e34b99a12202795f18500fab91850",
+        "bytes": 25292,
+        "width": 320,
+        "height": 240
+      },
+      "note": "Gobhi Matar with cauliflower, peas and visible tofu; AI-generated illustration, not an actual cooked-batch photograph."
+    },
+    {
+      "recipeId": 5,
+      "filePath": null,
+      "creator": null,
+      "sourceUrl": null,
+      "licenseName": "AI-generated illustration (not a third-party licensed photograph)",
+      "licenseUrl": null,
+      "sourceTitle": null,
+      "match": "exact",
+      "status": "approved-ai-image-awaiting-binary-upload",
+      "activeOnSite": false,
+      "sourceType": "ai-generated",
+      "generatedOn": "2026-12-07",
+      "generationId": "cb609f69-eef3-421f-8d7d-dbea24b163b3",
+      "localCandidate": {
+        "fileName": "005.webp",
+        "sha256": "857e50fd1f3b50b7a16dd29460394c53b142943d11e85a2bc75eb389b2b6b85e",
+        "bytes": 23438,
+        "width": 320,
+        "height": 213
+      },
+      "note": "Kathal Soy Masala with fibrous raw jackfruit and soy chunks; AI-generated illustration, not an actual cooked-batch photograph."
+    },
+    {
+      "recipeId": 6,
+      "filePath": null,
+      "creator": null,
+      "sourceUrl": null,
+      "licenseName": "AI-generated illustration (not a third-party licensed photograph)",
+      "licenseUrl": null,
+      "sourceTitle": null,
+      "match": "exact",
+      "status": "approved-ai-image-awaiting-binary-upload",
+      "activeOnSite": false,
+      "sourceType": "ai-generated",
+      "generatedOn": "2026-12-10",
+      "generationId": "79bf2209-6eee-4a01-804f-4af2fbb4e921",
+      "localCandidate": {
+        "fileName": "006.webp",
+        "sha256": "b75d470c067413c365a183158b38a0f72365a58dd6507f9ee7a077742030a83f",
+        "bytes": 157960,
+        "width": 960,
+        "height": 720
+      },
+      "note": "Banarasi Kaddu with pumpkin chunks, chana dal and soy granules; AI-generated illustration, not an actual cooked-batch photograph."
+    },
+    {
+      "recipeId": 9,
+      "filePath": null,
+      "creator": null,
+      "sourceUrl": null,
+      "licenseName": "AI-generated illustration (not a third-party licensed photograph)",
+      "licenseUrl": null,
+      "sourceTitle": null,
+      "match": "exact",
+      "status": "approved-ai-image-awaiting-binary-upload",
+      "activeOnSite": false,
+      "sourceType": "ai-generated",
+      "generatedOn": "2026-12-14",
+      "generationId": "e4f6d37b-b879-4444-88cc-57fa0d3c32c0",
+      "localCandidate": {
+        "fileName": "009.webp",
+        "sha256": "0fd415124d494c9c9a5f13a551e5c6dddcf03b4d0fbfd837534c0e5234394d69",
+        "bytes": 196478,
+        "width": 960,
+        "height": 720
+      },
+      "note": "Bharwa Parwal Tofu with pointed gourds slit and filled with tofu-spice crumble, cooked in tomato masala; AI-generated illustration, not an actual cooked-batch photograph."
     }
   ]
 }
