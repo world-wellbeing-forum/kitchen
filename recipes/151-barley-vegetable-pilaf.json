@@ -32,10 +32,18 @@
     "Fluff and finish with pepper, lemon juice and parsley."
   ],
   "note": "Barley is high in beta-glucan, a soluble fibre associated with lower LDL cholesterol.",
-  "inspirationReferences": [],
+  "inspirationReferences": [
+    {
+      "site": "Blue Flame Kitchen",
+      "title": "Barley Vegetable Pilaf",
+      "url": "https://www.atcoblueflamekitchen.com/recipes/barley-vegetable-pilaf",
+      "note": "Reviewed the exact barley-vegetable pilaf page for the staged simmer of pearl barley, addition of vegetables near the end and lemon finish. The Kitchen version uses vegetable stock, olive oil and its own herb balance; source quantities and chicken broth are not used.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    }
+  ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
   "rebalanced": true,
-  "inspirationStatus": "pending",
-  "inspirationPendingReason": "The existing source is a general pilaf background page, not an individual barley vegetable pilaf recipe."
+  "inspirationStatus": "researched-exact-page"
 }
