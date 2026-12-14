@@ -75,5 +75,5 @@
   "image": null,
   "imageStatus": "approved-ai-image-awaiting-binary-upload",
   "imagePath": null,
-  "imagePendingReason": "AI-generated illustration generated 2026-12-10; converted and validated locally as 320x240 WebP, 19006 bytes, SHA-256 8fc018dd1d4aafc4eaff92c468b18e25cafaa9b8cbd47e8e02ff58a47acca0f0; generation ID 79bf2209-6eee-4a01-804f-4af2fbb4e921. Depicts pumpkin chunks, chana dal and soy granules. Not an actual cooked-batch photograph. Awaiting binary upload."
+  "imagePendingReason": "AI-generated illustrative image generated 2026-12-10; current local candidate 960x720 WebP, 157960 bytes, SHA-256 b75d470c067413c365a183158b38a0f72365a58dd6507f9ee7a077742030a83f; generation ID 79bf2209-6eee-4a01-804f-4af2fbb4e921. Banarasi Kaddu with pumpkin chunks, chana dal and soy granules; AI-generated illustration, not an actual cooked-batch photograph. Awaiting verified GitHub binary upload."
 }
