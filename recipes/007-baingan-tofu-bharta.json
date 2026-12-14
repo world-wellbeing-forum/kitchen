@@ -48,5 +48,5 @@
   "image": null,
   "imagePath": null,
   "imageStatus": "approved-ai-image-awaiting-binary-upload",
-  "imagePendingReason": "AI-generated illustration generated 2026-12-11; converted and validated locally as 320x213 WebP, 19904 bytes, SHA-256 791d6e4b6dc018f86160ade70ea6d084d74745e43e433c12a1fe87744c3d892e; generation ID c8001ecf-ae17-4fec-81ab-06011ab3293f. Depicts smoky mashed eggplant with tofu. Not an actual cooked-batch photograph. Awaiting binary upload."
+  "imagePendingReason": "AI-generated illustrative image generated 2026-12-11; current local candidate 960x640 WebP, 173962 bytes, SHA-256 acfe91066f079bc62b802f90bc2284e93cda5519fde3207677e1145dd3a138c0; generation ID c8001ecf-ae17-4fec-81ab-06011ab3293f. Baingan Tofu Bharta with smoky mashed eggplant and visible tofu; AI-generated illustration, not an actual cooked-batch photograph. Awaiting verified GitHub binary upload."
 }
