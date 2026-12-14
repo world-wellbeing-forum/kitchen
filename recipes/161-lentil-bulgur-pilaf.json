@@ -31,9 +31,17 @@
     "Rest 5 minutes. Top with the golden onion and a squeeze of lemon."
   ],
   "note": "A simple Middle Eastern combination; lentils and grain together give a complete protein.",
-  "inspirationReferences": [],
+  "inspirationReferences": [
+    {
+      "site": "Lentils.org",
+      "title": "Lentil & Bulgur Pilaf with Yogurt & Fried Onions",
+      "url": "https://www.lentils.org/recipe/lentil-bulgur-pilaf-with-yogurt-fried-onions/",
+      "note": "Reviewed the individual lentil-bulgur pilaf page for coordinating lentil doneness with bulgur, simmering to absorb stock and finishing with lemon and herbs. The Kitchen version's vegetable additions, oil quantity and seasoning are independently developed.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    }
+  ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "inspirationStatus": "pending",
-  "inspirationPendingReason": "The existing source is a general mujaddara background page, not an individual lentil-bulgur pilaf recipe."
+  "inspirationStatus": "researched-exact-page"
 }
