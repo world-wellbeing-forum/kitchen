@@ -56,5 +56,5 @@
   "image": null,
   "imagePath": null,
   "imageStatus": "approved-ai-image-awaiting-binary-upload",
-  "imagePendingReason": "AI-generated illustrative image generated 2026-12-13; locally converted to WebP at 640x480, 110328 bytes, SHA-256 9742517ea1f2f09cc42d918bc6d72b6c99e553bf48d478075ea6c5bb99d7dbad; generation ID c77e2802-1347-41bf-9105-ae0f9541a620. Depicts kala chana and potato in tomato-ginger gravy. Not a photograph of an actual cooked batch. Awaiting verified binary upload."
+  "imagePendingReason": "AI-generated illustrative image generated 2026-12-13; current local candidate 960x720 WebP, 218062 bytes, SHA-256 0321853e01434aa796772b4a5b95cf39279caf038aa0baaf69452299cfe8632d; generation ID c77e2802-1347-41bf-9105-ae0f9541a620. Aloo Chana Rasedar with kala chana and potato in tomato-ginger gravy; AI-generated illustration, not an actual cooked-batch photograph. Awaiting verified GitHub binary upload."
 }
