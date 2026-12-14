@@ -57,8 +57,20 @@
       "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
       "referenceType": "culinary-inspiration",
       "linkCheck": "loaded-ok"
+    },
+    {
+      "site": "Archana's Kitchen",
+      "title": "Bharwa Parwal Sabzi Recipe -Stuffed Pointed Gourd Dry Vegetable",
+      "url": "https://www.archanaskitchen.com/recipe/bharwa-parwal-sabzi-stuffed-pointed-gourd-dry-vegetable",
+      "note": "Reviewed the individual stuffed-parwal page for keeping the pointed gourd intact, making a dry spiced filling, stuffing through a lengthwise slit and gently covered pan-cooking. This Kitchen version uses tofu instead of besan-peanut stuffing.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
     }
   ],
   "editorialStatus": "draft-requires-kitchen-testing",
-  "nutritionStatus": "estimate"
+  "nutritionStatus": "estimate",
+  "image": null,
+  "imagePath": null,
+  "imageStatus": "approved-ai-image-awaiting-binary-upload",
+  "imagePendingReason": "AI-generated illustrative image generated 2026-12-14; current local candidate 960x720 WebP, 196478 bytes, SHA-256 0fd415124d494c9c9a5f13a551e5c6dddcf03b4d0fbfd837534c0e5234394d69; generation ID e4f6d37b-b879-4444-88cc-57fa0d3c32c0. Bharwa Parwal Tofu with pointed gourds slit and filled with tofu-spice crumble, cooked in tomato masala; AI-generated illustration, not an actual cooked-batch photograph. Awaiting verified GitHub binary upload."
 }
