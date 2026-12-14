@@ -3886,6 +3886,36 @@
       ]
     },
     {
+      "id": "146",
+      "name": "Vegetable Quinoa Pulao",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Veg Pulao Recipe | Vegetable Pulao (Pulav)",
+          "url": "https://www.vegrecipesofindia.com/vegetable-pulao-recipe-veg-pulao/",
+          "note": "Reviewed the individual vegetable pulao page for whole-spice tempering, sautéed aromatics, vegetable balance and the separate-grain stovetop method. The quinoa substitution, quantities and protein-forward adaptation in this recipe are original.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "147",
+      "name": "Foxtail Millet Khichdi",
+      "inspirationReferences": [
+        {
+          "site": "Archana's Kitchen",
+          "title": "Foxtail Millet Khichdi Recipe with Batata Aloo Nu Shaak",
+          "url": "https://www.archanaskitchen.com/recipe/foxtail-millet-khichdi-recipe-with-batata-aloo-nu-shaak",
+          "note": "Reviewed the Gujarati-style millet-and-moong khichdi, ginger, turmeric, cinnamon and cumin-pepper tempering, plus its stovetop saucepan alternative. The Kitchen version's vegetable mix, oil measurement and proportions are independently developed.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "148",
       "name": "Brown Rice Peas Pulao",
       "inspirationReferences": [
@@ -3924,6 +3954,21 @@
           "title": "Little Millet Lemon Rice (Samai Lemon Rice)",
           "url": "https://www.indianveggiedelight.com/little-millet-lemon-rice/",
           "note": "Reviewed the individual South Indian samai lemon-rice page for cooking little millet separately, then finishing it with mustard, cumin, urad dal, curry leaves, turmeric and lemon. The Kitchen version is independently measured, omits peanuts, and adds tofu and roasted chana for protein and crunch.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "151",
+      "name": "Barley Vegetable Pilaf",
+      "inspirationReferences": [
+        {
+          "site": "Blue Flame Kitchen",
+          "title": "Barley Vegetable Pilaf",
+          "url": "https://www.atcoblueflamekitchen.com/recipes/barley-vegetable-pilaf",
+          "note": "Reviewed the exact barley-vegetable pilaf page for the staged simmer of pearl barley, addition of vegetables near the end and lemon finish. The Kitchen version uses vegetable stock, olive oil and its own herb balance; source quantities and chicken broth are not used.",
           "referenceType": "culinary-inspiration",
           "linkCheck": "opened-and-reviewed"
         }
@@ -4027,6 +4072,21 @@
       ]
     },
     {
+      "id": "158",
+      "name": "Jowar Vegetable Upma",
+      "inspirationReferences": [
+        {
+          "site": "Archana's Kitchen",
+          "title": "Vegetable Jowar Upma Recipe",
+          "url": "https://www.archanaskitchen.com/recipe/gluten-free-jowar-upma-recipe",
+          "note": "Reviewed the individual sorghum-pearl vegetable upma for soaking and cooking jowar, seasonal vegetables, ginger-garlic and lemon finish. The Kitchen version uses jowar rava, mustard-urad tempering and tofu; its formula is original.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "159",
       "name": "Buckwheat Khichdi",
       "inspirationReferences": [
@@ -4061,6 +4121,21 @@
           "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation."
         }
       ]
+    },
+    {
+      "id": "161",
+      "name": "Lentil Bulgur Pilaf",
+      "inspirationReferences": [
+        {
+          "site": "Lentils.org",
+          "title": "Lentil & Bulgur Pilaf with Yogurt & Fried Onions",
+          "url": "https://www.lentils.org/recipe/lentil-bulgur-pilaf-with-yogurt-fried-onions/",
+          "note": "Reviewed the individual lentil-bulgur pilaf page for coordinating lentil doneness with bulgur, simmering to absorb stock and finishing with lemon and herbs. The Kitchen version's vegetable additions, oil quantity and seasoning are independently developed.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
     },
     {
       "id": "162",
@@ -6739,5 +6814,5 @@
       "inspirationStatus": "researched-exact-page"
     }
   ],
-  "updatedOn": "2026-12-13"
+  "updatedOn": "2026-12-14"
 }
