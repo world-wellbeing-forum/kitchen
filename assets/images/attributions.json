@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-14",
+  "updatedOn": "2026-12-15",
   "policy": "Every prior external image reference is retained here for audit. Only unique exact images with complete creator, source and licence metadata remain active on the site. filePath null means the image has not been mirrored locally.",
   "summary": {
     "recipeCount": 304,
@@ -17,11 +17,11 @@
     "sourcedAndIndividuallyVerifiedThisRun": 0,
     "validatedThisRun": 1,
     "localFilesAddedThisRun": 0,
-    "note": "Run 14: generated the Bharwa Parwal Tofu illustration (recipe 009), converted and validated locally as WebP. Re-encoded prior approved candidates 006–008 for consistent 960px maximum dimension and recorded their new checksums. All candidates remain inactive pending GitHub binary upload.",
-    "lastRunDate": "2026-12-14",
+    "note": "Run 11: generated and locally validated a dish-specific Bharwa Karela AI illustration. Candidate awaits binary upload; existing recipe image references were not activated or displaced.",
+    "lastRunDate": "2026-12-15",
     "exactLocalFilesAddedThisRun": 0,
     "similarLocalFilesAddedThisRun": 0,
-    "acceptedGeneratedAwaitingUpload": 7,
+    "acceptedGeneratedAwaitingUpload": 8,
     "heldOrRejectedGeneratedCandidates": 7,
     "uploadedGeneratedThisRun": 0
   },
@@ -131,7 +131,7 @@
       "sourceTitle": "Stuffed Bitter Gourd",
       "match": "similar",
       "duplicateSourceRecipeIds": [],
-      "status": "similar-dish-not-exact",
+      "status": "superseded-similar-image-replaced-by-ai-candidate",
       "activeOnSite": false
     },
     {
@@ -3605,6 +3605,31 @@
         "height": 720
       },
       "note": "Bharwa Parwal Tofu with pointed gourds slit and filled with tofu-spice crumble, cooked in tomato masala; AI-generated illustration, not an actual cooked-batch photograph."
+    },
+    {
+      "recipeId": 11,
+      "filePath": null,
+      "imageUrl": null,
+      "creator": null,
+      "sourceUrl": null,
+      "licenseName": "AI-generated illustration (not a third-party licensed photograph)",
+      "licenseUrl": null,
+      "sourceTitle": null,
+      "match": "exact",
+      "duplicateSourceRecipeIds": [],
+      "status": "approved-ai-image-awaiting-binary-upload",
+      "activeOnSite": false,
+      "sourceType": "ai-generated",
+      "generatedOn": "2026-12-15",
+      "generationId": "49558ce5-7bb2-47c5-b824-c37a7648b6fc",
+      "localCandidate": {
+        "fileName": "011.webp",
+        "sha256": "5e67b3cad2fc5c8a150383751c7a7a34a324e763db2a20834753d0d917a4ef2d",
+        "bytes": 13454,
+        "width": 320,
+        "height": 213
+      },
+      "note": "Bharwa Karela stuffed with soy granules and chana dal, gently pan-cooked; AI-generated illustration, not a photograph of an actual cooked batch. WebP decoded and checksum recorded locally; GitHub binary upload pending."
     }
   ]
 }
