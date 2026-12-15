@@ -153,6 +153,26 @@
     "sourceType": "commons",
     "url": "/assets/images/recipes/010.webp"
   },
+  "11": {
+    "creator": null,
+    "license": "AI-generated illustration (not a third-party licensed photograph)",
+    "licenseUrl": null,
+    "localFile": false,
+    "match": "exact",
+    "page": null,
+    "sourceType": "ai-generated",
+    "url": null,
+    "generatedOn": "2026-12-15",
+    "generationId": "49558ce5-7bb2-47c5-b824-c37a7648b6fc",
+    "localCandidate": {
+      "fileName": "011.webp",
+      "sha256": "5e67b3cad2fc5c8a150383751c7a7a34a324e763db2a20834753d0d917a4ef2d",
+      "bytes": 13454,
+      "width": 320,
+      "height": 213
+    },
+    "note": "Bharwa Karela stuffed with soy granules and chana dal; AI-generated illustration, not an actual cooked-batch photograph. Candidate locally validated; GitHub binary upload pending."
+  },
   "13": {
     "creator": "Gaurav Dhwaj Khadka",
     "license": "CC BY-SA 4.0",
