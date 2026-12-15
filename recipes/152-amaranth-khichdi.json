@@ -33,10 +33,18 @@
     "Finish with lemon juice."
   ],
   "note": "Amaranth is a gluten-free pseudo-grain with more protein than most cereals.",
-  "inspirationReferences": [],
+  "inspirationReferences": [
+    {
+      "site": "Cookpad",
+      "title": "Rajgira Khichdi",
+      "url": "https://cookpad.com/eng/recipes/10737705",
+      "note": "Direct home-cook reference for whole rajgira khichdi and its cumin, chilli, curry-leaf and citrus finish; this Kitchen version is independently developed with moong dal and vegetables and omits the source's potato, peanut and ghee.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    }
+  ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
   "rebalanced": true,
-  "inspirationStatus": "pending",
-  "inspirationPendingReason": "The existing individual pages describe amaranth paratha and poori, not amaranth khichdi; they do not substantiate this dish's preparation."
+  "inspirationStatus": "researched-exact-page"
 }
