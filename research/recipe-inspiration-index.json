@@ -3992,6 +3992,21 @@
       "inspirationStatus": "researched-exact-page"
     },
     {
+      "id": "152",
+      "name": "Amaranth Khichdi",
+      "inspirationReferences": [
+        {
+          "site": "Cookpad",
+          "title": "Rajgira Khichdi",
+          "url": "https://cookpad.com/eng/recipes/10737705",
+          "note": "Direct home-cook reference for whole rajgira khichdi and its cumin, chilli, curry-leaf and citrus finish; this Kitchen version is independently developed with moong dal and vegetables and omits the source's potato, peanut and ghee.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "153",
       "name": "Millet Curd Rice",
       "inspirationReferences": [
