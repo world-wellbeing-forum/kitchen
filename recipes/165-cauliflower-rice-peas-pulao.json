@@ -31,9 +31,17 @@
     "Finish with lemon juice and coriander."
   ],
   "note": "A lower-carbohydrate pulao; the cauliflower is cooked briefly to keep it from turning soggy.",
-  "inspirationReferences": [],
+  "inspirationReferences": [
+    {
+      "site": "Cooking Curries",
+      "title": "Cauli Rice Peas Pulao",
+      "url": "https://www.cookingcurries.com/cauli-rice-peas-pulao/",
+      "note": "Reviewed the individual Indian cauliflower-rice pulao page for whole-spice tempering, onion and garlic aromatics, peas, a brief covered finish and lime with kasuri methi. The Kitchen version uses its own measured spice balance and includes a small quinoa-or-brown-rice portion; quantities and method wording remain original.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    }
+  ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "inspirationStatus": "pending",
-  "inspirationPendingReason": "The existing source is a cauliflower background page, not an individual cauliflower-rice-and-peas pulao recipe."
+  "inspirationStatus": "researched-exact-page"
 }
