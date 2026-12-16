@@ -31,16 +31,9 @@
   ],
   "note": "A savoury, easily digested porridge that suits breakfast or a light dinner.",
   "methodLabel": "Microwave method (800–1000 W)",
-  "inspirationReferences": [
-    {
-      "site": "cookpad.com",
-      "title": "Sprouted Ragi/Finger Millet Flour And Moong Dosas Recipe by ZMA - Cookpad",
-      "url": "https://cookpad.com/eng/recipes/24077386",
-      "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
-      "referenceType": "culinary-inspiration",
-      "linkCheck": "loaded-ok"
-    }
-  ],
+  "inspirationReferences": [],
   "editorialStatus": "draft-requires-kitchen-testing",
-  "nutritionStatus": "estimate"
+  "nutritionStatus": "estimate",
+  "inspirationStatus": "pending",
+  "inspirationPendingReason": "The existing Cookpad reference is for sprouted-ragi-and-moong dosas, not millet-moong porridge. It does not substantiate this recipe; an individual millet-moong porridge page remains to be researched."
 }
