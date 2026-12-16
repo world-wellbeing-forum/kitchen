@@ -53,7 +53,7 @@
   ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "imageStatus": "pending-ai-generated-awaiting-upload",
+  "imageStatus": "ai-generated-local-validated",
   "imageCandidate": {
     "fileName": "011.webp",
     "sourceType": "ai-generated",
@@ -62,6 +62,8 @@
     "sha256": "5e67b3cad2fc5c8a150383751c7a7a34a324e763db2a20834753d0d917a4ef2d",
     "width": 320,
     "height": 213,
-    "bytes": 13454
-  }
+    "bytes": 13454,
+    "uploadedOn": "2026-12-16"
+  },
+  "image": "/assets/images/recipes/011.webp"
 }

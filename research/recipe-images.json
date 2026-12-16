@@ -157,11 +157,11 @@
     "creator": null,
     "license": "AI-generated illustration (not a third-party licensed photograph)",
     "licenseUrl": null,
-    "localFile": false,
+    "localFile": true,
     "match": "exact",
     "page": null,
     "sourceType": "ai-generated",
-    "url": null,
+    "url": "/assets/images/recipes/011.webp",
     "generatedOn": "2026-12-15",
     "generationId": "49558ce5-7bb2-47c5-b824-c37a7648b6fc",
     "localCandidate": {
@@ -171,7 +171,28 @@
       "width": 320,
       "height": 213
     },
-    "note": "Bharwa Karela stuffed with soy granules and chana dal; AI-generated illustration, not an actual cooked-batch photograph. Candidate locally validated; GitHub binary upload pending."
+    "note": "Bharwa Karela stuffed with soy granules and chana dal; AI-generated illustration, not an actual cooked-batch photograph. Candidate locally validated; GitHub binary upload pending.",
+    "status": "ai-generated-local-validated"
+  },
+  "12": {
+    "creator": null,
+    "license": "AI-generated illustration (not a third-party licensed photograph)",
+    "licenseUrl": null,
+    "localFile": false,
+    "match": "exact",
+    "page": null,
+    "sourceType": "ai-generated",
+    "url": null,
+    "generatedOn": "2026-12-16",
+    "generationId": "d8961bf7-27b4-4df0-8dc6-ab4059357d73",
+    "localCandidate": {
+      "fileName": "012.webp",
+      "sha256": "527eb24c545653580c3492a4f7b7777ba63c153f6a79d537d8c4dfa516d9cc35",
+      "bytes": 173334,
+      "width": 960,
+      "height": 720
+    },
+    "note": "Aloo Parwal Tofu with pointed gourd, potato and visible tofu in tomato-ginger masala; AI-generated illustration, not an actual cooked-batch photograph. Locally validated; binary upload pending."
   },
   "13": {
     "creator": "Gaurav Dhwaj Khadka",

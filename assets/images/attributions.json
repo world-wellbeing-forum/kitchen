@@ -5,25 +5,25 @@
   "summary": {
     "recipeCount": 304,
     "originalImageReferences": 231,
-    "activeUniqueExactImages": 156,
+    "activeUniqueExactImages": 157,
     "uniqueExactImageSources": 163,
     "removedFromSite": 71,
     "similarReferencesRemoved": 54,
     "duplicateAssignmentsRemoved": 18,
     "metadataIncompleteRecords": 4,
     "recipesWithNoImageReferenceBeforeCleanup": 70,
-    "pendingRecipesAfterCleanup": 148,
-    "generatedThisRun": 4,
+    "pendingRecipesAfterCleanup": 147,
+    "generatedThisRun": 1,
     "sourcedAndIndividuallyVerifiedThisRun": 0,
-    "validatedThisRun": 1,
-    "localFilesAddedThisRun": 0,
-    "note": "Run 11: generated four image outputs while advancing recipe 011. One distinct Bharwa Karela illustration was converted to WebP, decoded and SHA-256 checked locally, then recorded as an approved candidate awaiting binary upload. Three additional outputs repeated the already-covered Aloo Chana Rasedar dish and were rejected; no binaries were uploaded or activated.",
-    "lastRunDate": "2026-12-15",
-    "exactLocalFilesAddedThisRun": 0,
+    "validatedThisRun": 2,
+    "localFilesAddedThisRun": 1,
+    "note": "Run 11 (16 Dec 2026): uploaded the previously approved Bharwa Karela WebP to assets/images/recipes/011.webp and activated it after local decode and SHA-256 verification. Generated and locally validated a distinct Aloo Parwal Tofu candidate (012.webp); its binary remains pending upload. No third-party images were sourced this run.",
+    "lastRunDate": "2026-12-16",
+    "exactLocalFilesAddedThisRun": 1,
     "similarLocalFilesAddedThisRun": 0,
     "acceptedGeneratedAwaitingUpload": 7,
     "heldOrRejectedGeneratedCandidates": 10,
-    "uploadedGeneratedThisRun": 0
+    "uploadedGeneratedThisRun": 1
   },
   "records": [
     {
@@ -3608,6 +3608,32 @@
     },
     {
       "recipeId": 11,
+      "filePath": "assets/images/recipes/011.webp",
+      "imageUrl": "/assets/images/recipes/011.webp",
+      "creator": null,
+      "sourceUrl": null,
+      "licenseName": "AI-generated illustration (not a third-party licensed photograph)",
+      "licenseUrl": null,
+      "sourceTitle": null,
+      "match": "exact",
+      "duplicateSourceRecipeIds": [],
+      "status": "ai-generated-local-validated",
+      "activeOnSite": true,
+      "sourceType": "ai-generated",
+      "generatedOn": "2026-12-15",
+      "generationId": "49558ce5-7bb2-47c5-b824-c37a7648b6fc",
+      "localCandidate": {
+        "fileName": "011.webp",
+        "sha256": "5e67b3cad2fc5c8a150383751c7a7a34a324e763db2a20834753d0d917a4ef2d",
+        "bytes": 13454,
+        "width": 320,
+        "height": 213
+      },
+      "note": "Bharwa Karela stuffed with soy granules and chana dal, gently pan-cooked; AI-generated illustration, not a photograph of an actual cooked batch. WebP decoded and checksum recorded locally; GitHub binary upload pending.",
+      "uploadedOn": "2026-12-16"
+    },
+    {
+      "recipeId": 12,
       "filePath": null,
       "imageUrl": null,
       "creator": null,
@@ -3620,16 +3646,16 @@
       "status": "approved-ai-image-awaiting-binary-upload",
       "activeOnSite": false,
       "sourceType": "ai-generated",
-      "generatedOn": "2026-12-15",
-      "generationId": "49558ce5-7bb2-47c5-b824-c37a7648b6fc",
+      "generatedOn": "2026-12-16",
+      "generationId": "d8961bf7-27b4-4df0-8dc6-ab4059357d73",
       "localCandidate": {
-        "fileName": "011.webp",
-        "sha256": "5e67b3cad2fc5c8a150383751c7a7a34a324e763db2a20834753d0d917a4ef2d",
-        "bytes": 13454,
-        "width": 320,
-        "height": 213
+        "fileName": "012.webp",
+        "sha256": "527eb24c545653580c3492a4f7b7777ba63c153f6a79d537d8c4dfa516d9cc35",
+        "bytes": 173334,
+        "width": 960,
+        "height": 720
       },
-      "note": "Bharwa Karela stuffed with soy granules and chana dal, gently pan-cooked; AI-generated illustration, not a photograph of an actual cooked batch. WebP decoded and checksum recorded locally; GitHub binary upload pending."
+      "note": "Aloo Parwal Tofu with recognizable pointed gourd, potato and tofu in tomato-ginger masala; AI-generated illustration, not an actual cooked-batch photograph. Locally decoded and checksum-verified; binary upload pending."
     }
   ]
 }
