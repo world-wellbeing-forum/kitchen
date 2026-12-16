@@ -4244,6 +4244,21 @@
       ]
     },
     {
+      "id": "165",
+      "name": "Cauliflower Rice Peas Pulao",
+      "inspirationReferences": [
+        {
+          "site": "Cooking Curries",
+          "title": "Cauli Rice Peas Pulao",
+          "url": "https://www.cookingcurries.com/cauli-rice-peas-pulao/",
+          "note": "Reviewed the individual Indian cauliflower-rice pulao page for whole-spice tempering, onion and garlic aromatics, peas, a brief covered finish and lime with kasuri methi. The Kitchen version uses its own measured spice balance and includes a small quinoa-or-brown-rice portion; quantities and method wording remain original.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "166",
       "name": "Chickpea Cucumber Bowl",
       "inspirationReferences": [
@@ -6860,5 +6875,5 @@
       "inspirationStatus": "researched-exact-page"
     }
   ],
-  "updatedOn": "2026-12-14"
+  "updatedOn": "2026-12-16"
 }
