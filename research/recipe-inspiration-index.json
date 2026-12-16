@@ -4271,6 +4271,21 @@
       ]
     },
     {
+      "id": "167",
+      "name": "Roasted Sweet Potato Bowl",
+      "inspirationReferences": [
+        {
+          "site": "Bianca Zapatka | Recipes",
+          "title": "Sweet Potato Chickpea Bowl with Tahini Sauce",
+          "url": "https://biancazapatka.com/en/sweet-potato-chickpea-bowl/",
+          "note": "Reviewed the individual vegan bowl recipe for pairing sweet potato with chickpeas, quinoa and greens, roasting the vegetables and legumes separately, and assembling with a bright herb-based dressing. The Kitchen recipe's tofu addition, soy-yogurt lime dressing, measured quantities and method are independently developed; no source measurements or wording are reused.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "169",
       "name": "Warm Lentil Beet Salad",
       "inspirationReferences": [
