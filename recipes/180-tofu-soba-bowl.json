@@ -30,9 +30,17 @@
     "Top with the tofu, spring onion and chilli flakes."
   ],
   "note": "Soba has more protein and fibre than regular wheat noodles; keep the portion to about 30 g dry per person.",
-  "inspirationReferences": [],
+  "inspirationReferences": [
+    {
+      "site": "DUKAI",
+      "title": "Soba, Tofu & Crunchy Vegetable Bowl",
+      "url": "https://www.dukai.co.za/recipes/soba-tofu-crunch-bowl",
+      "note": "Reviewed the individual soba-and-tofu bowl for separate noodle and edamame cooking, golden pan-seared tofu, crisp vegetables and a measured dressing finish. The Kitchen recipe uses its own broccoli-cabbage-carrot combination and ginger-soy-lime dressing; source quantities and method wording are not copied.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    }
+  ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "inspirationStatus": "pending",
-  "inspirationPendingReason": "The existing source is a general soba-noodle background page, not an individual tofu soba bowl recipe."
+  "inspirationStatus": "researched-exact-page"
 }
