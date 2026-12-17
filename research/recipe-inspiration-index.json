@@ -4286,6 +4286,21 @@
       "inspirationStatus": "researched-exact-page"
     },
     {
+      "id": "168",
+      "name": "Quinoa Tofu Power Bowl",
+      "inspirationReferences": [
+        {
+          "site": "Food Network Kitchen",
+          "title": "Tex-Mex Tofu and Quinoa Bowl",
+          "url": "https://www.foodnetwork.com/recipes/food-network-kitchen/tex-mex-tofu-and-quinoa-bowl-5127440",
+          "note": "Reviewed the individual tofu-and-quinoa bowl for cooking quinoa separately, pan-searing pressed tofu, and assembling with fresh vegetables and a lime-herb dressing. Its Tex-Mex flavouring and larger oil quantity are not copied; the Kitchen version uses broccoli, edamame, carrot, avocado and a measured soy-lime-ginger dressing.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "169",
       "name": "Warm Lentil Beet Salad",
       "inspirationReferences": [
@@ -4444,6 +4459,21 @@
       "inspirationStatus": "researched-exact-page"
     },
     {
+      "id": "177",
+      "name": "Barley Pomegranate Bowl",
+      "inspirationReferences": [
+        {
+          "site": "GoBarley",
+          "title": "Barley, Pomegranate, Date, Feta and Pistachio Salad",
+          "url": "https://gobarley.com/barley-pomegranate/",
+          "note": "Reviewed the individual barley-pomegranate salad for simmering pearl barley until tender, cooling before combining, and balancing pomegranate with herbs and a citrus-ginger dressing. The Kitchen adaptation is vegan and nut-free, adding chickpeas and tofu instead of feta and pistachios; quantities and method are original.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "178",
       "name": "Spinach Strawberry Paneer Salad",
       "inspirationReferences": [
@@ -4460,6 +4490,21 @@
           "title": "Spinach, Fig & Tomato Salad Recipe with Red Wine Vinaigrette",
           "url": "https://www.archanaskitchen.com/recipe/spinach-fig-cherry-tomatoes-salad-with-red-wine-vinaigrette-recipe",
           "note": "Reviewed the fresh spinach, seasonal fruit, tomato and cucumber combination with a sharp vinaigrette. Strawberries replace figs here, while paneer and chickpeas provide the original recipe's protein components.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "179",
+      "name": "Roasted Pumpkin Chickpea Bowl",
+      "inspirationReferences": [
+        {
+          "site": "Healthy Eating Advisory Service (Victoria)",
+          "title": "Roast pumpkin, chickpea and feta salad",
+          "url": "https://heas.health.vic.gov.au/recipes/roast-pumpkin-chickpea-and-feta-salad/download/",
+          "note": "Reviewed the individual dietitian-reviewed recipe for roasting seasoned pumpkin, combining it with chickpeas, cooked lentils and spinach, and dressing with lime and olive oil. The Kitchen bowl keeps its own millet-or-quinoa and tofu components and uses soy yogurt for a vegan, nut-free finish; source quantities and wording are not copied.",
           "referenceType": "culinary-inspiration",
           "linkCheck": "opened-and-reviewed"
         }
@@ -6890,5 +6935,5 @@
       "inspirationStatus": "researched-exact-page"
     }
   ],
-  "updatedOn": "2026-12-16"
+  "updatedOn": "2026-12-17"
 }
