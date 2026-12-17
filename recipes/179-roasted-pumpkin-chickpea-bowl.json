@@ -31,9 +31,17 @@
   ],
   "note": "Pumpkin is lower in carbohydrate than sweet potato; the legumes and tofu keep protein high.",
   "methodLabel": "Oven method",
-  "inspirationReferences": [],
+  "inspirationReferences": [
+    {
+      "site": "Healthy Eating Advisory Service (Victoria)",
+      "title": "Roast pumpkin, chickpea and feta salad",
+      "url": "https://heas.health.vic.gov.au/recipes/roast-pumpkin-chickpea-and-feta-salad/download/",
+      "note": "Reviewed the individual dietitian-reviewed recipe for roasting seasoned pumpkin, combining it with chickpeas, cooked lentils and spinach, and dressing with lime and olive oil. The Kitchen bowl keeps its own millet-or-quinoa and tofu components and uses soy yogurt for a vegan, nut-free finish; source quantities and wording are not copied.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    }
+  ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "inspirationStatus": "pending",
-  "inspirationPendingReason": "The existing source is a general Buddha-bowl background page, not an individual roasted pumpkin and chickpea bowl recipe."
+  "inspirationStatus": "researched-exact-page"
 }
