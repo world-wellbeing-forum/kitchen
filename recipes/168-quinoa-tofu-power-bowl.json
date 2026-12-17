@@ -30,9 +30,17 @@
     "Drizzle with the dressing."
   ],
   "note": "Over 25 g protein per bowl, with fibre from the vegetables and healthy fats from avocado.",
-  "inspirationReferences": [],
+  "inspirationReferences": [
+    {
+      "site": "Food Network Kitchen",
+      "title": "Tex-Mex Tofu and Quinoa Bowl",
+      "url": "https://www.foodnetwork.com/recipes/food-network-kitchen/tex-mex-tofu-and-quinoa-bowl-5127440",
+      "note": "Reviewed the individual tofu-and-quinoa bowl for cooking quinoa separately, pan-searing pressed tofu, and assembling with fresh vegetables and a lime-herb dressing. Its Tex-Mex flavouring and larger oil quantity are not copied; the Kitchen version uses broccoli, edamame, carrot, avocado and a measured soy-lime-ginger dressing.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    }
+  ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "inspirationStatus": "pending",
-  "inspirationPendingReason": "The existing source is a general Buddha-bowl background page, not an individual quinoa-and-tofu power-bowl recipe."
+  "inspirationStatus": "researched-exact-page"
 }
