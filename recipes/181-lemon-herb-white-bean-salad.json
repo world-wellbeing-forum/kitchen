@@ -27,9 +27,17 @@
     "Rest for 10 minutes before serving."
   ],
   "note": "Quick and make-ahead friendly; keeps for two days in the fridge.",
-  "inspirationReferences": [],
+  "inspirationReferences": [
+    {
+      "site": "Bon Appétit",
+      "title": "Bean Salad With Lemon and Herbs",
+      "url": "https://www.bonappetit.com/recipe/bean-salad-with-lemon-and-herbs",
+      "note": "Reviewed the individual shell-bean and green-bean salad for a lemon-zest and juice dressing, parsley, chives and capers. The Kitchen version uses cannellini beans with tofu or low-fat feta, tomatoes, mint and parsley; the source's higher oil quantity and ingredient formula are not copied.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    }
+  ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "inspirationStatus": "pending",
-  "inspirationPendingReason": "The existing source is a general bean-salad background page, not an individual lemon-herb white-bean salad recipe."
+  "inspirationStatus": "researched-exact-page"
 }
