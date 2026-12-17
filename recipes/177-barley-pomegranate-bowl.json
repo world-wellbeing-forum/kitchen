@@ -29,9 +29,17 @@
     "Top with the tofu and pomegranate seeds."
   ],
   "note": "Barley contains beta-glucan, a soluble fibre studied for its effect on LDL cholesterol.",
-  "inspirationReferences": [],
+  "inspirationReferences": [
+    {
+      "site": "GoBarley",
+      "title": "Barley, Pomegranate, Date, Feta and Pistachio Salad",
+      "url": "https://gobarley.com/barley-pomegranate/",
+      "note": "Reviewed the individual barley-pomegranate salad for simmering pearl barley until tender, cooling before combining, and balancing pomegranate with herbs and a citrus-ginger dressing. The Kitchen adaptation is vegan and nut-free, adding chickpeas and tofu instead of feta and pistachios; quantities and method are original.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    }
+  ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "inspirationStatus": "pending",
-  "inspirationPendingReason": "The existing individual pages concern pomegranate juice, smoothie and peel tambli, not a barley-pomegranate bowl; they do not substantiate the bowl's preparation."
+  "inspirationStatus": "researched-exact-page"
 }
