@@ -4554,6 +4554,44 @@
       ]
     },
     {
+      "id": "183",
+      "name": "Warm Mushroom Farro Bowl",
+      "inspirationReferences": [
+        {
+          "site": "Betty Liu",
+          "title": "Warm Wild Mushroom Farro Bowl + new site!",
+          "url": "https://bettysliu.com/2015/08/03/warm-wild-mushroom-farro-bowl-new-site/",
+          "note": "Reviewed the individual warm mushroom-farro bowl for the combination of cooked farro, deeply browned mixed mushrooms, garlic and scallions. Its pistachio pesto and butter are not used; this Kitchen version is independently formulated with tofu, spinach and a measured olive-oil finish.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "184",
+      "name": "Crispy Chana Buddha Bowl",
+      "inspirationReferences": [
+        {
+          "site": "The Family Food Kitchen",
+          "title": "Spicy Chickpea Buddha Bowl",
+          "url": "https://thefamilyfoodkitchen.com/chickpea-buddha-bowl/",
+          "note": "Reviewed the chickpea-led bowl structure, pan-crisping of chickpeas, flexible greens and separate dressing. The source includes egg and dairy; this Kitchen version instead uses tofu and soy-yogurt dressing and keeps its own oven method and measured formula.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        },
+        {
+          "site": "Bowls Are The New Plates",
+          "title": "Moroccan Roasted Carrot and Chickpea Buddha Bowl",
+          "url": "https://bowlsarethenewplates.com/moroccan-chickpea-buddha-bowl/",
+          "note": "Reviewed the roasted chickpea, vegetable and grain-bowl assembly and the explicit recognition that chickpeas and grains both contribute carbohydrate. The Kitchen version uses its own vegetables, tofu, quinoa and soy-yogurt dressing.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "185",
       "name": "Cabbage Carrot Slaw",
       "inspirationReferences": [
@@ -6965,5 +7003,5 @@
       "inspirationStatus": "researched-exact-page"
     }
   ],
-  "updatedOn": "2026-12-17"
+  "updatedOn": "2026-12-18"
 }
