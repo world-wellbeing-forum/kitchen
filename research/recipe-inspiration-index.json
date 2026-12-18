@@ -6375,6 +6375,21 @@
       "inspirationStatus": "researched-exact-page"
     },
     {
+      "id": "264",
+      "name": "Microwave Bean Burrito Bowl",
+      "inspirationReferences": [
+        {
+          "site": "Peas and Crayons",
+          "title": "Black Bean Burrito Bowls",
+          "url": "https://peasandcrayons.com/black-bean-burrito-bowls/",
+          "note": "Reviewed the individual black-bean burrito-bowl page for the rice-and-bean base, corn, salsa, fresh toppings and flexible assembly. It also discusses reheating bowls by microwave or skillet; the Kitchen recipe's measured microwave sequence remains its own.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "265",
       "name": "Microwave Ragi Halwa (No Added Sugar)",
       "inspirationReferences": [
