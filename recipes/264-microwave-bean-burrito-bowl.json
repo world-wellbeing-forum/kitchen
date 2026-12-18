@@ -34,14 +34,15 @@
   "methodLabel": "Microwave method (800–1000 W)",
   "inspirationReferences": [
     {
-      "site": "Wikipedia",
-      "title": "Burrito",
-      "url": "https://en.wikipedia.org/wiki/Burrito",
-      "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
-      "referenceType": "dish-background",
-      "linkCheck": "loaded-ok (MediaWiki API)"
+      "site": "Peas and Crayons",
+      "title": "Black Bean Burrito Bowls",
+      "url": "https://peasandcrayons.com/black-bean-burrito-bowls/",
+      "note": "Reviewed the individual black-bean burrito-bowl page for the rice-and-bean base, corn, salsa, fresh toppings and flexible assembly. It also discusses reheating bowls by microwave or skillet; the Kitchen recipe's measured microwave sequence remains its own.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
     }
   ],
   "editorialStatus": "draft-requires-kitchen-testing",
-  "nutritionStatus": "estimate"
+  "nutritionStatus": "estimate",
+  "inspirationStatus": "researched-exact-page"
 }
