@@ -6406,6 +6406,36 @@
       "inspirationStatus": "researched-exact-page"
     },
     {
+      "id": "266",
+      "name": "Thai Basil Tofu",
+      "inspirationReferences": [
+        {
+          "site": "My Plantiful Cooking",
+          "title": "Thai Basil Tofu Stir-fry (vegan pad kra pow)",
+          "url": "https://www.myplantifulcooking.com/thai-basil-tofu/",
+          "note": "Reviewed a fully vegan tofu pad kra pow, including crumbled tofu, garlic-chilli aromatics, green beans and adding basil off heat. The Kitchen version keeps its own measured sauce and vegetable balance.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "267",
+      "name": "Japanese Vegetable Sushi Bowl",
+      "inspirationReferences": [
+        {
+          "site": "I Heart Vegetables",
+          "title": "Vegetarian Sushi Bowls",
+          "url": "https://iheartvegetables.com/vegetarian-sushi-bowls/",
+          "note": "Reviewed the individual vegan sushi-bowl page for seasoned short-grain rice, tofu preparation, cucumber-carrot toppings and no-roll bowl assembly. The Kitchen version retains its own ingredient quantities and topping combination.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "268",
       "name": "Korean Gochujang Tofu",
       "inspirationReferences": [
