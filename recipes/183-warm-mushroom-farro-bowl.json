@@ -30,9 +30,17 @@
     "Finish with pepper and lemon juice."
   ],
   "note": "Browning the mushrooms in a dry pan concentrates the umami flavour.",
-  "inspirationReferences": [],
+  "inspirationReferences": [
+    {
+      "site": "Betty Liu",
+      "title": "Warm Wild Mushroom Farro Bowl + new site!",
+      "url": "https://bettysliu.com/2015/08/03/warm-wild-mushroom-farro-bowl-new-site/",
+      "note": "Reviewed the individual warm mushroom-farro bowl for the combination of cooked farro, deeply browned mixed mushrooms, garlic and scallions. Its pistachio pesto and butter are not used; this Kitchen version is independently formulated with tofu, spinach and a measured olive-oil finish.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    }
+  ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "inspirationStatus": "pending",
-  "inspirationPendingReason": "The existing source is a general farro background page, not an individual warm mushroom farro bowl recipe."
+  "inspirationStatus": "researched-exact-page"
 }
