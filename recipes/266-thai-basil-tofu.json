@@ -33,14 +33,15 @@
   "note": "Fast and fiery; serve with a small portion of brown rice or on its own.",
   "inspirationReferences": [
     {
-      "site": "Wikipedia",
-      "title": "Phat kaphrao",
-      "url": "https://en.wikipedia.org/wiki/Phat_kaphrao",
-      "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
-      "referenceType": "dish-background",
-      "linkCheck": "loaded-ok (MediaWiki API)"
+      "site": "My Plantiful Cooking",
+      "title": "Thai Basil Tofu Stir-fry (vegan pad kra pow)",
+      "url": "https://www.myplantifulcooking.com/thai-basil-tofu/",
+      "note": "Reviewed a fully vegan tofu pad kra pow, including crumbled tofu, garlic-chilli aromatics, green beans and adding basil off heat. The Kitchen version keeps its own measured sauce and vegetable balance.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
     }
   ],
   "editorialStatus": "draft-requires-kitchen-testing",
-  "nutritionStatus": "estimate"
+  "nutritionStatus": "estimate",
+  "inspirationStatus": "researched-exact-page"
 }
