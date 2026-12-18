@@ -32,14 +32,15 @@
   "note": "A deconstructed sushi roll without raw fish or sugary rice seasoning.",
   "inspirationReferences": [
     {
-      "site": "Wikipedia",
-      "title": "Sushi",
-      "url": "https://en.wikipedia.org/wiki/Sushi",
-      "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
-      "referenceType": "dish-background",
-      "linkCheck": "loaded-ok (MediaWiki API)"
+      "site": "I Heart Vegetables",
+      "title": "Vegetarian Sushi Bowls",
+      "url": "https://iheartvegetables.com/vegetarian-sushi-bowls/",
+      "note": "Reviewed the individual vegan sushi-bowl page for seasoned short-grain rice, tofu preparation, cucumber-carrot toppings and no-roll bowl assembly. The Kitchen version retains its own ingredient quantities and topping combination.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
     }
   ],
   "editorialStatus": "draft-requires-kitchen-testing",
-  "nutritionStatus": "estimate"
+  "nutritionStatus": "estimate",
+  "inspirationStatus": "researched-exact-page"
 }
