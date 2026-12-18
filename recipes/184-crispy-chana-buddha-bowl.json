@@ -31,9 +31,25 @@
   ],
   "note": "Dry the chickpeas thoroughly before roasting; moisture is what stops them crisping.",
   "methodLabel": "Oven method",
-  "inspirationReferences": [],
+  "inspirationReferences": [
+    {
+      "site": "The Family Food Kitchen",
+      "title": "Spicy Chickpea Buddha Bowl",
+      "url": "https://thefamilyfoodkitchen.com/chickpea-buddha-bowl/",
+      "note": "Reviewed the chickpea-led bowl structure, pan-crisping of chickpeas, flexible greens and separate dressing. The source includes egg and dairy; this Kitchen version instead uses tofu and soy-yogurt dressing and keeps its own oven method and measured formula.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    },
+    {
+      "site": "Bowls Are The New Plates",
+      "title": "Moroccan Roasted Carrot and Chickpea Buddha Bowl",
+      "url": "https://bowlsarethenewplates.com/moroccan-chickpea-buddha-bowl/",
+      "note": "Reviewed the roasted chickpea, vegetable and grain-bowl assembly and the explicit recognition that chickpeas and grains both contribute carbohydrate. The Kitchen version uses its own vegetables, tofu, quinoa and soy-yogurt dressing.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    }
+  ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "inspirationStatus": "pending",
-  "inspirationPendingReason": "The existing source is a general Buddha-bowl background page, not an individual crispy chana bowl recipe."
+  "inspirationStatus": "researched-exact-page"
 }
