@@ -30,9 +30,9 @@
       "site": "Dassana's Veg Recipes",
       "title": "Dum Aloo Banarasi",
       "url": "https://www.vegrecipesofindia.com/dum-aloo-recipe-up-style/",
-      "note": "Banarasi potato curry seasoning and simmering method; our lighter measured-oil approach is an adaptation.",
+      "note": "Reviewed the Uttar Pradesh/Banarasi dum aloo page: tomato-ginger base, roasted whole-spice blend including cumin and fennel, and gentle simmering of pre-cooked baby potatoes. The Kitchen version independently reduces oil and uses measured Greek yogurt plus tofu; it is not the same recipe.",
       "referenceType": "culinary-inspiration",
-      "linkCheck": "loaded-ok"
+      "linkCheck": "opened-and-reviewed"
     },
     {
       "site": "Dassana's Veg Recipes",
@@ -45,5 +45,16 @@
   ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "inspirationStatus": "verified-individual-references"
+  "inspirationStatus": "verified-individual-references",
+  "imageStatus": "pending-ai-generated-awaiting-upload",
+  "imageCandidate": {
+    "fileName": "015.webp",
+    "sourceType": "ai-generated",
+    "generatedOn": "2026-12-19",
+    "generationId": "e00e2579-6324-4f8b-a383-d789fc8f34a3",
+    "sha256": "d792d65ac946d9d2ca4339cc551c6a12f895deb409026f882f27ca7fd23b2a7f",
+    "width": 320,
+    "height": 213,
+    "bytes": 12698
+  }
 }
