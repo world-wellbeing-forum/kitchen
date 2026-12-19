@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-15",
+  "updatedOn": "2026-12-19",
   "policy": "Every prior external image reference is retained here for audit. Only unique exact images with complete creator, source and licence metadata remain active on the site. filePath null means the image has not been mirrored locally.",
   "summary": {
     "recipeCount": 304,
@@ -15,13 +15,13 @@
     "pendingRecipesAfterCleanup": 147,
     "generatedThisRun": 1,
     "sourcedAndIndividuallyVerifiedThisRun": 0,
-    "validatedThisRun": 2,
-    "localFilesAddedThisRun": 1,
-    "note": "Run 11 (16 Dec 2026): uploaded the previously approved Bharwa Karela WebP to assets/images/recipes/011.webp and activated it after local decode and SHA-256 verification. Generated and locally validated a distinct Aloo Parwal Tofu candidate (012.webp); its binary remains pending upload. No third-party images were sourced this run.",
-    "lastRunDate": "2026-12-16",
+    "validatedThisRun": 1,
+    "localFilesAddedThisRun": 0,
+    "note": "Run 11 (19 Dec 2026): generated and locally validated a distinct 320×213 WebP candidate for Light Dum Aloo (recipe 015). Binary has not yet been uploaded; candidate remains inactive. Confirmed existing local image binaries for recipes 011, 013 and 014 via GitHub fetch. Rechecked the individual Dassana Banarasi Dum Aloo page and refined recipe 015's inspiration note.",
+    "lastRunDate": "2026-12-19",
     "exactLocalFilesAddedThisRun": 1,
     "similarLocalFilesAddedThisRun": 0,
-    "acceptedGeneratedAwaitingUpload": 7,
+    "acceptedGeneratedAwaitingUpload": 8,
     "heldOrRejectedGeneratedCandidates": 10,
     "uploadedGeneratedThisRun": 1
   },
@@ -3656,6 +3656,20 @@
         "height": 720
       },
       "note": "Aloo Parwal Tofu with recognizable pointed gourd, potato and tofu in tomato-ginger masala; AI-generated illustration, not an actual cooked-batch photograph. Locally decoded and checksum-verified; binary upload pending."
+    },
+    {
+      "recipeId": 15,
+      "filePath": null,
+      "sourceType": "ai-generated",
+      "fileName": "015.webp",
+      "generatedOn": "2026-12-19",
+      "generationId": "e00e2579-6324-4f8b-a383-d789fc8f34a3",
+      "sha256": "d792d65ac946d9d2ca4339cc551c6a12f895deb409026f882f27ca7fd23b2a7f",
+      "width": 320,
+      "height": 213,
+      "bytes": 12698,
+      "status": "ai-generated-local-validated-awaiting-upload",
+      "activeOnSite": false
     }
   ]
 }
