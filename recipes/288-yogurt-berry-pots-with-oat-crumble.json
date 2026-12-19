@@ -30,14 +30,15 @@
   "note": "Over 20 g protein with no added sugar; the berries provide the sweetness.",
   "inspirationReferences": [
     {
-      "site": "Wikipedia",
-      "title": "Parfait",
-      "url": "https://en.wikipedia.org/wiki/Parfait",
-      "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
-      "referenceType": "dish-background",
-      "linkCheck": "loaded-ok (MediaWiki API)"
+      "site": "America's Test Kitchen",
+      "title": "Yogurt and Berry Parfaits",
+      "url": "https://www.americastestkitchen.com/recipes/15610-yogurt-and-berry-parfaits",
+      "note": "Reviewed the layered yogurt-and-berry assembly and timing of crunchy granola; the Kitchen's toasted cinnamon-oat crumble and chia-thickened yogurt are original.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed-2026-12-19"
     }
   ],
   "editorialStatus": "draft-requires-kitchen-testing",
-  "nutritionStatus": "estimate"
+  "nutritionStatus": "estimate",
+  "inspirationStatus": "researched-exact-page"
 }
