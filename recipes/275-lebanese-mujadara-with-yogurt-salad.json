@@ -32,14 +32,15 @@
   "note": "A cornerstone of Levantine home cooking; the lentil to rice ratio is deliberately high for protein.",
   "inspirationReferences": [
     {
-      "site": "Wikipedia",
-      "title": "Mujaddara",
-      "url": "https://en.wikipedia.org/wiki/Mujaddara",
-      "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
-      "referenceType": "dish-background",
-      "linkCheck": "loaded-ok (MediaWiki API)"
+      "site": "The Kitchn",
+      "title": "How To Make Mujadara, a Powerhouse Blend of Rice, Lentils, and Deeply Caramelized Onions",
+      "url": "https://www.thekitchn.com/mujadara-recipe-23149573",
+      "note": "Reviewed the Lebanese lentil-and-rice pilaf, deeply browned onions and grain alternatives; the Kitchen's brown-rice ratio and cucumber-yogurt salad are independently formulated.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed-2026-12-19"
     }
   ],
   "editorialStatus": "draft-requires-kitchen-testing",
-  "nutritionStatus": "estimate"
+  "nutritionStatus": "estimate",
+  "inspirationStatus": "researched-exact-page"
 }
