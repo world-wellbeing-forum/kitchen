@@ -34,14 +34,15 @@
   "methodLabel": "Oven method",
   "inspirationReferences": [
     {
-      "site": "Wikipedia",
-      "title": "Brownie",
-      "url": "https://en.wikipedia.org/wiki/Brownie",
-      "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
-      "referenceType": "dish-background",
-      "linkCheck": "loaded-ok (MediaWiki API)"
+      "site": "Chocolate Covered Katie",
+      "title": "Chocolate Chickpea Brownies",
+      "url": "https://chocolatecoveredkatie.com/chickpea-brownies-recipe/comment-page-2/",
+      "note": "Reviewed chickpea-based brownie texture, cocoa and binder approach; the Kitchen version uses banana, oat flour and soy milk without nut butter or nut flour.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed-2026-12-19"
     }
   ],
   "editorialStatus": "draft-requires-kitchen-testing",
-  "nutritionStatus": "estimate"
+  "nutritionStatus": "estimate",
+  "inspirationStatus": "researched-exact-page"
 }
