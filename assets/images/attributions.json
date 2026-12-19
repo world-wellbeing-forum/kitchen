@@ -19,11 +19,11 @@
     "localFilesAddedThisRun": 0,
     "note": "Run 11 (19 Dec 2026): generated and locally validated a distinct 320×213 WebP candidate for Light Dum Aloo (recipe 015). Binary has not yet been uploaded; candidate remains inactive. Confirmed existing local image binaries for recipes 011, 013 and 014 via GitHub fetch. Rechecked the individual Dassana Banarasi Dum Aloo page and refined recipe 015's inspiration note.",
     "lastRunDate": "2026-12-19",
-    "exactLocalFilesAddedThisRun": 1,
+    "exactLocalFilesAddedThisRun": 0,
     "similarLocalFilesAddedThisRun": 0,
     "acceptedGeneratedAwaitingUpload": 8,
     "heldOrRejectedGeneratedCandidates": 10,
-    "uploadedGeneratedThisRun": 1
+    "uploadedGeneratedThisRun": 0
   },
   "records": [
     {
