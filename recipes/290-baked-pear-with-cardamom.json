@@ -32,14 +32,15 @@
   "methodLabel": "Oven method",
   "inspirationReferences": [
     {
-      "site": "Wikipedia",
-      "title": "Baked apple",
-      "url": "https://en.wikipedia.org/wiki/Baked_apple",
-      "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
-      "referenceType": "dish-background",
-      "linkCheck": "loaded-ok (MediaWiki API)"
+      "site": "The Mediterranean Dish",
+      "title": "Baked Pears with Almonds, Honey and Ricotta",
+      "url": "https://www.themediterraneandish.com/baked-pears-with-almonds-honey-ricotta/",
+      "note": "Reviewed the baked-pear method and cinnamon-cardamom spice profile; the Kitchen version omits nuts and uses its own cardamom-forward, nut-free finish.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed-2026-12-19"
     }
   ],
   "editorialStatus": "draft-requires-kitchen-testing",
-  "nutritionStatus": "estimate"
+  "nutritionStatus": "estimate",
+  "inspirationStatus": "researched-exact-page"
 }
