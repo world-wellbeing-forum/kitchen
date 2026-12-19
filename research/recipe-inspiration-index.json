@@ -6775,6 +6775,21 @@
       "inspirationStatus": "researched-exact-page"
     },
     {
+      "id": "288",
+      "name": "Yogurt Berry Pots with Oat Crumble",
+      "inspirationReferences": [
+        {
+          "site": "America's Test Kitchen",
+          "title": "Yogurt and Berry Parfaits",
+          "url": "https://www.americastestkitchen.com/recipes/15610-yogurt-and-berry-parfaits",
+          "note": "Reviewed the layered yogurt-and-berry assembly and timing of crunchy granola; the Kitchen's toasted cinnamon-oat crumble and chia-thickened yogurt are original.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed-2026-12-19"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "289",
       "name": "Coconut Chia Pudding",
       "inspirationReferences": [
@@ -6793,6 +6808,21 @@
           "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
           "referenceType": "culinary-inspiration",
           "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "290",
+      "name": "Baked Pear with Cardamom",
+      "inspirationReferences": [
+        {
+          "site": "The Mediterranean Dish",
+          "title": "Baked Pears with Almonds, Honey and Ricotta",
+          "url": "https://www.themediterraneandish.com/baked-pears-with-almonds-honey-ricotta/",
+          "note": "Reviewed the baked-pear method and cinnamon-cardamom spice profile; the Kitchen version omits nuts and uses its own cardamom-forward, nut-free finish.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed-2026-12-19"
         }
       ],
       "inspirationStatus": "researched-exact-page"
@@ -6906,6 +6936,21 @@
       "inspirationStatus": "researched-exact-page"
     },
     {
+      "id": "295",
+      "name": "Stewed Plum Cinnamon Bowl",
+      "inspirationReferences": [
+        {
+          "site": "BBC Good Food",
+          "title": "Stewed plums",
+          "url": "https://www.bbcgoodfood.com/recipes/poached-plums",
+          "note": "Reviewed gentle plum poaching with cinnamon and vanilla; the Kitchen's reduced-sweetener bowl and serving combination remain independently developed.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed-2026-12-19"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "296",
       "name": "Egg-Free Banana Oat Muffins",
       "inspirationReferences": [
@@ -6924,6 +6969,36 @@
           "note": "Reviewed the individual eggless whole-wheat muffin page for leavening balance, gentle mixing and fruit-folding technique. The banana-oat formula and measured ingredients here are original.",
           "referenceType": "culinary-inspiration",
           "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "297",
+      "name": "Pumpkin Custard",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Pumpkin Pie Recipe Without Eggs",
+          "url": "https://www.vegrecipesofindia.com/pumpkin-pie/",
+          "note": "Reviewed the egg-free pumpkin filling's warm spice balance and starch-thickened set; the Kitchen's crustless custard uses its own ingredients and preparation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed-2026-12-19"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "298",
+      "name": "Cocoa Chickpea Brownies",
+      "inspirationReferences": [
+        {
+          "site": "Chocolate Covered Katie",
+          "title": "Chocolate Chickpea Brownies",
+          "url": "https://chocolatecoveredkatie.com/chickpea-brownies-recipe/comment-page-2/",
+          "note": "Reviewed chickpea-based brownie texture, cocoa and binder approach; the Kitchen version uses banana, oat flour and soy milk without nut butter or nut flour.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed-2026-12-19"
         }
       ],
       "inspirationStatus": "researched-exact-page"
