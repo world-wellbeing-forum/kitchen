@@ -33,14 +33,15 @@
   "note": "Half the pasta is replaced by zucchini noodles, which lowers carbohydrate; lentils give a meaty texture.",
   "inspirationReferences": [
     {
-      "site": "Wikipedia",
-      "title": "Bolognese sauce",
-      "url": "https://en.wikipedia.org/wiki/Bolognese_sauce",
-      "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
-      "referenceType": "dish-background",
-      "linkCheck": "loaded-ok (MediaWiki API)"
+      "site": "The Mediterranean Dish",
+      "title": "Lentil Bolognese",
+      "url": "https://www.themediterraneandish.com/lentil-bolognese-recipe/",
+      "note": "Reviewed the plant-based lentil ragu's aromatic vegetable base, tomato-paste browning and lentil simmering; the Kitchen's brown-lentil, mushroom and zucchini-spaghetti formula remains independently developed.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed-2026-12-19"
     }
   ],
   "editorialStatus": "draft-requires-kitchen-testing",
-  "nutritionStatus": "estimate"
+  "nutritionStatus": "estimate",
+  "inspirationStatus": "researched-exact-page"
 }
