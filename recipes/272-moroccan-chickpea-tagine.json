@@ -34,14 +34,15 @@
   "note": "No dried fruit or honey is added, which keeps the sugar low.",
   "inspirationReferences": [
     {
-      "site": "Wikipedia",
-      "title": "Tagine",
-      "url": "https://en.wikipedia.org/wiki/Tagine",
-      "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
-      "referenceType": "dish-background",
-      "linkCheck": "loaded-ok (MediaWiki API)"
+      "site": "The Mediterranean Dish",
+      "title": "Easy Moroccan Vegetable Tagine Recipe",
+      "url": "https://www.themediterraneandish.com/moroccan-vegetable-tagine-recipe/",
+      "note": "Reviewed the one-pot Moroccan vegetable-and-chickpea stew, warm spices, dried-fruit contrast and lemon-herb finish; the Kitchen formula uses its own vegetable mix and stovetop sequence.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed-2026-12-19"
     }
   ],
   "editorialStatus": "draft-requires-kitchen-testing",
-  "nutritionStatus": "estimate"
+  "nutritionStatus": "estimate",
+  "inspirationStatus": "researched-exact-page"
 }
