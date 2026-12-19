@@ -33,14 +33,15 @@
   "note": "Corn tortillas are lower in carbohydrate than flour ones; beans and tofu carry the protein.",
   "inspirationReferences": [
     {
-      "site": "Wikipedia",
-      "title": "Taco",
-      "url": "https://en.wikipedia.org/wiki/Taco",
-      "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
-      "referenceType": "dish-background",
-      "linkCheck": "loaded-ok (MediaWiki API)"
+      "site": "Peas and Crayons",
+      "title": "Black Bean Tacos",
+      "url": "https://peasandcrayons.com/black-bean-tacos/",
+      "note": "Reviewed seasoned black-bean filling, corn tortillas and flexible fresh toppings; the Kitchen's tofu-cabbage taco assembly is an original variation.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed-2026-12-19"
     }
   ],
   "editorialStatus": "draft-requires-kitchen-testing",
-  "nutritionStatus": "estimate"
+  "nutritionStatus": "estimate",
+  "inspirationStatus": "researched-exact-page"
 }
