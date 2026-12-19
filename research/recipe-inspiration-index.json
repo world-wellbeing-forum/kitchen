@@ -6458,6 +6458,66 @@
       "inspirationStatus": "researched-exact-page"
     },
     {
+      "id": "269",
+      "name": "Italian Lentil Bolognese",
+      "inspirationReferences": [
+        {
+          "site": "The Mediterranean Dish",
+          "title": "Lentil Bolognese",
+          "url": "https://www.themediterraneandish.com/lentil-bolognese-recipe/",
+          "note": "Reviewed the plant-based lentil ragu's aromatic vegetable base, tomato-paste browning and lentil simmering; the Kitchen's brown-lentil, mushroom and zucchini-spaghetti formula remains independently developed.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed-2026-12-19"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "270",
+      "name": "Greek Gigantes Beans",
+      "inspirationReferences": [
+        {
+          "site": "The Mediterranean Dish",
+          "title": "Gigantes Plaki (Greek Baked Beans)",
+          "url": "https://www.themediterraneandish.com/gigantes-plaki-greek-giant-beans/",
+          "note": "Reviewed the Greek giant-bean dish's chunky tomato-vegetable sauce, herbs and bean options; the Kitchen recipe retains its own measured stovetop-to-oven method.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed-2026-12-19"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "271",
+      "name": "Mexican Black Bean Tacos",
+      "inspirationReferences": [
+        {
+          "site": "Peas and Crayons",
+          "title": "Black Bean Tacos",
+          "url": "https://peasandcrayons.com/black-bean-tacos/",
+          "note": "Reviewed seasoned black-bean filling, corn tortillas and flexible fresh toppings; the Kitchen's tofu-cabbage taco assembly is an original variation.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed-2026-12-19"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "272",
+      "name": "Moroccan Chickpea Tagine",
+      "inspirationReferences": [
+        {
+          "site": "The Mediterranean Dish",
+          "title": "Easy Moroccan Vegetable Tagine Recipe",
+          "url": "https://www.themediterraneandish.com/moroccan-vegetable-tagine-recipe/",
+          "note": "Reviewed the one-pot Moroccan vegetable-and-chickpea stew, warm spices, dried-fruit contrast and lemon-herb finish; the Kitchen formula uses its own vegetable mix and stovetop sequence.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed-2026-12-19"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "273",
       "name": "Ethiopian Misir Wot",
       "inspirationReferences": [
@@ -6483,6 +6543,21 @@
           "note": "Reviewed the Vietnamese-style noodle-bowl format, crisp tofu, fresh herbs and bright dressing, with vegetables arranged alongside noodles. This informs the bowl structure and fresh-versus-cooked contrast; the Kitchen recipe uses its own lime-soy dressing and omits the source's sesame/nut elements for a nut-free version.",
           "referenceType": "culinary-inspiration",
           "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "275",
+      "name": "Lebanese Mujadara with Yogurt Salad",
+      "inspirationReferences": [
+        {
+          "site": "The Kitchn",
+          "title": "How To Make Mujadara, a Powerhouse Blend of Rice, Lentils, and Deeply Caramelized Onions",
+          "url": "https://www.thekitchn.com/mujadara-recipe-23149573",
+          "note": "Reviewed the Lebanese lentil-and-rice pilaf, deeply browned onions and grain alternatives; the Kitchen's brown-rice ratio and cucumber-yogurt salad are independently formulated.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed-2026-12-19"
         }
       ],
       "inspirationStatus": "researched-exact-page"
