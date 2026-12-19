@@ -34,14 +34,15 @@
   "methodLabel": "Stovetop and oven method",
   "inspirationReferences": [
     {
-      "site": "Wikipedia",
-      "title": "Gigantes plaki",
-      "url": "https://en.wikipedia.org/wiki/Gigantes_plaki",
-      "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
-      "referenceType": "dish-background",
-      "linkCheck": "loaded-ok (MediaWiki API)"
+      "site": "The Mediterranean Dish",
+      "title": "Gigantes Plaki (Greek Baked Beans)",
+      "url": "https://www.themediterraneandish.com/gigantes-plaki-greek-giant-beans/",
+      "note": "Reviewed the Greek giant-bean dish's chunky tomato-vegetable sauce, herbs and bean options; the Kitchen recipe retains its own measured stovetop-to-oven method.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed-2026-12-19"
     }
   ],
   "editorialStatus": "draft-requires-kitchen-testing",
-  "nutritionStatus": "estimate"
+  "nutritionStatus": "estimate",
+  "inspirationStatus": "researched-exact-page"
 }
