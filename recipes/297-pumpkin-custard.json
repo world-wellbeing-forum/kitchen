@@ -32,13 +32,14 @@
   "inspirationReferences": [
     {
       "site": "Dassana's Veg Recipes",
-      "title": "Pumpkin Pie",
+      "title": "Pumpkin Pie Recipe Without Eggs",
       "url": "https://www.vegrecipesofindia.com/pumpkin-pie/",
-      "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+      "note": "Reviewed the egg-free pumpkin filling's warm spice balance and starch-thickened set; the Kitchen's crustless custard uses its own ingredients and preparation.",
       "referenceType": "culinary-inspiration",
-      "linkCheck": "site-blocks-automated-checks: URL listed in the site sitemap or in the original research crawl"
+      "linkCheck": "opened-and-reviewed-2026-12-19"
     }
   ],
   "editorialStatus": "draft-requires-kitchen-testing",
-  "nutritionStatus": "estimate"
+  "nutritionStatus": "estimate",
+  "inspirationStatus": "researched-exact-page"
 }
