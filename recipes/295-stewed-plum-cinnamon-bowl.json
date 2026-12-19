@@ -30,14 +30,15 @@
   "note": "Ripe plums need no sugar; cooking brings out their natural sweetness.",
   "inspirationReferences": [
     {
-      "site": "Wikipedia",
-      "title": "Compote",
-      "url": "https://en.wikipedia.org/wiki/Compote",
-      "note": "Background on the dish and its traditional preparation. Our recipe is an independent, plant-forward adaptation.",
-      "referenceType": "dish-background",
-      "linkCheck": "loaded-ok (MediaWiki API)"
+      "site": "BBC Good Food",
+      "title": "Stewed plums",
+      "url": "https://www.bbcgoodfood.com/recipes/poached-plums",
+      "note": "Reviewed gentle plum poaching with cinnamon and vanilla; the Kitchen's reduced-sweetener bowl and serving combination remain independently developed.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed-2026-12-19"
     }
   ],
   "editorialStatus": "draft-requires-kitchen-testing",
-  "nutritionStatus": "estimate"
+  "nutritionStatus": "estimate",
+  "inspirationStatus": "researched-exact-page"
 }
