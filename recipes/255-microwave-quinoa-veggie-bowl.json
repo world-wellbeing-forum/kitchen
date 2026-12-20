@@ -32,9 +32,17 @@
   ],
   "note": "Edamame and quinoa together supply over 20 g of plant protein per serving.",
   "methodLabel": "Microwave method (800–1000 W)",
-  "inspirationReferences": [],
+  "inspirationReferences": [
+    {
+      "site": "West Coast Seeds",
+      "title": "Quinoa and Edamame Asian Flavoured Salad",
+      "url": "https://www.westcoastseeds.com/blogs/recipes/quinoa-and-edamame-asian-flavoured-salad",
+      "note": "Reviewed the individual recipe's microwave quinoa and edamame cooking, covered resting, and fresh vegetable assembly. Its pepper-carrot-green onion mix and sesame-soy-ginger dressing informed technique only; this Kitchen bowl retains its own broccoli, carrot and pea mix with lime-ginger dressing.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed-2026-12-20"
+    }
+  ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "inspirationStatus": "pending",
-  "inspirationPendingReason": "The existing quinoa background citation is not an individual recipe page for a microwave quinoa-and-edamame vegetable bowl. No directly matching, verifiable individual recipe page has yet been reviewed."
+  "inspirationStatus": "researched-exact-page"
 }
