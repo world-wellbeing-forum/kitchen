@@ -487,33 +487,25 @@
           "site": "Dassana's Veg Recipes",
           "title": "Punjabi Wadi | Vadi Recipe",
           "url": "https://www.vegrecipesofindia.com/punjabi-wadi-punjabi-wadiyan-recipe/",
-          "note": "Punjabi sun-dried lentil wadi tradition and how wadis soften while simmering in vegetable gravies; our tofu-aloo treatment is original.",
+          "note": "Punjabi urad/moong lentil wadi tradition and use in everyday vegetable curries; the tofu addition and lower-oil method are original.",
           "referenceType": "culinary-inspiration",
-          "linkCheck": "loaded-ok"
+          "linkCheck": "opened-and-reviewed"
         },
         {
-          "site": "Indian Khana",
-          "title": "Sukhe Aloo Badi (Wadi) Sabzi ~ Indian Khana",
-          "url": "https://www.indiankhana.net/2013/05/sukhe-aloo-badi-wadi-sabzi/?spref=pi",
-          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "site": "Mamta's Kitchen",
+          "title": "Potato Curry With Punjabi Bari (Spicy Lentil Dumplings)",
+          "url": "https://www.mamtaskitchen.com/recipe_display.php?id=10528",
+          "note": "Directly relevant Punjabi aloo-bari curry: potato and bari pairing, cumin and hing tempering, tomato-spice gravy, and simmering until potatoes soften. The Kitchen version dry-roasts bari and adds tofu.",
           "referenceType": "culinary-inspiration",
-          "linkCheck": "loaded-ok"
+          "linkCheck": "opened-and-reviewed"
         },
         {
-          "site": "bobrasoi2.blogspot.com",
-          "title": "Sweet Sour Chilly(Hindi Recipes): स&#2379;य&#2366; बड&#2364;&#2368; आल&#2370; कर&#2368; ( Soya Badi Aloo Curry",
-          "url": "https://bobrasoi2.blogspot.com/2012/10/soya-badi-aloo-curry.html",
-          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "site": "Mamta's Kitchen",
+          "title": "Potato Bhaji With Spicy Lentil Dumplings (Baries)",
+          "url": "https://www.mamtaskitchen.com/recipe_display.php?id=13486",
+          "note": "Drier Punjabi potato-bari variation, including browning baries separately and adding them back to cook with potatoes; used as a texture and preparation comparison.",
           "referenceType": "culinary-inspiration",
-          "linkCheck": "loaded-ok"
-        },
-        {
-          "site": "Indian Khana",
-          "title": "Sem phalli Aloo Vadi Sabzi | Broad Beans Potato Badi Curry ~ Indian Khana",
-          "url": "https://www.indiankhana.net/2014/06/sem-phalli-aloo-vadi-sabzi-broad-beans/",
-          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
-          "referenceType": "culinary-inspiration",
-          "linkCheck": "loaded-ok"
+          "linkCheck": "opened-and-reviewed"
         }
       ],
       "inspirationStatus": "researched-exact-page"
