@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-19",
+  "updatedOn": "2026-12-20",
   "policy": "Every prior external image reference is retained here for audit. Only unique exact images with complete creator, source and licence metadata remain active on the site. filePath null means the image has not been mirrored locally.",
   "summary": {
     "recipeCount": 304,
@@ -13,15 +13,15 @@
     "metadataIncompleteRecords": 4,
     "recipesWithNoImageReferenceBeforeCleanup": 70,
     "pendingRecipesAfterCleanup": 147,
-    "generatedThisRun": 1,
+    "generatedThisRun": 2,
     "sourcedAndIndividuallyVerifiedThisRun": 0,
-    "validatedThisRun": 1,
+    "validatedThisRun": 2,
     "localFilesAddedThisRun": 0,
-    "note": "Run 11 (19 Dec 2026): generated and locally validated a distinct 320×213 WebP candidate for Light Dum Aloo (recipe 015). Binary has not yet been uploaded; candidate remains inactive. Confirmed existing local image binaries for recipes 011, 013 and 014 via GitHub fetch. Rechecked the individual Dassana Banarasi Dum Aloo page and refined recipe 015's inspiration note.",
-    "lastRunDate": "2026-12-19",
+    "note": "Run 12 (20 Dec 2026): generated and locally validated a distinct 1536x1024 WebP candidate for Bari Aloo Tofu (recipe 016); binary not uploaded. Opened and reviewed three individual culinary pages and updated recipe plus inspiration index.",
+    "lastRunDate": "2026-12-20",
     "exactLocalFilesAddedThisRun": 0,
     "similarLocalFilesAddedThisRun": 0,
-    "acceptedGeneratedAwaitingUpload": 8,
+    "acceptedGeneratedAwaitingUpload": 9,
     "heldOrRejectedGeneratedCandidates": 10,
     "uploadedGeneratedThisRun": 0
   },
@@ -3670,6 +3670,30 @@
       "bytes": 12698,
       "status": "ai-generated-local-validated-awaiting-upload",
       "activeOnSite": false
+    },
+    {
+      "recipeId": 16,
+      "filePath": null,
+      "imageUrl": null,
+      "creator": null,
+      "sourceUrl": null,
+      "licenseName": "AI-generated illustration (not a third-party licensed photograph)",
+      "licenseUrl": null,
+      "sourceTitle": "Bari Aloo Tofu — AI-generated illustration",
+      "match": "exact",
+      "status": "approved-ai-image-awaiting-binary-upload",
+      "activeOnSite": false,
+      "sourceType": "ai-generated",
+      "generatedOn": "2026-12-20",
+      "generationId": "22de39ff-4ea9-404a-aa6b-11665521c44d",
+      "localCandidate": {
+        "fileName": "016.webp",
+        "sha256": "931b9e2f4b74a061213f2710e1d4cfcc681516adb063bedfd2bc68e2462486fe",
+        "bytes": 253720,
+        "width": 1536,
+        "height": 1024
+      },
+      "note": "AI-generated illustrative image depicting Punjabi-style urad dal bari, potato and tofu in tomato-spice gravy; not a photograph of an actual cooked batch."
     }
   ]
 }
