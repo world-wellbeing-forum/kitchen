@@ -6359,6 +6359,29 @@
       "inspirationStatus": "researched-exact-page"
     },
     {
+      "id": "262",
+      "name": "Microwave Millet Moong Porridge",
+      "inspirationReferences": [
+        {
+          "site": "Siri's Food Lab",
+          "title": "Millet Khichdi | Millet Porridge",
+          "url": "https://sirisblog.com/2022/09/19/korra-moong-dal-khichdi/",
+          "note": "Reviewed the individual foxtail-millet and moong-dal porridge page for the grain-pulse pairing, soaking, soft porridge consistency, ginger-cumin seasoning and water adjustment as it thickens. Its stovetop pressure-cooker method informed the flavour and texture only; this Kitchen recipe's microwave timing and method remain independently developed.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed-2026-12-20"
+        },
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Bajra Khichdi Recipe (Pearl Millet Khichdi)",
+          "url": "https://www.vegrecipesofindia.com/bajra-khichdi-recipe/",
+          "note": "Reviewed the individual North Indian millet-and-moong khichdi page for grain preparation, cumin-ginger tempering, pulse timing and a soft, loose consistency. The source uses pearl millet and a pressure cooker; the Kitchen recipe uses barnyard or little millet and an independently developed microwave method.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed-2026-12-20"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "263",
       "name": "Microwave Mushroom Barley",
       "inspirationReferences": [
