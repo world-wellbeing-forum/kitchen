@@ -215,24 +215,44 @@
     "url": "/assets/images/recipes/014.webp"
   },
   "15": {
-    "creator": "Darekarpmanali",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "creator": null,
+    "license": "AI-generated illustration (not a third-party licensed photograph)",
+    "licenseUrl": null,
     "localFile": false,
     "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Dal_rice_with_dum_aloo_and_raw_salad.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Dal_rice_with_dum_aloo_and_raw_salad.jpg/960px-Dal_rice_with_dum_aloo_and_raw_salad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    "page": null,
+    "sourceType": "ai-generated",
+    "url": null,
+    "generatedOn": "2026-12-19",
+    "generationId": "e00e2579-6324-4f8b-a383-d789fc8f34a3",
+    "localCandidate": {
+      "fileName": "015.webp",
+      "sha256": "d792d65ac946d9d2ca4339cc551c6a12f895deb409026f882f27ca7fd23b2a7f",
+      "bytes": 12698,
+      "width": 320,
+      "height": 213
+    },
+    "note": "Light Dum Aloo with baby potatoes, tofu and light yogurt-spice gravy; AI-generated illustration, not an actual cooked-batch photograph. Candidate locally validated; binary upload pending."
   },
   "16": {
-    "creator": "Sanchak 2k15",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "creator": null,
+    "license": "AI-generated illustration (not a third-party licensed photograph)",
+    "licenseUrl": null,
     "localFile": false,
     "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Bari_Aloo_Pastu.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Bari_Aloo_Pastu.jpg/960px-Bari_Aloo_Pastu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    "page": null,
+    "sourceType": "ai-generated",
+    "url": null,
+    "generatedOn": "2026-12-20",
+    "generationId": "22de39ff-4ea9-404a-aa6b-11665521c44d",
+    "localCandidate": {
+      "fileName": "016.webp",
+      "sha256": "931b9e2f4b74a061213f2710e1d4cfcc681516adb063bedfd2bc68e2462486fe",
+      "bytes": 253720,
+      "width": 1536,
+      "height": 1024
+    },
+    "note": "Bari Aloo Tofu with Punjabi urad dal bari, potato and tofu in tomato-spice gravy; AI-generated illustration, not an actual cooked-batch photograph. Candidate locally validated; binary upload pending."
   },
   "18": {
     "creator": "Sahil tiwarie",
