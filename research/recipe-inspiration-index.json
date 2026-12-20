@@ -6150,6 +6150,21 @@
       "inspirationStatus": "researched-exact-page"
     },
     {
+      "id": "255",
+      "name": "Microwave Quinoa Veggie Bowl",
+      "inspirationReferences": [
+        {
+          "site": "West Coast Seeds",
+          "title": "Quinoa and Edamame Asian Flavoured Salad",
+          "url": "https://www.westcoastseeds.com/blogs/recipes/quinoa-and-edamame-asian-flavoured-salad",
+          "note": "Reviewed the individual recipe's microwave quinoa and edamame cooking, covered resting, and fresh vegetable assembly. Its pepper-carrot-green onion mix and sesame-soy-ginger dressing informed technique only; this Kitchen bowl retains its own broccoli, carrot and pea mix with lime-ginger dressing.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed-2026-12-20"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
+    },
+    {
       "id": "256",
       "name": "Microwave Oats Idli",
       "inspirationReferences": [
@@ -7182,5 +7197,5 @@
       "inspirationStatus": "researched-exact-page"
     }
   ],
-  "updatedOn": "2026-12-18"
+  "updatedOn": "2026-12-20"
 }
