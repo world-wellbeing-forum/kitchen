@@ -254,6 +254,26 @@
     },
     "note": "Bari Aloo Tofu with Punjabi urad dal bari, potato and tofu in tomato-spice gravy; AI-generated illustration, not an actual cooked-batch photograph. Candidate locally validated; binary upload pending."
   },
+  "17": {
+    "creator": null,
+    "license": "AI-generated illustration (not a third-party licensed photograph)",
+    "licenseUrl": null,
+    "localFile": false,
+    "match": "exact",
+    "page": null,
+    "sourceType": "ai-generated",
+    "url": null,
+    "generatedOn": "2026-12-21",
+    "generationId": "36ab9eb2-5388-4104-90b6-2a447b97df81",
+    "localCandidate": {
+      "fileName": "017.webp",
+      "sha256": "45bdb4edb6beee06d26b6503e375ffa0a5424cac549f0723c5b44b5f5fcf07a4",
+      "bytes": 395146,
+      "width": 1536,
+      "height": 1024
+    },
+    "note": "Bhindi Soy Masala with distinct okra pieces, tofu cubes and soy granules in tomato-spice masala; AI-generated illustration, not an actual cooked-batch photograph. Candidate validated locally; GitHub binary upload pending."
+  },
   "18": {
     "creator": "Sahil tiwarie",
     "license": "CC BY-SA 4.0",
