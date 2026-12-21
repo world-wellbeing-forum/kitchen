@@ -4,11 +4,11 @@
   "category": "Sabzi · Protein-forward",
   "servings": 2,
   "vegan": true,
-  "protein": 18,
-  "cal": 220,
-  "carbs": 22,
-  "fiber": 7,
-  "fat": 8,
+  "protein": 19,
+  "cal": 205,
+  "carbs": 21,
+  "fiber": 9,
+  "fat": 7,
   "prep": 12,
   "cook": 23,
   "mins": 35,
@@ -62,23 +62,66 @@
   "nutritionBreakdown": [
     {
       "ingredient": "Bhindi, 150 g per serving",
-      "basis": "USDA FoodData Central generic raw okra entry; raw edible weight",
-      "nutrition": "Approximate contribution; cooked yield and variety vary."
+      "caloriesKcal": 50,
+      "proteinG": 2.9,
+      "carbohydrateG": 11.2,
+      "fiberG": 4.8,
+      "fatG": 0.3,
+      "basis": "Approximate USDA FoodData Central generic raw okra values scaled to 150 g."
     },
     {
       "ingredient": "Firm tofu, 50 g per serving",
-      "basis": "USDA FoodData Central SR Legacy FDC 172475, tofu raw firm prepared with calcium sulfate",
-      "nutrition": "Scaled from the generic 100 g reference; brand and coagulant alter values."
+      "caloriesKcal": 72,
+      "proteinG": 8.6,
+      "carbohydrateG": 1.4,
+      "fiberG": 1.2,
+      "fatG": 4.4,
+      "basis": "USDA FoodData Central SR Legacy FDC 172475 scaled from 100 g."
     },
     {
-      "ingredient": "Dry soy granules, 12.5 g per serving",
-      "basis": "Generic textured soy protein; use package label where available",
-      "nutrition": "Brand-specific estimate; rehydration changes weight but not the dry ingredient's total nutrients."
+      "ingredient": "Dry textured soy granules, 12.5 g per serving",
+      "caloriesKcal": 42,
+      "proteinG": 6.3,
+      "carbohydrateG": 4.1,
+      "fiberG": 1.8,
+      "fatG": 0.2,
+      "basis": "Approximate generic textured soy protein; use the package label because brands vary."
     },
     {
-      "ingredient": "Tomato, onion, oil and spices",
-      "basis": "USDA FoodData Central generic ingredient entries and standard household measures",
-      "nutrition": "Approximate combined contribution; oil measured before cooking."
+      "ingredient": "Tomato, 60 g per serving",
+      "caloriesKcal": 11,
+      "proteinG": 0.5,
+      "carbohydrateG": 2.3,
+      "fiberG": 0.7,
+      "fatG": 0.1,
+      "basis": "Approximate USDA FoodData Central generic raw tomato values."
+    },
+    {
+      "ingredient": "Onion, 25 g per serving",
+      "caloriesKcal": 10,
+      "proteinG": 0.3,
+      "carbohydrateG": 2.3,
+      "fiberG": 0.4,
+      "fatG": 0,
+      "basis": "Approximate USDA FoodData Central generic raw onion values."
+    },
+    {
+      "ingredient": "Canola or mustard oil, 2.5 ml per serving",
+      "caloriesKcal": 20,
+      "proteinG": 0,
+      "carbohydrateG": 0,
+      "fiberG": 0,
+      "fatG": 2.3,
+      "basis": "Measured oil allocation; actual retained oil can vary."
+    },
+    {
+      "ingredient": "Ginger, spices and coriander",
+      "caloriesKcal": 5,
+      "proteinG": 0.4,
+      "carbohydrateG": 0.7,
+      "fiberG": 0.1,
+      "fatG": 0,
+      "basis": "Small estimated contribution from measured seasonings and herbs."
     }
   ],
   "nutritionReferences": [
@@ -101,5 +144,7 @@
   "nutritionStatus": "estimate",
   "imageStatus": "pending-licensed-dish-specific-image",
   "imagePath": null,
-  "inspirationStatus": "researched-exact-page"
+  "inspirationStatus": "researched-exact-page",
+  "calorieCalculation": "fiber-adjusted-atwater",
+  "nutritionNote": "Per-serving totals are approximate, rounded estimates derived from generic USDA FoodData Central entries for produce and firm tofu (FDC 172475), plus a generic textured-soy estimate; use the package label for soy granules. Values vary by brand, edible yield and retained oil. The energy estimate uses a fiber-adjusted Atwater calculation."
 }
