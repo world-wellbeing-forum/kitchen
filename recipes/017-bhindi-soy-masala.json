@@ -57,6 +57,14 @@
       "note": "Reviewed as a secondary comparison for preparing okra separately from a spiced gravy. Its yogurt-based sauce is not used; the Kitchen recipe remains vegan and uses its own soy additions.",
       "referenceType": "culinary-inspiration",
       "linkCheck": "opened-and-reviewed"
+    },
+    {
+      "site": "My Ginger Garlic Kitchen",
+      "title": "Bhindi Aloo Tofu Masala Recipe - Okra Potato Tofu Stir Fry",
+      "url": "https://www.mygingergarlickitchen.com/bhindi-tofu-masala-okra-tofu-stir-fry/",
+      "note": "Reviewed the individual okra-and-tofu recipe for separately roasting tofu, cooking okra before combining, and finishing the stir-fry with spices and acidity. The Kitchen version omits potato, adds rehydrated soy granules, and uses a separately sautéed low-oil tomato masala.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
     }
   ],
   "nutritionBreakdown": [
@@ -142,9 +150,21 @@
   "veganStatus": "Vegan as written; no dairy, egg or nuts.",
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "imageStatus": "pending-licensed-dish-specific-image",
+  "imageStatus": "pending-ai-generated-awaiting-upload",
   "imagePath": null,
   "inspirationStatus": "researched-exact-page",
   "calorieCalculation": "fiber-adjusted-atwater",
-  "nutritionNote": "Per-serving totals are approximate, rounded estimates derived from generic USDA FoodData Central entries for produce and firm tofu (FDC 172475), plus a generic textured-soy estimate; use the package label for soy granules. Values vary by brand, edible yield and retained oil. The energy estimate uses a fiber-adjusted Atwater calculation."
+  "nutritionNote": "Per-serving totals are approximate, rounded estimates derived from generic USDA FoodData Central entries for produce and firm tofu (FDC 172475), plus a generic textured-soy estimate; use the package label for soy granules. Values vary by brand, edible yield and retained oil. The energy estimate uses a fiber-adjusted Atwater calculation.",
+  "imageCandidate": {
+    "fileName": "017.webp",
+    "sourceType": "ai-generated",
+    "generatedOn": "2026-12-21",
+    "generationId": "36ab9eb2-5388-4104-90b6-2a447b97df81",
+    "sha256": "45bdb4edb6beee06d26b6503e375ffa0a5424cac549f0723c5b44b5f5fcf07a4",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 395146,
+    "format": "webp",
+    "note": "AI-generated illustrative image of bhindi (okra) with tofu cubes and soy granules in a North Indian tomato-spice masala; not a photograph of an actual cooked batch."
+  }
 }
