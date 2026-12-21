@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-20",
+  "updatedOn": "2026-12-21",
   "policy": "Every prior external image reference is retained here for audit. Only unique exact images with complete creator, source and licence metadata remain active on the site. filePath null means the image has not been mirrored locally.",
   "summary": {
     "recipeCount": 304,
@@ -13,15 +13,15 @@
     "metadataIncompleteRecords": 4,
     "recipesWithNoImageReferenceBeforeCleanup": 70,
     "pendingRecipesAfterCleanup": 147,
-    "generatedThisRun": 2,
+    "generatedThisRun": 1,
     "sourcedAndIndividuallyVerifiedThisRun": 0,
-    "validatedThisRun": 2,
+    "validatedThisRun": 1,
     "localFilesAddedThisRun": 0,
-    "note": "Run 12 (20 Dec 2026): generated and locally validated a distinct 1536x1024 WebP candidate for Bari Aloo Tofu (recipe 016); binary not uploaded. Opened and reviewed three individual culinary pages and updated recipe plus inspiration index.",
-    "lastRunDate": "2026-12-20",
+    "note": "Run 13 (21 Dec 2026): generated and locally validated a distinct 1536x1024 WebP candidate for recipe 017 Bhindi Soy Masala; binary upload pending. Opened and reviewed an individual okra-and-tofu recipe page and added it as culinary inspiration.",
+    "lastRunDate": "2026-12-21",
     "exactLocalFilesAddedThisRun": 0,
     "similarLocalFilesAddedThisRun": 0,
-    "acceptedGeneratedAwaitingUpload": 9,
+    "acceptedGeneratedAwaitingUpload": 10,
     "heldOrRejectedGeneratedCandidates": 10,
     "uploadedGeneratedThisRun": 0
   },
@@ -3694,6 +3694,28 @@
         "height": 1024
       },
       "note": "AI-generated illustrative image depicting Punjabi-style urad dal bari, potato and tofu in tomato-spice gravy; not a photograph of an actual cooked batch."
+    },
+    {
+      "recipeId": 17,
+      "filePath": null,
+      "creator": null,
+      "sourceUrl": null,
+      "licenseName": "AI-generated illustration (not a third-party licensed photograph)",
+      "licenseUrl": null,
+      "sourceType": "ai-generated",
+      "match": "exact",
+      "status": "ai-generated-candidate",
+      "activeOnSite": false,
+      "generatedOn": "2026-12-21",
+      "generationId": "36ab9eb2-5388-4104-90b6-2a447b97df81",
+      "localCandidate": {
+        "fileName": "017.webp",
+        "sha256": "45bdb4edb6beee06d26b6503e375ffa0a5424cac549f0723c5b44b5f5fcf07a4",
+        "bytes": 395146,
+        "width": 1536,
+        "height": 1024
+      },
+      "note": "AI-generated illustrative image of Bhindi Soy Masala; not a photograph of an actual cooked batch. Candidate validated locally; binary upload pending."
     }
   ]
 }
