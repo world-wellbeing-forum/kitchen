@@ -518,20 +518,21 @@
           "site": "Dassana's Veg Recipes",
           "title": "Bhindi Masala Recipe (Restaurant Style Okra Masala)",
           "url": "https://www.vegrecipesofindia.com/bhindi-masala/",
-          "note": "Separate sautéing of okra before combining with masala to manage moisture and retain shape; soy addition is original.",
+          "note": "Reviewed the individual North Indian page for drying and separately sautéing okra, onion-tomato masala, amchur and kasuri methi finishing. The Kitchen's measured tofu and soy-granule addition and its lower-oil formula are independently developed.",
           "referenceType": "culinary-inspiration",
-          "linkCheck": "loaded-ok"
+          "linkCheck": "opened-and-reviewed"
         },
         {
           "site": "Hebbars Kitchen",
-          "title": "bhindi curry recipe | shahi bhindi masala gravy | shahi bhindi sabzi",
-          "url": "https://hebbarskitchen.com/bhindi-curry-shahi-bhindi-masala-gravy/",
-          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "title": "dahi bhindi recipe | dahi wali bhindi recipe | okra yogurt gravy recipe",
+          "url": "https://hebbarskitchen.com/dahi-bhindi-recipe-dahi-wali-bhindi-recipe-okra-yogurt-gravy/",
+          "note": "Reviewed as a secondary comparison for preparing okra separately from a spiced gravy. Its yogurt-based sauce is not used; the Kitchen recipe remains vegan and uses its own soy additions.",
           "referenceType": "culinary-inspiration",
-          "linkCheck": "loaded-ok"
+          "linkCheck": "opened-and-reviewed"
         }
       ],
-      "inspirationStatus": "researched-exact-page"
+      "inspirationStatus": "researched-exact-page",
+      "note": "Reviewed exact North Indian bhindi masala and secondary okra-gravy pages for dry-okra handling and separate sautéing. The Kitchen recipe's measured tofu and soy-granule addition is original."
     },
     {
       "id": "018",
