@@ -1,49 +1,105 @@
 {
   "id": 17,
   "name": "Bhindi Soy Masala",
-  "category": "Sabzi",
+  "category": "Sabzi · Protein-forward",
   "servings": 2,
   "vegan": true,
-  "protein": 15,
-  "cal": 180,
-  "carbs": 17,
+  "protein": 18,
+  "cal": 220,
+  "carbs": 22,
   "fiber": 7,
-  "fat": 7,
-  "prep": 9,
-  "cook": 16,
-  "mins": 25,
+  "fat": 8,
+  "prep": 12,
+  "cook": 23,
+  "mins": 35,
   "ingredients": [
-    "300 g bhindi",
-    "½ cup cooked soy granules",
-    "1 tomato",
-    "Jeera, amchur, coriander and 1 tsp oil"
+    "300 g tender bhindi (okra), rinsed, completely dried and cut into 2 cm pieces",
+    "100 g firm tofu, pressed briefly and cut into small cubes",
+    "25 g dry soy granules, rehydrated in hot water for 8–10 minutes, drained and squeezed",
+    "1 tsp (5 ml) canola or mustard oil, divided",
+    "½ small onion (about 50 g), finely chopped",
+    "1 medium tomato (about 120 g), finely chopped",
+    "1 tsp (5 g) grated fresh ginger",
+    "½ tsp cumin seeds",
+    "¼ tsp turmeric",
+    "1 tsp ground coriander",
+    "¼ tsp Kashmiri chilli powder, or to taste",
+    "½ tsp amchur (dry mango powder)",
+    "¼ tsp garam masala",
+    "Pinch of hing, optional; check that the product is wheat-free if needed",
+    "2 tbsp chopped fresh coriander",
+    "1–2 tsp water as needed; modest salt"
   ],
   "steps": [
-    "Wash and dry bhindi thoroughly; slice.",
-    "Cook in a non-stick pan.",
-    "Add tomato and spices.",
-    "Stir in soy granules and cook uncovered until tender."
+    "Rinse the bhindi, spread it on a clean towel and dry completely before trimming and cutting; surface moisture can increase stickiness.",
+    "Rehydrate the soy granules in hot water for 8–10 minutes. Drain and squeeze well. Pat the tofu dry and cut it into small cubes.",
+    "Heat half the measured oil in a wide heavy pan over medium heat. Add the bhindi in a single layer and sauté, turning occasionally, until tender with a few browned spots, about 7–9 minutes. Transfer to a plate.",
+    "Add the remaining oil to the same pan. Add cumin seeds and let them sizzle briefly, then add onion and cook until softened, using a teaspoon of water if the pan begins to catch.",
+    "Stir in ginger, hing, turmeric, coriander and chilli powder. Add the tomato and cook until soft and pulpy, about 4–5 minutes.",
+    "Add amchur and garam masala with a splash of water to loosen the masala. Fold in the squeezed soy granules and tofu; cook gently for 3–4 minutes so the tofu heats through.",
+    "Return the sautéed bhindi to the pan and fold gently to coat without breaking the pods. Cook uncovered for 2–3 minutes; adjust salt and finish with fresh coriander.",
+    "Serve as a sabzi with a measured portion of roti or grain and a separate non-starchy vegetable or salad. Count the soy granules and any roti or grain as carbohydrate contributors."
   ],
-  "note": "Bhindi adds fibre; soy granules add protein.",
+  "note": "A home-style North Indian bhindi masala with a separate okra sauté to help the pieces hold their shape, plus tofu and soy granules for a more substantial protein contribution. Vegan as written. The soy granules and any roti or grain served alongside contribute carbohydrate and should be included in the meal portion. Nutrition values are approximate and depend on tofu and soy-granule brands.",
   "inspirationReferences": [
     {
       "site": "Dassana's Veg Recipes",
       "title": "Bhindi Masala Recipe (Restaurant Style Okra Masala)",
       "url": "https://www.vegrecipesofindia.com/bhindi-masala/",
-      "note": "Separate sautéing of okra before combining with masala to manage moisture and retain shape; soy addition is original.",
+      "note": "Reviewed the individual North Indian page for drying and separately sautéing okra, onion-tomato masala, amchur and kasuri methi finishing. The Kitchen's measured tofu and soy-granule addition and its lower-oil formula are independently developed.",
       "referenceType": "culinary-inspiration",
-      "linkCheck": "loaded-ok"
+      "linkCheck": "opened-and-reviewed"
     },
     {
       "site": "Hebbars Kitchen",
-      "title": "bhindi curry recipe | shahi bhindi masala gravy | shahi bhindi sabzi",
-      "url": "https://hebbarskitchen.com/bhindi-curry-shahi-bhindi-masala-gravy/",
-      "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+      "title": "dahi bhindi recipe | dahi wali bhindi recipe | okra yogurt gravy recipe",
+      "url": "https://hebbarskitchen.com/dahi-bhindi-recipe-dahi-wali-bhindi-recipe-okra-yogurt-gravy/",
+      "note": "Reviewed as a secondary comparison for preparing okra separately from a spiced gravy. Its yogurt-based sauce is not used; the Kitchen recipe remains vegan and uses its own soy additions.",
       "referenceType": "culinary-inspiration",
-      "linkCheck": "loaded-ok"
+      "linkCheck": "opened-and-reviewed"
     }
   ],
+  "nutritionBreakdown": [
+    {
+      "ingredient": "Bhindi, 150 g per serving",
+      "basis": "USDA FoodData Central generic raw okra entry; raw edible weight",
+      "nutrition": "Approximate contribution; cooked yield and variety vary."
+    },
+    {
+      "ingredient": "Firm tofu, 50 g per serving",
+      "basis": "USDA FoodData Central SR Legacy FDC 172475, tofu raw firm prepared with calcium sulfate",
+      "nutrition": "Scaled from the generic 100 g reference; brand and coagulant alter values."
+    },
+    {
+      "ingredient": "Dry soy granules, 12.5 g per serving",
+      "basis": "Generic textured soy protein; use package label where available",
+      "nutrition": "Brand-specific estimate; rehydration changes weight but not the dry ingredient's total nutrients."
+    },
+    {
+      "ingredient": "Tomato, onion, oil and spices",
+      "basis": "USDA FoodData Central generic ingredient entries and standard household measures",
+      "nutrition": "Approximate combined contribution; oil measured before cooking."
+    }
+  ],
+  "nutritionReferences": [
+    {
+      "site": "USDA FoodData Central",
+      "title": "Tofu, raw, firm, prepared with calcium sulfate (FDC 172475)",
+      "url": "https://fdc.nal.usda.gov/food-details/172475/nutrients",
+      "note": "Reference composition for firm tofu; recipe values are scaled to the measured 50 g per serving and remain approximate."
+    },
+    {
+      "site": "USDA FoodData Central",
+      "title": "FoodData Central",
+      "url": "https://fdc.nal.usda.gov/",
+      "note": "Generic ingredient composition reference for raw okra, tomato, onion and oil; product labels should be used for branded textured soy protein."
+    }
+  ],
+  "adaptationNotes": "For a soy-free version, omit tofu and soy granules and serve with a separately prepared pulse portion; recalculate nutrition. For less heat, reduce chilli. If avoiding onion or garlic, this recipe already uses no garlic; omit onion and use a pinch of hing if suitable. Keep the bhindi fully dry before cutting.",
+  "veganStatus": "Vegan as written; no dairy, egg or nuts.",
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
-  "inspirationStatus": "verified-individual-references"
+  "imageStatus": "pending-licensed-dish-specific-image",
+  "imagePath": null,
+  "inspirationStatus": "researched-exact-page"
 }
