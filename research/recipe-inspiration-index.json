@@ -550,17 +550,25 @@
           "site": "Dassana's Veg Recipes",
           "title": "Gatte Ki Sabji Recipe (Besan Ki Sabji)",
           "url": "https://www.vegrecipesofindia.com/gatte-ki-sabji-recipe/",
-          "note": "Rajasthani besan dumpling shaping, boiling until set and simmering in curry; our protein-forward gravy variation is original.",
+          "note": "Reviewed the individual Rajasthani recipe for kneading and shaping seasoned besan logs, boiling and slicing the dumplings, and simmering them in a spiced yogurt gravy. The Kitchen version incorporates mashed tofu into the gatte and uses its own measured, protein-forward formula.",
           "referenceType": "culinary-inspiration",
-          "linkCheck": "loaded-ok"
+          "linkCheck": "opened-and-reviewed"
         },
         {
           "site": "Hebbars Kitchen",
           "title": "gatte ki sabji recipe | gatte ki sabzi recipe | besan ke gatte recipe",
           "url": "https://hebbarskitchen.com/gatte-ki-sabji-recipe-gatte-ki-sabzi/",
-          "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+          "note": "Reviewed the individual step-by-step page for cylindrical besan dumpling shaping, boiling until they float, slicing, and finishing in a yogurt-based curry. Its richer seasoning and fat quantities are not copied.",
           "referenceType": "culinary-inspiration",
-          "linkCheck": "loaded-ok"
+          "linkCheck": "opened-and-reviewed"
+        },
+        {
+          "site": "Archana's Kitchen",
+          "title": "No Onion No Garlic Rajasthani Gatte Ki Kadhi Recipe",
+          "url": "https://www.archanaskitchen.com/recipe/no-onion-no-garlic-rajasthani-gatte-ki-kadhi-recipe",
+          "note": "Reviewed as a regional comparison for Rajasthani yogurt kadhi, spiced gram-flour dumplings and mustard-cumin-curry-leaf tempering. The Kitchen recipe keeps its own tofu-enriched dumpling mixture and seasoning.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
         }
       ],
       "inspirationStatus": "researched-exact-page"
