@@ -5,13 +5,13 @@ An initiative of **World Wellbeing Forum**
 
 Traditional wisdom. Modern nutrition. A healthier world.
 
-A collection of 300 plant-forward vegetarian and vegan recipes and kitchen resources, inspired by Ayurvedic and regional Indian home-cooking traditions and designed for modern life: protein-rich, fibre-rich, nut-free, egg-free, with measured unsaturated oil and no added sugar.
+A collection of 305 plant-forward vegetarian and vegan recipes and kitchen resources, inspired by Ayurvedic and regional Indian home-cooking traditions and designed for modern life: protein-rich, fibre-rich, nut-free, egg-free, with measured unsaturated oil and no added sugar.
 
 Live site: https://kitchen.worldwellbeingforum.com
 
 ## What is on the site
 - **14 collection pages**: Uttar Pradesh home classics, morning meals, soups, sabzi and curry, paneer and tofu, dals, grains and millets, bowls, snacks and chaat, oven, air-fryer, microwave, world dishes and sweets.
-- **300 recipe pages**, each with ingredients, a method written for its appliance, estimated nutrition, the six tastes (shad rasa) found in the dish, and cooking-inspiration links.
+- **305 recipe pages**, each with ingredients, a method written for its appliance, estimated nutrition, the six tastes (shad rasa) found in the dish, and cooking-inspiration links.
 - **Kitchen Wisdom**: the six tastes, the spice shelf, the rhythm of the day and eating with the seasons.
 - **Browse and search**, plus a **weekly planner, shopping list and protein tracker** (saved in the visitor's browser only).
 
@@ -35,7 +35,7 @@ Vegan recipes contain no animal-derived ingredients. Vegetarian recipes may incl
 ## Develop
 ```bash
 npm run validate     # check all recipes
-npm run build        # generate dist/ (home, collections, 300 recipe pages, browse, wisdom, planner, about)
+npm run build        # generate dist/ (home, collections, 305 recipe pages, browse, wisdom, planner, about)
 npm run dev          # build and preview with Wrangler
 ```
 
