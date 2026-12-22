@@ -3717,5 +3717,29 @@
       },
       "note": "AI-generated illustrative image of Bhindi Soy Masala; not a photograph of an actual cooked batch. Candidate validated locally; binary upload pending."
     }
+  ],
+  "images": [
+    {
+      "recipeId": 18,
+      "filePath": null,
+      "creator": null,
+      "sourceUrl": null,
+      "licenseName": "AI-generated illustration (not a third-party licensed photograph)",
+      "licenseUrl": null,
+      "sourceType": "ai-generated",
+      "match": "exact",
+      "status": "ai-generated-candidate-binary-pending",
+      "activeOnSite": false,
+      "generatedOn": "2026-12-22",
+      "generationId": "62db0c18-c6e3-4ecf-9099-38196af2898e",
+      "localCandidate": {
+        "fileName": "018.webp",
+        "sha256": "52a722c95aa67b14e6fde61e267ab39971affb7766bd7694e9fd67b1cfd7b413",
+        "bytes": 38764,
+        "width": 639,
+        "height": 426
+      },
+      "note": "AI-generated illustrative image depicting Protein Gatte Curry with besan-tofu dumpling slices in yogurt-spice gravy; not a photograph of an actual cooked batch. Candidate validated locally; binary upload pending."
+    }
   ]
 }
