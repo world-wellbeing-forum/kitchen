@@ -13,8 +13,8 @@
     "Contains soy and wheat/gluten. Check packaged sattu, soy yogurt and asafoetida for cross-contact and added ingredients."
   ],
   "protein": 34,
-  "cal": 503,
-  "carbs": 62,
+  "cal": 496,
+  "carbs": 60,
   "fiber": 12,
   "fat": 16,
   "saturatedFat": 2.4,
@@ -76,7 +76,7 @@
   ],
   "veganOption": "The recipe is vegan as written: the raita uses tofu and unsweetened soy yogurt, and the tawa uses measured canola oil rather than ghee. For a dairy vegetarian version, plain low-fat curd may replace the soy yogurt, but the nutrition estimate will change.",
   "servingGuidance": "Serve one paratha with the measured tofu-cucumber raita and a generous portion of non-starchy vegetables. Count both atta and sattu as carbohydrate foods, while recognizing that sattu also contributes protein and fibre. A practical plate can place about half the plate with non-starchy vegetables and divide the remaining space between the paratha/other carbohydrate foods and protein foods, adapting portions to individual needs.",
-  "nutritionMethod": "Approximate per-serving ingredient estimates are scaled from generic USDA FoodData Central composition for whole-wheat flour, firm tofu, cucumber, onion and oils; roasted chana sattu is estimated from roasted chickpea/gram flour composition and should be replaced with the package label when available; soy-yogurt values vary substantially by brand. The ingredient estimates are rounded and checked using a fibre-adjusted Atwater calculation. These are not laboratory measurements.",
+  "nutritionMethod": "Approximate per-serving ingredient-level values are scaled from generic USDA FoodData Central composition for whole-wheat flour, firm tofu, cucumber, onion and vegetable oils; roasted chana sattu is estimated from roasted chickpea/gram flour composition and should be replaced with the package label when available; soy-yogurt values vary by brand. Rounded ingredient estimates are checked using a fibre-adjusted Atwater calculation. These are not laboratory measurements.",
   "nutritionStatus": "ingredient-level estimate; not laboratory-tested",
   "editorialStatus": "draft-requires-kitchen-testing",
   "testingStatus": "not-kitchen-tested",
@@ -125,5 +125,79 @@
       "note": "Informs dietary variety, pulse-and-cereal portions, vegetables and moderation in added oils."
     }
   ],
-  "originalDevelopment": true
+  "originalDevelopment": true,
+  "nutritionBreakdown": [
+    {
+      "ingredient": "Whole-wheat atta, 45 g per serving",
+      "caloriesKcal": 153,
+      "proteinG": 5.9,
+      "carbohydrateG": 32.4,
+      "fiberG": 4.8,
+      "fatG": 1.1,
+      "basis": "Approximate USDA FoodData Central generic whole-wheat flour values scaled to 45 g."
+    },
+    {
+      "ingredient": "Roasted chana sattu, 30 g per serving",
+      "caloriesKcal": 116,
+      "proteinG": 6.6,
+      "carbohydrateG": 17.4,
+      "fiberG": 3.3,
+      "fatG": 1.8,
+      "basis": "Approximate roasted chickpea/gram flour composition; use the specific sattu package label where available."
+    },
+    {
+      "ingredient": "Firm tofu, 100 g per serving",
+      "caloriesKcal": 144,
+      "proteinG": 17.3,
+      "carbohydrateG": 2.8,
+      "fiberG": 2.3,
+      "fatG": 8.7,
+      "basis": "Approximate USDA FoodData Central firm-tofu entry scaled to 100 g; calcium-set and other brands vary."
+    },
+    {
+      "ingredient": "Plain unsweetened soy yogurt, 75 g per serving",
+      "caloriesKcal": 38,
+      "proteinG": 3,
+      "carbohydrateG": 2.5,
+      "fiberG": 0.6,
+      "fatG": 2,
+      "basis": "Generic unsweetened soy-yogurt estimate; replace with the product label because formulations vary."
+    },
+    {
+      "ingredient": "Cucumber, 50 g per serving",
+      "caloriesKcal": 8,
+      "proteinG": 0.3,
+      "carbohydrateG": 1.8,
+      "fiberG": 0.3,
+      "fatG": 0.1,
+      "basis": "Approximate USDA FoodData Central raw cucumber values scaled to 50 g."
+    },
+    {
+      "ingredient": "Mustard and canola oils, 2.5 ml combined per serving",
+      "caloriesKcal": 20,
+      "proteinG": 0,
+      "carbohydrateG": 0,
+      "fiberG": 0,
+      "fatG": 2.3,
+      "basis": "Measured total oil allocation across the batch; actual retained oil can vary."
+    },
+    {
+      "ingredient": "Onion, 15 g per serving",
+      "caloriesKcal": 6,
+      "proteinG": 0.2,
+      "carbohydrateG": 1.4,
+      "fiberG": 0.3,
+      "fatG": 0,
+      "basis": "Approximate USDA FoodData Central raw onion values scaled to 15 g."
+    },
+    {
+      "ingredient": "Ginger, chilli, coriander, lemon and spices",
+      "caloriesKcal": 11,
+      "proteinG": 0.7,
+      "carbohydrateG": 1.7,
+      "fiberG": 0.6,
+      "fatG": 0.1,
+      "basis": "Small estimated contribution from measured aromatics, herbs and spices."
+    }
+  ]
 }
