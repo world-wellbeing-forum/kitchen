@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-21",
+  "updatedOn": "2026-12-22",
   "policy": "Every prior external image reference is retained here for audit. Only unique exact images with complete creator, source and licence metadata remain active on the site. filePath null means the image has not been mirrored locally.",
   "summary": {
-    "recipeCount": 304,
+    "recipeCount": 305,
     "originalImageReferences": 231,
     "activeUniqueExactImages": 157,
     "uniqueExactImageSources": 163,
@@ -17,11 +17,11 @@
     "sourcedAndIndividuallyVerifiedThisRun": 0,
     "validatedThisRun": 1,
     "localFilesAddedThisRun": 0,
-    "note": "Run 13 (21 Dec 2026): generated and locally validated a distinct 1536x1024 WebP candidate for recipe 017 Bhindi Soy Masala; binary upload pending. Opened and reviewed an individual okra-and-tofu recipe page and added it as culinary inspiration.",
-    "lastRunDate": "2026-12-21",
+    "note": "Run 14 (22 Dec 2026): generated and locally validated a distinct 639x426 WebP candidate for recipe 018 Protein Gatte Curry; binary upload pending. Reviewed individual recipe pages from Dassana's Veg Recipes, Hebbars Kitchen and Archana's Kitchen and recorded their specific culinary contributions.",
+    "lastRunDate": "2026-12-22",
     "exactLocalFilesAddedThisRun": 0,
     "similarLocalFilesAddedThisRun": 0,
-    "acceptedGeneratedAwaitingUpload": 10,
+    "acceptedGeneratedAwaitingUpload": 11,
     "heldOrRejectedGeneratedCandidates": 10,
     "uploadedGeneratedThisRun": 0
   },
@@ -211,20 +211,6 @@
       ],
       "status": "duplicate-source-unassigned-pending",
       "activeOnSite": false
-    },
-    {
-      "recipeId": 18,
-      "filePath": null,
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Daal_baati_and_gatte_ki_sabji.jpg/960px-Daal_baati_and_gatte_ki_sabji.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "creator": "Sahil tiwarie",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Daal_baati_and_gatte_ki_sabji.jpg",
-      "licenseName": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "sourceTitle": "Daal baati and gatte ki sabji",
-      "match": "exact",
-      "duplicateSourceRecipeIds": [],
-      "status": "active-exact-metadata-present-not-reverified-this-run",
-      "activeOnSite": true
     },
     {
       "recipeId": 20,
@@ -3716,9 +3702,7 @@
         "height": 1024
       },
       "note": "AI-generated illustrative image of Bhindi Soy Masala; not a photograph of an actual cooked batch. Candidate validated locally; binary upload pending."
-    }
-  ],
-  "images": [
+    },
     {
       "recipeId": 18,
       "filePath": null,
