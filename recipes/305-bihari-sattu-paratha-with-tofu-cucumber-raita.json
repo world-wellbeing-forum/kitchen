@@ -1,0 +1,129 @@
+{
+  "id": 305,
+  "name": "Bihari Sattu Paratha with Tofu-Cucumber Raita",
+  "category": "Bihari Breakfast & Breads",
+  "cuisine": "Bihari; Eastern Indian home cooking",
+  "region": "Bihar and eastern Uttar Pradesh, India",
+  "servings": 4,
+  "portionSize": "1 medium stuffed paratha with approximately 100 g tofu-cucumber raita per serving; 4 servings total",
+  "vegan": true,
+  "eggFree": true,
+  "nutFree": true,
+  "allergens": [
+    "Contains soy and wheat/gluten. Check packaged sattu, soy yogurt and asafoetida for cross-contact and added ingredients."
+  ],
+  "protein": 34,
+  "cal": 503,
+  "carbs": 62,
+  "fiber": 12,
+  "fat": 16,
+  "saturatedFat": 2.4,
+  "calorieCalculation": "fiber-adjusted-atwater",
+  "prep": 25,
+  "cook": 20,
+  "mins": 45,
+  "activeTimeMinutes": 45,
+  "totalElapsedMinutes": 45,
+  "totalElapsedLabel": "45 minutes, including dough rest",
+  "totalTime": "45 minutes",
+  "methodLabel": "Stovetop tawa method",
+  "equipment": [
+    "Kitchen scale and measuring spoons",
+    "Mixing bowls",
+    "Rolling pin and board",
+    "Flat iron or heavy tawa",
+    "Wide spatula",
+    "Small blender or immersion blender for raita"
+  ],
+  "ingredients": [
+    "180 g whole-wheat atta",
+    "120 g roasted black-chana flour (sattu), plain and unsweetened",
+    "150 ml water for dough, plus 1–2 tbsp as needed for filling",
+    "60 g onion, very finely chopped",
+    "12 g fresh ginger, finely grated",
+    "8 g green chilli, finely chopped, or to taste",
+    "15 g fresh coriander leaves, finely chopped",
+    "½ tsp ajwain (carom seeds), lightly crushed",
+    "½ tsp kalonji (nigella seeds)",
+    "1 tsp amchur (dry mango powder), or 1 tbsp lemon juice",
+    "5 ml mustard oil for the filling",
+    "5 ml canola oil for cooking the parathas, measured for the full batch",
+    "½ tsp fine salt, or to taste",
+    "400 g firm tofu, drained and patted dry, for the raita",
+    "150 g plain unsweetened soy yogurt",
+    "200 g cucumber, finely grated and squeezed lightly",
+    "½ tsp roasted cumin powder for the raita",
+    "1 tbsp lemon juice for the raita",
+    "2 tbsp chopped coriander or mint for the raita"
+  ],
+  "steps": [
+    "Put the atta and a small pinch of the measured salt in a bowl. Add the water gradually and knead to a soft, smooth dough, about 5–7 minutes. Cover and rest for 15 minutes while preparing the filling and raita.",
+    "For the filling, combine sattu, onion, ginger, green chilli, coriander, ajwain, kalonji, amchur and the remaining salt. Drizzle in the measured mustard oil. Sprinkle water a teaspoon at a time, mixing with fingertips until the filling is moist and holds when pressed but remains crumbly rather than pasty.",
+    "For the raita, blend the tofu with the soy yogurt and lemon juice until creamy. Fold in the squeezed cucumber, roasted cumin and coriander or mint. Chill while cooking the parathas; loosen with a spoonful of water if needed. This is a modern vegan accompaniment, not a traditional claim about the paratha itself.",
+    "Divide the dough into four equal balls and the filling into four portions. Lightly dust one dough ball and roll to a circle about 10 cm across. Place one portion of filling in the centre, gather the edges over it and pinch firmly to seal.",
+    "Flatten the sealed ball gently, dust lightly and roll into a medium circle about 15–16 cm across. Use light, even pressure so the sattu filling does not break through. Patch any small crack with a little dough and dusting flour.",
+    "Heat a tawa over medium heat. Place one paratha on the dry hot surface. Cook until the upper surface loses its raw sheen and small bubbles appear, about 45–60 seconds, then turn.",
+    "Brush or spread a little of the measured canola oil on the cooked side, turn again and lightly oil the second side. Cook, turning as needed and pressing the edges gently, until both sides have golden-brown spots and the centre is cooked through. Repeat with the remaining parathas, dividing the full 5 ml oil across the batch.",
+    "Serve one hot paratha with a portion of tofu-cucumber raita and extra non-starchy vegetables. Count both the whole-wheat atta and roasted-chana sattu as carbohydrate contributors; the raita contributes protein and some carbohydrate. Avoid automatically adding rice or another roti to the same meal."
+  ],
+  "note": "A Bihari and eastern Uttar Pradesh breakfast flatbread built around roasted chana sattu, ajwain, nigella, mustard oil and a tangy herb filling. This Kitchen version uses a measured amount of oil and pairs one paratha with a tofu–soy-yogurt cucumber raita for a higher-protein vegan meal. The raita is an original modern accompaniment; the recipe does not claim that all traditional household versions are vegan.",
+  "adaptationNotes": [
+    "For a no-onion version, omit the onion and add a little extra coriander and lemon; add water sparingly so the filling remains crumbly.",
+    "For a milder filling, reduce the green chilli and use amchur for tang.",
+    "If soy is unsuitable, omit the tofu raita and serve with plain low-fat dairy yogurt or another suitable protein-rich accompaniment; recalculate nutrition for the substitution.",
+    "The whole-wheat dough and sattu are both carbohydrate contributors. The sattu also supplies protein and fibre; it is not a carbohydrate-free filling.",
+    "Keep the filling only slightly moist. Excess water can make the paratha split during rolling."
+  ],
+  "veganOption": "The recipe is vegan as written: the raita uses tofu and unsweetened soy yogurt, and the tawa uses measured canola oil rather than ghee. For a dairy vegetarian version, plain low-fat curd may replace the soy yogurt, but the nutrition estimate will change.",
+  "servingGuidance": "Serve one paratha with the measured tofu-cucumber raita and a generous portion of non-starchy vegetables. Count both atta and sattu as carbohydrate foods, while recognizing that sattu also contributes protein and fibre. A practical plate can place about half the plate with non-starchy vegetables and divide the remaining space between the paratha/other carbohydrate foods and protein foods, adapting portions to individual needs.",
+  "nutritionMethod": "Approximate per-serving ingredient estimates are scaled from generic USDA FoodData Central composition for whole-wheat flour, firm tofu, cucumber, onion and oils; roasted chana sattu is estimated from roasted chickpea/gram flour composition and should be replaced with the package label when available; soy-yogurt values vary substantially by brand. The ingredient estimates are rounded and checked using a fibre-adjusted Atwater calculation. These are not laboratory measurements.",
+  "nutritionStatus": "ingredient-level estimate; not laboratory-tested",
+  "editorialStatus": "draft-requires-kitchen-testing",
+  "testingStatus": "not-kitchen-tested",
+  "image": null,
+  "imagePath": null,
+  "imageStatus": "pending-no-licensed-dish-specific-photo",
+  "imageCredit": null,
+  "inspirationStatus": "researched-exact-page",
+  "inspirationReferences": [
+    {
+      "site": "Dassana's Veg Recipes",
+      "title": "Sattu Paratha (Roasted Chana Flour Stuffed Flatbread)",
+      "url": "https://www.vegrecipesofindia.com/sattu-paratha/",
+      "note": "Reviewed the individual Bihari sattu-paratha page for roasted chana flour as the filling base, the regional use of ajwain, nigella, mustard oil and pickle masala, the slightly moist crumbly stuffing, gentle sealing and tawa cooking. This Kitchen version uses a measured whole-wheat dough and oil, and adds a tofu–soy-yogurt cucumber raita as an original protein-forward accompaniment; its formula and instructions are independently written.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed"
+    }
+  ],
+  "nutritionReferences": [
+    {
+      "publisher": "USDA FoodData Central",
+      "title": "FoodData Central — generic whole-wheat flour, firm tofu, cucumber, onion and vegetable oil entries",
+      "url": "https://fdc.nal.usda.gov/",
+      "referenceType": "ingredient-nutrition-data",
+      "note": "Generic ingredient composition used for scaled estimates. Firm tofu and soy-yogurt values depend on product formulation; use the actual package label when available."
+    },
+    {
+      "publisher": "ICMR-National Institute of Nutrition",
+      "title": "Indian Food Composition Tables 2017",
+      "url": "https://nin.res.in/ebooks/IFCT2017_16122024.pdf",
+      "referenceType": "ingredient-nutrition-data",
+      "note": "Indian ingredient-composition reference consulted for gram and cereal foods; sattu values remain an approximation because roasting and brand formulations vary."
+    },
+    {
+      "publisher": "American Diabetes Association",
+      "title": "Plan Your Diabetes Plate",
+      "url": "https://diabetes.org/food-nutrition/meal-planning",
+      "referenceType": "dietary-guidance",
+      "note": "Used as a flexible visual framework for non-starchy vegetables, protein foods and carbohydrate foods; atta and sattu are both counted as carbohydrate contributors."
+    },
+    {
+      "publisher": "ICMR-National Institute of Nutrition",
+      "title": "Dietary Guidelines for Indians (2024)",
+      "url": "https://nin.res.in/dietaryguidelines/pdfjs/locale/DGI_2024.pdf",
+      "referenceType": "dietary-guidance",
+      "note": "Informs dietary variety, pulse-and-cereal portions, vegetables and moderation in added oils."
+    }
+  ],
+  "originalDevelopment": true
+}
