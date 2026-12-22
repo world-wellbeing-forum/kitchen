@@ -184,7 +184,7 @@ write('about/index.html',layout({title:'Our approach | World Wellbeing Kitchen',
 // home
 const featured=['palak-tofu','light-dal-makhani','baked-falafel-with-yogurt-dip','moong-dal-chilla','mulligatawny-lentil-soup','air-fryer-gobi-and-tofu-65'].map(s=>bySlug[s]).filter(Boolean);
 const vegan=recipes.filter(r=>r.vegan).length,hp=recipes.filter(r=>r.protein>=15).length;
-write('index.html',layout({title:'World Wellbeing Kitchen | Traditional home cooking, redesigned for modern life',desc:'300 plant-forward recipes inspired by Indian home-cooking traditions and designed for modern life: high protein, fibre-rich, nut-free, egg-free, no added sugar.',depth:0,canonical:'/',
+write('index.html',layout({title:'World Wellbeing Kitchen | Traditional home cooking, redesigned for modern life',desc:'305 plant-forward recipes inspired by Indian home-cooking traditions and designed for modern life: high protein, fibre-rich, nut-free, egg-free, no added sugar.',depth:0,canonical:'/',
  body:`<section class="hero"><div class="wrap"><div><span class="eyebrow">Home cooking · Tradition · Modern life</span><h1>Traditional wisdom,<br><em style="color:var(--terracotta)">redesigned for today.</em></h1>
 <p class="lead">A collection of plant-forward recipes and kitchen resources inspired by Ayurvedic and regional home-cooking traditions, built for people with busy lives: protein-rich, fibre-rich, nut-free and made with very little oil.</p>
 <div class="hero-actions"><a class="btn primary" href="collections/">Explore the collections</a><a class="btn" href="kitchen-wisdom/">Kitchen Wisdom</a></div>
