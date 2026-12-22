@@ -7219,7 +7219,22 @@
         }
       ],
       "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "305",
+      "name": "Bihari Sattu Paratha with Tofu-Cucumber Raita",
+      "inspirationReferences": [
+        {
+          "site": "Dassana's Veg Recipes",
+          "title": "Sattu Paratha (Roasted Chana Flour Stuffed Flatbread)",
+          "url": "https://www.vegrecipesofindia.com/sattu-paratha/",
+          "note": "Reviewed the individual Bihari sattu-paratha page for roasted chana flour as the filling base, the regional use of ajwain, nigella, mustard oil and pickle masala, the slightly moist crumbly stuffing, gentle sealing and tawa cooking. This Kitchen version uses a measured whole-wheat dough and oil, and adds a tofu–soy-yogurt cucumber raita as an original protein-forward accompaniment; its formula and instructions are independently written.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
     }
   ],
-  "updatedOn": "2026-12-20"
+  "updatedOn": "2026-12-22"
 }
