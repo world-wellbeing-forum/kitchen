@@ -275,14 +275,20 @@
     "note": "Bhindi Soy Masala with distinct okra pieces, tofu cubes and soy granules in tomato-spice masala; AI-generated illustration, not an actual cooked-batch photograph. Candidate validated locally; GitHub binary upload pending."
   },
   "18": {
-    "creator": "Sahil tiwarie",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "creator": null,
+    "license": "AI-generated illustration (not a third-party licensed photograph)",
+    "licenseUrl": null,
     "localFile": false,
     "match": "exact",
-    "page": "https://commons.wikimedia.org/wiki/File:Daal_baati_and_gatte_ki_sabji.jpg",
-    "sourceType": "commons",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Daal_baati_and_gatte_ki_sabji.jpg/960px-Daal_baati_and_gatte_ki_sabji.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    "sourceType": "ai-generated",
+    "generationId": "62db0c18-c6e3-4ecf-9099-38196af2898e",
+    "generatedOn": "2026-12-22",
+    "candidateFile": "018.webp",
+    "sha256": "52a722c95aa67b14e6fde61e267ab39971affb7766bd7694e9fd67b1cfd7b413",
+    "width": 639,
+    "height": 426,
+    "bytes": 38764,
+    "status": "candidate-binary-pending"
   },
   "20": {
     "creator": "Gannu03",
