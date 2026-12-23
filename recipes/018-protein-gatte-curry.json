@@ -1,36 +1,76 @@
 {
   "id": 18,
   "name": "Protein Gatte Curry",
-  "category": "Protein specials",
+  "category": "Rajasthani curry · Protein-forward",
+  "cuisine": "Rajasthani; Western Indian home cooking",
+  "region": "Rajasthan, India",
   "servings": 2,
+  "portionSize": "One portion of tofu-besan gatte with yogurt gravy; serve with a separately portioned vegetable and grain or roti if desired.",
   "vegan": false,
-  "protein": 17,
-  "cal": 235,
-  "carbs": 24,
+  "eggFree": true,
+  "nutFree": true,
+  "allergens": [
+    "Contains chickpea (gram flour), soy and dairy. Check hing and packaged ingredients for cross-contact."
+  ],
+  "protein": 20,
+  "cal": 245,
+  "carbs": 22,
   "fiber": 5,
   "fat": 9,
+  "saturatedFat": 1.5,
+  "calorieCalculation": "fiber-adjusted-atwater",
   "prep": 16,
   "cook": 29,
   "mins": 45,
+  "activeTimeMinutes": 45,
+  "totalElapsedMinutes": 45,
+  "totalElapsedLabel": "45 minutes",
+  "totalTime": "45 minutes",
+  "methodLabel": "Stovetop kadai and saucepan",
+  "equipment": [
+    "Kitchen scale and measuring spoons",
+    "Mixing bowl",
+    "Saucepan for boiling gatte",
+    "Wide kadai or sauté pan",
+    "Slotted spoon",
+    "Whisk"
+  ],
   "ingredients": [
-    "½ cup besan",
-    "½ cup plain low-fat Greek yogurt",
-    "100 g mashed tofu",
-    "Ajwain, turmeric, chilli and ½ tsp oil"
+    "45 g besan (chickpea flour)",
+    "100 g firm tofu, drained and mashed finely",
+    "60 ml plain low-fat Greek yogurt, divided between dough and gravy",
+    "5 ml canola or mustard oil for the full recipe",
+    "25 g onion, finely chopped",
+    "60 g ripe tomato, finely chopped",
+    "1 tsp (5 g) grated fresh ginger",
+    "½ tsp ajwain (carom seeds), lightly crushed",
+    "½ tsp cumin seeds",
+    "½ tsp ground coriander",
+    "¼ tsp turmeric",
+    "¼ tsp Kashmiri chilli powder, or to taste",
+    "¼ tsp garam masala",
+    "Pinch of hing, optional; check gluten-free status if needed",
+    "1 tbsp chopped fresh coriander",
+    "120–180 ml water, as needed for dough, boiling and gravy",
+    "Modest salt, to taste"
   ],
   "steps": [
-    "Mix besan, tofu and spices into firm dough.",
-    "Shape into rolls and boil until cooked.",
-    "Slice the gatte.",
-    "Whisk yogurt with water and spices; simmer gatte gently."
+    "Bring a saucepan of water to a gentle boil while preparing the dumpling mixture. Reserve enough water to cover the shaped gatte comfortably.",
+    "In a bowl combine besan, mashed tofu, 1 tablespoon of the measured yogurt, ajwain, half the turmeric, a pinch of salt and 1 teaspoon of the measured oil. Mix, then add water a teaspoon at a time until a soft but shapeable dough forms. Do not make it wet or sticky.",
+    "Divide the dough into four pieces and roll each into a short, even cylinder about 1.5 cm thick. Lower gently into the simmering water. Cook until the pieces float and feel firm when lifted, allowing roughly 8–10 minutes; cut one open to check that no raw besan remains. Lift out with a slotted spoon and cool briefly.",
+    "Slice the cooked gatte into bite-sized rounds. Reserve about 60 ml of their cooking water for loosening the gravy.",
+    "Heat the remaining oil in a wide kadai over medium heat. Add cumin and hing. When aromatic, add onion and cook until softened. Stir in ginger, coriander powder, remaining turmeric and chilli; add a spoonful of water if the spices catch.",
+    "Add tomato and cook until it softens into a thick masala, about 4–5 minutes. Whisk the remaining yogurt with 60 ml water until smooth; lower the heat and add it gradually while stirring. Keep the gravy at a gentle simmer rather than a hard boil.",
+    "Add the sliced gatte and enough reserved cooking water to make a spoon-coating gravy. Simmer gently for 4–5 minutes so the dumplings absorb flavour. Finish with garam masala and fresh coriander; adjust salt.",
+    "Serve as one protein-containing component of a meal. Besan contributes carbohydrate as well as protein; pair with non-starchy vegetables and choose a measured portion of roti or grain rather than automatically adding several starches."
   ],
-  "note": "Use plain unsweetened yogurt; this is a protein-enhanced regional adaptation.",
+  "note": "A measured-oil, tofu-enriched interpretation of Rajasthani gatte curry. The dumplings combine besan with mashed tofu and are simmered in a modest yogurt gravy. Besan is a pulse-derived carbohydrate contributor as well as a protein source; serve with non-starchy vegetables and a measured grain or roti portion if desired.",
   "inspirationReferences": [
     {
       "site": "Dassana's Veg Recipes",
       "title": "Gatte Ki Sabji Recipe (Besan Ki Sabji)",
       "url": "https://www.vegrecipesofindia.com/gatte-ki-sabji-recipe/",
-      "note": "Reviewed the individual Rajasthani recipe for kneading and shaping seasoned besan logs, boiling and slicing the dumplings, and simmering them in a spiced yogurt gravy. The Kitchen version incorporates mashed tofu into the gatte and uses its own measured, protein-forward formula.",
+      "note": "Reviewed the individual Rajasthani recipe for seasoned besan dough, cylindrical gatte, boiling and slicing the dumplings, and a tangy yogurt gravy. The Kitchen version incorporates mashed tofu into the gatte and uses its own measured, protein-forward formula.",
       "referenceType": "culinary-inspiration",
       "linkCheck": "opened-and-reviewed"
     },
@@ -38,26 +78,123 @@
       "site": "Hebbars Kitchen",
       "title": "gatte ki sabji recipe | gatte ki sabzi recipe | besan ke gatte recipe",
       "url": "https://hebbarskitchen.com/gatte-ki-sabji-recipe-gatte-ki-sabzi/",
-      "note": "Reviewed the individual step-by-step page for cylindrical besan dumpling shaping, boiling until they float, slicing, and finishing in a yogurt-based curry. Its richer seasoning and fat quantities are not copied.",
-      "referenceType": "culinary-inspiration",
-      "linkCheck": "opened-and-reviewed"
-    },
-    {
-      "site": "Archana's Kitchen",
-      "title": "No Onion No Garlic Rajasthani Gatte Ki Kadhi Recipe",
-      "url": "https://www.archanaskitchen.com/recipe/no-onion-no-garlic-rajasthani-gatte-ki-kadhi-recipe",
-      "note": "Reviewed as a regional comparison for Rajasthani yogurt kadhi, spiced gram-flour dumplings and mustard-cumin-curry-leaf tempering. The Kitchen recipe keeps its own tofu-enriched dumpling mixture and seasoning.",
+      "note": "Reviewed the individual step-by-step page for shaping and boiling gram-flour dumplings and finishing them in a yogurt-based curry. The Kitchen version keeps its own tofu-enriched dumplings and measured seasoning.",
       "referenceType": "culinary-inspiration",
       "linkCheck": "opened-and-reviewed"
     }
   ],
+  "nutritionBreakdown": [
+    {
+      "ingredient": "Besan, 22.5 g per serving",
+      "caloriesKcal": 87,
+      "proteinG": 5,
+      "carbohydrateG": 13,
+      "fiberG": 2.5,
+      "fatG": 1.5,
+      "basis": "Approximate generic chickpea flour composition, scaled from 22.5 g; roasted and raw flour values vary."
+    },
+    {
+      "ingredient": "Firm tofu, 50 g per serving",
+      "caloriesKcal": 72,
+      "proteinG": 8.6,
+      "carbohydrateG": 1.4,
+      "fiberG": 1.2,
+      "fatG": 4.4,
+      "basis": "Approximate USDA FoodData Central firm tofu reference scaled to 50 g; calcium-set and brand formulations vary."
+    },
+    {
+      "ingredient": "Plain low-fat Greek yogurt, 30 g per serving",
+      "caloriesKcal": 18,
+      "proteinG": 3,
+      "carbohydrateG": 1.1,
+      "fiberG": 0,
+      "fatG": 0.2,
+      "basis": "Generic plain low-fat Greek yogurt estimate; use the product label for the actual brand."
+    },
+    {
+      "ingredient": "Tomato, 30 g per serving",
+      "caloriesKcal": 5,
+      "proteinG": 0.3,
+      "carbohydrateG": 1.2,
+      "fiberG": 0.4,
+      "fatG": 0.1,
+      "basis": "Approximate USDA FoodData Central raw tomato composition scaled to 30 g."
+    },
+    {
+      "ingredient": "Onion, 12.5 g per serving",
+      "caloriesKcal": 5,
+      "proteinG": 0.1,
+      "carbohydrateG": 1.2,
+      "fiberG": 0.2,
+      "fatG": 0,
+      "basis": "Approximate USDA FoodData Central raw onion composition scaled to 12.5 g."
+    },
+    {
+      "ingredient": "Canola or mustard oil, 2.5 ml per serving",
+      "caloriesKcal": 20,
+      "proteinG": 0,
+      "carbohydrateG": 0,
+      "fiberG": 0,
+      "fatG": 2.3,
+      "basis": "Measured allocation of 5 ml for the two-serving recipe; actual retained oil can vary."
+    },
+    {
+      "ingredient": "Ginger, spices and coriander",
+      "caloriesKcal": 8,
+      "proteinG": 0.4,
+      "carbohydrateG": 1.5,
+      "fiberG": 0.7,
+      "fatG": 0.1,
+      "basis": "Small approximate contribution from the measured seasonings and herbs."
+    }
+  ],
+  "nutritionReferences": [
+    {
+      "publisher": "USDA FoodData Central",
+      "title": "FoodData Central — firm tofu and generic ingredient composition",
+      "url": "https://fdc.nal.usda.gov/",
+      "referenceType": "ingredient-nutrition-data",
+      "note": "Reference source for tofu, tomato, onion and vegetable-oil composition; values are scaled estimates, not laboratory analysis."
+    },
+    {
+      "publisher": "ICMR-National Institute of Nutrition",
+      "title": "Indian Food Composition Tables 2017",
+      "url": "https://nin.res.in/ebooks/IFCT2017_16122024.pdf",
+      "referenceType": "ingredient-nutrition-data",
+      "note": "Indian ingredient-composition reference for gram and cereal foods; besan estimates depend on product and processing."
+    },
+    {
+      "publisher": "American Diabetes Association",
+      "title": "Plan Your Diabetes Plate",
+      "url": "https://diabetes.org/food-nutrition/meal-planning",
+      "referenceType": "dietary-guidance",
+      "note": "Used as a flexible plate framework for non-starchy vegetables, protein foods and carbohydrate foods; besan and any accompanying roti or grain count as carbohydrate contributors."
+    },
+    {
+      "publisher": "ICMR-National Institute of Nutrition",
+      "title": "Dietary Guidelines for Indians (2024)",
+      "url": "https://nin.res.in/dietaryguidelines/pdfjs/locale/DGI_2024.pdf",
+      "referenceType": "dietary-guidance",
+      "note": "Informs dietary variety, pulse-and-cereal portion awareness, vegetables and moderation in added oils."
+    }
+  ],
+  "adaptationNotes": [
+    "For a vegan version, replace the 60 ml dairy yogurt with 60 ml plain unsweetened soy yogurt. Add it off the heat and warm gently; the nutrition estimate will change by brand.",
+    "For a no-onion version, omit onion and increase tomato by 30 g; cook the tomato thoroughly before adding the whisked yogurt.",
+    "Adjust chilli to taste; retain ajwain and cumin for the characteristic savoury profile.",
+    "Besan contributes carbohydrate and should not be treated as a free protein food. Count any accompanying roti or rice separately."
+  ],
+  "veganOption": "Not vegan as written because it contains dairy yogurt. For a vegan version, use plain unsweetened soy yogurt in both dough and gravy; check that the product is nut-free and recalculate nutrition from its label.",
+  "servingGuidance": "Serve with a generous portion of non-starchy vegetables and, if wanted, one measured small roti or a modest grain portion. Count besan and the accompanying grain as carbohydrate contributors.",
+  "nutritionMethod": "Approximate per-serving ingredient-level estimates are scaled from generic USDA FoodData Central values for firm tofu, tomato, onion and oil, with generic chickpea flour and plain low-fat Greek yogurt composition. Product labels should replace generic values where available. Rounded estimates are not laboratory measurements.",
+  "nutritionStatus": "ingredient-level estimate; not laboratory-tested",
   "editorialStatus": "draft-requires-kitchen-testing",
-  "nutritionStatus": "estimate",
-  "imageStatus": "ai-generated-candidate-binary-pending",
-  "imageCandidate": {
-    "fileName": "018.webp",
-    "generationId": "62db0c18-c6e3-4ecf-9099-38196af2898e",
-    "generatedOn": "2026-12-22",
-    "note": "AI-generated illustrative image of Protein Gatte Curry; not a photograph of an actual cooked batch. Local WebP validated; repository binary upload pending."
-  }
+  "testingStatus": "not-kitchen-tested",
+  "image": null,
+  "imagePath": null,
+  "imageStatus": "pending-no-licensed-dish-specific-photo",
+  "imageCredit": null,
+  "inspirationStatus": "researched-exact-page",
+  "nutritionNote": "Approximate per-serving values; besan, tofu and yogurt products vary. The recipe has not been physically kitchen-tested.",
+  "originalDevelopment": true
 }
