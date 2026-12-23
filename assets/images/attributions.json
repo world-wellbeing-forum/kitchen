@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-23",
   "policy": "Every prior external image reference is retained here for audit. Only unique exact images with complete creator, source and licence metadata remain active on the site. filePath null means the image has not been mirrored locally.",
   "summary": {
     "recipeCount": 305,
@@ -17,11 +17,11 @@
     "sourcedAndIndividuallyVerifiedThisRun": 0,
     "validatedThisRun": 1,
     "localFilesAddedThisRun": 0,
-    "note": "Run 14 (22 Dec 2026): generated and locally validated a distinct 639x426 WebP candidate for recipe 018 Protein Gatte Curry; binary upload pending. Reviewed individual recipe pages from Dassana's Veg Recipes, Hebbars Kitchen and Archana's Kitchen and recorded their specific culinary contributions.",
-    "lastRunDate": "2026-12-22",
+    "note": "Run 15 (23 Dec 2026): generated and locally validated one distinct AI illustration candidate for recipe 003 Aloo Methi. Its WebP binary is not yet in the repository, so the image remains pending and is not active on the site. Earlier candidate images were not reused; repeated generated outputs were rejected as duplicates.",
+    "lastRunDate": "2026-12-23",
     "exactLocalFilesAddedThisRun": 0,
     "similarLocalFilesAddedThisRun": 0,
-    "acceptedGeneratedAwaitingUpload": 11,
+    "acceptedGeneratedAwaitingUpload": 12,
     "heldOrRejectedGeneratedCandidates": 10,
     "uploadedGeneratedThisRun": 0
   },
@@ -3724,6 +3724,30 @@
         "height": 426
       },
       "note": "AI-generated illustrative image depicting Protein Gatte Curry with besan-tofu dumpling slices in yogurt-spice gravy; not a photograph of an actual cooked batch. Candidate validated locally; binary upload pending."
+    },
+    {
+      "recipeId": 3,
+      "filePath": null,
+      "imageUrl": null,
+      "creator": null,
+      "sourceUrl": null,
+      "licenseName": "AI-generated illustration (not a third-party licensed photograph)",
+      "licenseUrl": null,
+      "sourceTitle": "Aloo Methi with Tofu and Roasted Chana — AI-generated illustration",
+      "match": "exact",
+      "status": "ai-generated-local-validated-awaiting-binary-upload",
+      "activeOnSite": false,
+      "sourceType": "ai-generated",
+      "generatedOn": "2026-12-23",
+      "generationId": "818a8ba2-4686-4769-987c-79b8ca0641eb",
+      "localCandidate": {
+        "fileName": "003.webp",
+        "sha256": "97b60bc8435cb13820f538c313e919e56c07460fdbe1063eec2b9075e6841a26",
+        "bytes": 367414,
+        "width": 1536,
+        "height": 1024
+      },
+      "note": "Illustrative AI-generated image of aloo methi with golden potato cubes, fenugreek greens, tofu crumble and roasted chana; not a photograph of an actual cooked batch."
     }
   ]
 }
