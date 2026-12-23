@@ -67,12 +67,12 @@
     "repositoryPath": "assets/images/recipes/003.webp",
     "localPath": "/mnt/data/003.webp",
     "format": "webp",
-    "width": 1536,
-    "height": 1024,
-    "bytes": 367414,
-    "sha256": "97b60bc8435cb13820f538c313e919e56c07460fdbe1063eec2b9075e6841a26",
+    "width": 320,
+    "height": 213,
+    "bytes": 10296,
+    "sha256": "0897bc54824e65be43a73b2519370ba7ed741f817555ae4716ae16379583225b",
     "note": "Illustrative AI-generated image of aloo methi with golden potato cubes, fenugreek greens, tofu crumble and roasted chana; not a photograph of an actual cooked batch.",
-    "validation": "Converted to WebP and decoded successfully with Pillow; dimensions, byte size and SHA-256 verified locally. Binary upload to GitHub remains pending.",
+    "validation": "WebP decoded successfully with Pillow; resized to 320x213 for repository delivery. Dimensions, byte size and SHA-256 verified locally. Binary upload remains pending.",
     "generationId": "818a8ba2-4686-4769-987c-79b8ca0641eb"
   }
 }
