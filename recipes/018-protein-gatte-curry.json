@@ -12,12 +12,12 @@
   "allergens": [
     "Contains chickpea (gram flour), soy and dairy. Check hing and packaged ingredients for cross-contact."
   ],
-  "protein": 20,
-  "cal": 245,
-  "carbs": 22,
-  "fiber": 5,
-  "fat": 9,
-  "saturatedFat": 1.5,
+  "protein": 22,
+  "cal": 253,
+  "carbs": 20,
+  "fiber": 6,
+  "fat": 11,
+  "saturatedFat": 2,
   "calorieCalculation": "fiber-adjusted-atwater",
   "prep": 16,
   "cook": 29,
@@ -37,7 +37,7 @@
   ],
   "ingredients": [
     "45 g besan (chickpea flour)",
-    "100 g firm tofu, drained and mashed finely",
+    "150 g firm tofu, drained and mashed finely",
     "60 ml plain low-fat Greek yogurt, divided between dough and gravy",
     "5 ml canola or mustard oil for the full recipe",
     "25 g onion, finely chopped",
@@ -94,12 +94,12 @@
       "basis": "Approximate generic chickpea flour composition, scaled from 22.5 g; roasted and raw flour values vary."
     },
     {
-      "ingredient": "Firm tofu, 50 g per serving",
-      "caloriesKcal": 72,
-      "proteinG": 8.6,
-      "carbohydrateG": 1.4,
-      "fiberG": 1.2,
-      "fatG": 4.4,
+      "ingredient": "Firm tofu, 75 g per serving",
+      "caloriesKcal": 108,
+      "proteinG": 12.9,
+      "carbohydrateG": 2.1,
+      "fiberG": 1.8,
+      "fatG": 6.6,
       "basis": "Approximate USDA FoodData Central firm tofu reference scaled to 50 g; calcium-set and brand formulations vary."
     },
     {
@@ -186,7 +186,7 @@
   ],
   "veganOption": "Not vegan as written because it contains dairy yogurt. For a vegan version, use plain unsweetened soy yogurt in both dough and gravy; check that the product is nut-free and recalculate nutrition from its label.",
   "servingGuidance": "Serve with a generous portion of non-starchy vegetables and, if wanted, one measured small roti or a modest grain portion. Count besan and the accompanying grain as carbohydrate contributors.",
-  "nutritionMethod": "Approximate per-serving ingredient-level estimates are scaled from generic USDA FoodData Central values for firm tofu, tomato, onion and oil, with generic chickpea flour and plain low-fat Greek yogurt composition. Product labels should replace generic values where available. Rounded estimates are not laboratory measurements.",
+  "nutritionMethod": "Approximate per-serving ingredient-level estimates are scaled from generic USDA FoodData Central values for firm tofu, tomato, onion and oil, with generic chickpea flour and plain low-fat Greek yogurt composition. Product labels should replace generic values where available. The estimate is not laboratory-tested.",
   "nutritionStatus": "ingredient-level estimate; not laboratory-tested",
   "editorialStatus": "draft-requires-kitchen-testing",
   "testingStatus": "not-kitchen-tested",
@@ -195,6 +195,6 @@
   "imageStatus": "pending-no-licensed-dish-specific-photo",
   "imageCredit": null,
   "inspirationStatus": "researched-exact-page",
-  "nutritionNote": "Approximate per-serving values; besan, tofu and yogurt products vary. The recipe has not been physically kitchen-tested.",
+  "nutritionNote": "Approximate per-serving values from ingredient-level estimates. With 150 g tofu in the two-serving batch, the dish provides a more substantial soy-protein contribution. Generic tofu, besan and yogurt values vary by product; use package labels where available. Rounded estimates are not laboratory measurements.",
   "originalDevelopment": true
 }
