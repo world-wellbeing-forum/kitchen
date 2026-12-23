@@ -56,8 +56,23 @@
   "nutritionStatus": "estimate",
   "cal": 270,
   "mins": 30,
-  "imageStatus": "approved-ai-image-awaiting-binary-upload",
+  "imageStatus": "ai-generated-local-validated-awaiting-binary-upload",
   "image": null,
   "imagePath": null,
-  "imagePendingReason": "Exact approved WebP remains locally validated with SHA-256 2ffa809dd76f8449302f86fe04628fe0b293201377280351532b7ec92b2d4a0d; binary transfer to GitHub is pending."
+  "imagePendingReason": "Distinct AI-generated WebP candidate validated locally on 2026-12-23; binary transfer to GitHub is pending, so no live image path is assigned.",
+  "imageGeneration": {
+    "status": "ai-generated-illustrative-awaiting-binary-upload",
+    "generatedOn": "2026-12-23",
+    "generatedBy": "OpenAI image generation",
+    "repositoryPath": "assets/images/recipes/003.webp",
+    "localPath": "/mnt/data/003.webp",
+    "format": "webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 367414,
+    "sha256": "97b60bc8435cb13820f538c313e919e56c07460fdbe1063eec2b9075e6841a26",
+    "note": "Illustrative AI-generated image of aloo methi with golden potato cubes, fenugreek greens, tofu crumble and roasted chana; not a photograph of an actual cooked batch.",
+    "validation": "Converted to WebP and decoded successfully with Pillow; dimensions, byte size and SHA-256 verified locally. Binary upload to GitHub remains pending.",
+    "generationId": "818a8ba2-4686-4769-987c-79b8ca0641eb"
+  }
 }
