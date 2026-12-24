@@ -30,9 +30,17 @@
       "site": "Dassana's Veg Recipes",
       "title": "Gobi Matar Recipe (Cauliflower With Peas)",
       "url": "https://www.vegrecipesofindia.com/gobi-matar-recipe-gobi-recipes/",
-      "note": "The individual Gobi Matar page confirms the cauliflower-and-pea combination and lightly spiced onion-tomato base; the tofu addition and measured-oil version are original.",
+      "note": "Opened the individual North Indian Gobi Matar page and reviewed its cauliflower-and-pea pairing, onion-tomato masala, and covered low-heat steaming technique. This Kitchen's tofu addition and measured-oil adaptation are independently developed.",
       "referenceType": "culinary-inspiration",
-      "linkCheck": "loaded-ok"
+      "linkCheck": "opened-and-reviewed-2026-12-24"
+    },
+    {
+      "site": "Hebbars Kitchen",
+      "title": "gobhi ki sabji recipe | phool gobi ki sabji | cauliflower sabzi recipe",
+      "url": "https://hebbarskitchen.com/gobhi-ki-sabji-recipe-phool-gobi/",
+      "note": "Reviewed the individual cauliflower sabzi page for keeping florets intact and the option to add peas; the tofu-enriched gobhi matar formulation is original.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed-2026-12-24"
     }
   ],
   "editorialStatus": "draft-requires-kitchen-testing",
