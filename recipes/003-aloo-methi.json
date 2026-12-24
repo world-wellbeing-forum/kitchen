@@ -1,7 +1,7 @@
 {
   "id": 3,
   "name": "Aloo Methi with Tofu and Roasted Chana",
-  "category": "UP Classics · Protein-Forward",
+  "category": "Seasonal North Indian sabzi · Protein-forward",
   "servings": 2,
   "vegan": true,
   "protein": 21,
@@ -39,21 +39,21 @@
       "site": "Dassana's Veg Recipes",
       "title": "Aloo Methi Recipe (Potato & Fenugreek Leaves Sabzi)",
       "url": "https://www.vegrecipesofindia.com/aloo-methi-recipe-dry-aloo-methi-recipe/",
-      "note": "Reviewed the individual Punjabi dry-sabzi page for cleaning and chopping methi, lightly seasoning the fenugreek so its earthy bitterness remains distinct, and sautéing potato cubes until lightly golden before adding greens. The Kitchen version's tofu and roasted-chana additions and measured-oil formula are independently developed.",
+      "note": "Reviewed the individual Punjabi dry-sabzi page for cleaning and chopping methi, lightly seasoning the greens, and sautéing potato cubes before adding fenugreek. The Kitchen's tofu and roasted-chana additions and measured-oil formula are independently developed.",
       "referenceType": "culinary-inspiration",
-      "linkCheck": "opened-and-reviewed-2026-12-23"
+      "linkCheck": "opened-and-reviewed-2026-12-24"
     },
     {
       "site": "Hebbars Kitchen",
-      "title": "आलू मेथी रेसिपी | aloo methi in hindi | मेथी आलू | सूखी आलू मेथी करी",
+      "title": "Aloo Methi Recipe | Potato Fenugreek Leaves Curry",
       "url": "https://hebbarskitchen.com/aloo-methi-recipe-alu-methi-recipe/",
-      "note": "Related recipe consulted for technique and flavour. Our recipe is an independent adaptation.",
+      "note": "Reviewed the individual North Indian dry-sabzi page for fresh methi flavour, the contrast between potato and fenugreek, and the option to parboil potato before cooking. The Kitchen's tofu and roasted-chana additions and low-oil method remain original.",
       "referenceType": "culinary-inspiration",
-      "linkCheck": "loaded-ok"
+      "linkCheck": "opened-and-reviewed-2026-12-24"
     }
   ],
   "editorialStatus": "draft-requires-kitchen-testing",
-  "nutritionStatus": "estimate",
+  "nutritionStatus": "ingredient-level-estimate",
   "cal": 270,
   "mins": 30,
   "imageStatus": "ai-generated-local-validated-awaiting-binary-upload",
@@ -74,5 +74,91 @@
     "note": "Illustrative AI-generated image of aloo methi with golden potato cubes, fenugreek greens, tofu crumble and roasted chana; not a photograph of an actual cooked batch.",
     "validation": "WebP decoded successfully with Pillow; resized to 320x213 for repository delivery. Dimensions, byte size and SHA-256 verified locally. Binary upload remains pending.",
     "generationId": "818a8ba2-4686-4769-987c-79b8ca0641eb"
-  }
+  },
+  "cuisine": "Punjabi; North Indian home cooking",
+  "region": "Punjab, India; widely cooked across North India",
+  "portionSize": "One serving of potato-fenugreek sabzi with tofu and roasted chana. Potato and roasted chana both contribute carbohydrate; add a measured roti or grain portion only if it fits the meal.",
+  "eggFree": true,
+  "nutFree": true,
+  "allergens": [
+    "Contains soy. Check packaged roasted chana and hing for cross-contact; no peanuts or tree nuts are ingredients."
+  ],
+  "nutritionBreakdown": [
+    {
+      "ingredient": "Potato, 60 g per serving",
+      "caloriesKcal": 46,
+      "proteinG": 1.2,
+      "carbohydrateG": 10.2,
+      "fiberG": 1.3,
+      "fatG": 0.1,
+      "basis": "Approximate USDA FoodData Central raw potato composition scaled to 60 g; cooking and variety alter values."
+    },
+    {
+      "ingredient": "Fresh fenugreek leaves, approximately 90 g per serving",
+      "caloriesKcal": 35,
+      "proteinG": 2.6,
+      "carbohydrateG": 6,
+      "fiberG": 2.8,
+      "fatG": 0.7,
+      "basis": "Approximate generic raw fenugreek-leaf composition; cleaned yield and cultivar vary."
+    },
+    {
+      "ingredient": "Extra-firm tofu, 75 g per serving",
+      "caloriesKcal": 108,
+      "proteinG": 12.9,
+      "carbohydrateG": 2.1,
+      "fiberG": 1.8,
+      "fatG": 6.6,
+      "basis": "Approximate USDA FoodData Central firm tofu composition scaled to 75 g; brand and coagulant change nutrition."
+    },
+    {
+      "ingredient": "Roasted chana, 12.5 g per serving",
+      "caloriesKcal": 46,
+      "proteinG": 2.5,
+      "carbohydrateG": 7.5,
+      "fiberG": 1.7,
+      "fatG": 0.7,
+      "basis": "Approximate generic dry-roasted chickpea composition; product labels vary."
+    },
+    {
+      "ingredient": "Canola or mustard oil, 2.5 ml per serving",
+      "caloriesKcal": 20,
+      "proteinG": 0,
+      "carbohydrateG": 0,
+      "fiberG": 0,
+      "fatG": 2.3,
+      "basis": "Measured allocation of 5 ml for the two-serving batch; retained oil varies."
+    },
+    {
+      "ingredient": "Ginger, chilli, cumin, turmeric, coriander, amchur and lemon",
+      "caloriesKcal": 15,
+      "proteinG": 0.5,
+      "carbohydrateG": 2.2,
+      "fiberG": 0.7,
+      "fatG": 0.2,
+      "basis": "Combined small-quantity estimate for measured seasonings and garnish."
+    }
+  ],
+  "nutritionReferences": [
+    {
+      "source": "USDA FoodData Central",
+      "url": "https://fdc.nal.usda.gov/",
+      "note": "Reference database for generic potato and firm-tofu nutrient composition; entries are matched to the closest available food descriptions and scaled by recipe weight."
+    },
+    {
+      "source": "ICMR-NIN Dietary Guidelines for Indians 2024",
+      "url": "https://nin.res.in/dietaryguidelines/pdfjs/locale/DGI_2024.pdf",
+      "note": "Used as general context for varied food groups, vegetables, pulses and portion-aware balanced meals."
+    },
+    {
+      "source": "American Diabetes Association Plan Your Plate",
+      "url": "https://professional.diabetes.org/sites/dpro/files/2025-05/PE25-Plan-Your-Plate-FINAL-5-22-25.pdf",
+      "note": "General plate-balance reference; potato and roasted chana are counted as carbohydrate contributors."
+    }
+  ],
+  "nutritionMethod": "Ingredient estimates are calculated from approximate generic USDA FoodData Central or equivalent composition values scaled to the stated edible weights. Methi and roasted-chana values are generic estimates; brand, cleaning yield and cooking moisture affect results. Per-serving totals are rounded and not laboratory analyses.",
+  "servingGuidance": "Potato and roasted chana both contribute carbohydrate. For a balanced plate, serve with additional non-starchy vegetables and a measured grain or roti portion if desired; do not treat the tofu as eliminating the carbohydrate contribution of the other ingredients.",
+  "veganOption": "Vegan as written when using plant-derived hing and checking packaged ingredients; no dairy garnish is included. Soy is an allergen.",
+  "testingStatus": "not-yet-kitchen-tested",
+  "originalDevelopment": "Original protein-forward adaptation of Punjabi aloo methi using tofu and roasted chana; the dry-sabzi technique and light methi seasoning are informed by the cited individual pages."
 }
