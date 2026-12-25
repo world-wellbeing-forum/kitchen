@@ -77,6 +77,14 @@
       "note": "Reviewed the individual Awadhi/UP page for winter-pea nimona, coarsely ground peas, cumin-ginger tempering and the separate urad-badi element. The Kitchen version keeps peas in two textures and adds tofu, soy granules and spinach; its measured formula is original.",
       "referenceType": "culinary-inspiration",
       "linkCheck": "opened-and-reviewed"
+    },
+    {
+      "site": "Ranveer Brar",
+      "title": "Matar Ka Nimona मटर का निमोना",
+      "url": "https://ranveerbrar.com/recipes/matar-ka-nimona/",
+      "note": "Opened the individual recipe page and reviewed its two-texture green-pea treatment, separate roasting of the pea paste, and ginger-coriander seasoning. The Kitchen recipe's tofu and soy enrichment, measured oil, and ingredient proportions remain independently developed.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed-2026-12-25"
     }
   ],
   "editorialStatus": "draft-requires-kitchen-testing",
@@ -98,5 +106,6 @@
     "validation": "WebP decoded successfully; dimensions and SHA-256 verified; committed as a local repository asset.",
     "generationId": "8107782e-f08d-4b40-afa6-8c9b48ce0d53"
   },
-  "imagePath": "/assets/images/recipes/002.webp"
+  "imagePath": "/assets/images/recipes/002.webp",
+  "inspirationStatus": "researched-exact-page"
 }
