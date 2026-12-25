@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-23",
+  "updatedOn": "2026-12-25",
   "policy": "Every prior external image reference is retained here for audit. Only unique exact images with complete creator, source and licence metadata remain active on the site. filePath null means the image has not been mirrored locally.",
   "summary": {
     "recipeCount": 305,
@@ -15,10 +15,10 @@
     "pendingRecipesAfterCleanup": 147,
     "generatedThisRun": 1,
     "sourcedAndIndividuallyVerifiedThisRun": 0,
-    "validatedThisRun": 1,
+    "validatedThisRun": 0,
     "localFilesAddedThisRun": 0,
-    "note": "Run 15 (23 Dec 2026): generated and locally validated one distinct AI illustration candidate for recipe 003 Aloo Methi. Its WebP binary is not yet in the repository, so the image remains pending and is not active on the site. Earlier candidate images were not reused; repeated generated outputs were rejected as duplicates.",
-    "lastRunDate": "2026-12-23",
+    "note": "Run 16 (25 Dec 2026): generated one usable, distinct AI illustrative candidate for recipe 005 Kathal Soy Masala. Its WebP binary was not integrated into the GitHub tree, so it remains pending and inactive. Two additional generated jackfruit outputs were rejected as near-duplicates and were not assigned to other recipes. Recipe 005 and 006 individual-page culinary inspiration references were updated.",
+    "lastRunDate": "2026-12-25",
     "exactLocalFilesAddedThisRun": 0,
     "similarLocalFilesAddedThisRun": 0,
     "acceptedGeneratedAwaitingUpload": 12,
@@ -3748,6 +3748,20 @@
         "height": 213
       },
       "note": "Illustrative AI-generated image of aloo methi with golden potato cubes, fenugreek greens, tofu crumble and roasted chana; not a photograph of an actual cooked batch."
+    },
+    {
+      "recipeId": 5,
+      "filePath": null,
+      "creator": "OpenAI image generation",
+      "sourceUrl": null,
+      "licenseName": "AI-generated",
+      "licenseUrl": null,
+      "status": "ai-generated-candidate-awaiting-binary-upload",
+      "activeOnSite": false,
+      "generationDate": "2026-12-25",
+      "generationId": "e2cdc0e9-29dc-4a0d-ba07-d1c89a2d6f2e",
+      "match": "dish-specific-illustrative-candidate",
+      "matchNote": "Depicts raw jackfruit and soy-chunk-like pieces in a tomato-onion masala. AI-generated illustration, not an actual cooked-batch photograph. Binary not yet committed."
     }
   ]
 }
