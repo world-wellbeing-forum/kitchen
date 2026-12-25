@@ -4,10 +4,10 @@
   "category": "Seasonal North Indian sabzi · Protein-forward",
   "servings": 2,
   "vegan": true,
-  "protein": 21,
+  "protein": 20,
   "carbs": 28,
   "fiber": 8,
-  "fat": 8,
+  "fat": 11,
   "prep": 12,
   "cook": 18,
   "ingredients": [
@@ -156,7 +156,7 @@
       "note": "General plate-balance reference; potato and roasted chana are counted as carbohydrate contributors."
     }
   ],
-  "nutritionMethod": "Ingredient estimates are calculated from approximate generic USDA FoodData Central or equivalent composition values scaled to the stated edible weights. Methi and roasted-chana values are generic estimates; brand, cleaning yield and cooking moisture affect results. Per-serving totals are rounded and not laboratory analyses.",
+  "nutritionMethod": "Ingredient estimates are calculated from approximate generic USDA FoodData Central or equivalent composition values scaled to the stated edible weights. Methi and roasted-chana values are generic estimates; brand, cleaning yield and cooking moisture affect results. Per-serving totals are rounded and not laboratory analyses. Macro totals reconcile to the displayed ingredient-level rows: approximately 19.7 g protein (rounded to 20 g) and 10.6 g fat (rounded to 11 g) per serving.",
   "servingGuidance": "Potato and roasted chana both contribute carbohydrate. For a balanced plate, serve with additional non-starchy vegetables and a measured grain or roti portion if desired; do not treat the tofu as eliminating the carbohydrate contribution of the other ingredients.",
   "veganOption": "Vegan as written when using plant-derived hing and checking packaged ingredients; no dairy garnish is included. Soy is an allergen.",
   "testingStatus": "not-yet-kitchen-tested",
