@@ -41,12 +41,20 @@
       "note": "Consulted for the North Indian dhaba-style jackfruit curry profile and the contrast with drier regional jackfruit preparations; this recipe independently adds soy chunks and reduces oil.",
       "referenceType": "culinary-inspiration",
       "linkCheck": "loaded-ok"
+    },
+    {
+      "site": "Archana's Kitchen",
+      "title": "Kathal Masaledar Sabzi Recipe - Jackfruit Masala Sabzi",
+      "url": "https://www.archanaskitchen.com/recipe/kathal-masaledaar-recipe-raw-jackfruit-in-a-gravy",
+      "note": "Reviewed the individual North Indian jackfruit recipe for handling raw kathal, pairing it with an onion-tomato gravy, and serving it with phulkas or jeera rice. This Kitchen recipe keeps its own lighter masala and adds soy chunks; the source's potato and curd are not copied.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed-2026-12-25"
     }
   ],
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
   "imageStatus": "approved-ai-image-awaiting-binary-upload",
-  "imagePendingReason": "AI-generated illustrative WebP validated locally on 2026-12-10: 320x213, 23,438 bytes, SHA-256 857e50fd1f3b50b7a16dd29460394c53b142943d11e85a2bc75eb389b2b6b85e. Generation date 2026-12-07; generation ID cb609f69-eef3-421f-8d7d-dbea24b163b3. Awaiting verified binary commit; not active on site.",
+  "imagePendingReason": "A distinct AI-generated illustrative candidate was generated on 2026-12-25 (generation ID e2cdc0e9-29dc-4a0d-ba07-d1c89a2d6f2e). It depicts raw jackfruit pieces and soy-chunk-like pieces in tomato-onion masala. The candidate is not a photograph of an actual cooked batch. The WebP binary has not been committed or activated on the website; image remains pending.",
   "image": null,
   "imagePath": null
 }
