@@ -88,6 +88,14 @@
           "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
           "referenceType": "culinary-inspiration",
           "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Ranveer Brar",
+          "title": "Matar Ka Nimona मटर का निमोना",
+          "url": "https://ranveerbrar.com/recipes/matar-ka-nimona/",
+          "note": "Opened the individual recipe page and reviewed its two-texture green-pea treatment, separate roasting of the pea paste, and ginger-coriander seasoning. The Kitchen recipe's tofu and soy enrichment, measured oil, and ingredient proportions remain independently developed.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed-2026-12-25"
         }
       ],
       "inspirationStatus": "researched-exact-page"
