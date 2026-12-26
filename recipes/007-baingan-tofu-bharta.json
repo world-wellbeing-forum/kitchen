@@ -30,17 +30,25 @@
       "site": "Dassana's Veg Recipes",
       "title": "Baingan Bharta Recipe (Mashed Eggplant)",
       "url": "https://www.vegrecipesofindia.com/baingan-bharta-recipe-punjabi-baingan-bharta-recipe/",
-      "note": "The individual page documents direct-flame roasting, peeling and mashing for smoky texture, followed by onion-tomato masala; tofu and measured oil are this recipe's original adaptation.",
+      "note": "Reviewed the individual Punjabi page for direct-flame roasting, peeling and mashing to retain smoky texture, then combining the eggplant with a lightly cooked onion-tomato base. Tofu is this recipe's original protein addition.",
       "referenceType": "culinary-inspiration",
-      "linkCheck": "loaded-ok"
+      "linkCheck": "opened-and-reviewed-2026-12-26"
     },
     {
       "site": "Hebbars Kitchen",
       "title": "Baingan Ka Bharta | Smoky Eggplant Stir Fry Mash",
-      "url": "https://hebbarskitchen.com/baingan-bharta-recipe-baingan-ka-bharta/",
-      "note": "The individual Punjabi recipe page corroborates large eggplant flame-roasting, garlic/chilli infusion and folding the mash into a spiced onion-tomato base; tofu is our protein addition.",
+      "url": "https://hebbarskitchen.com/BAINGAN-BHARTA-RECIPE-BAINGAN-KA-BHARTA/",
+      "note": "Reviewed the individual recipe for garlic and chilli inserted into the eggplant before flame-roasting, followed by mashing into a cumin, ginger and tomato masala. The tofu enrichment and reduced-oil proportions are independently developed.",
       "referenceType": "culinary-inspiration",
-      "linkCheck": "loaded-ok"
+      "linkCheck": "opened-and-reviewed-2026-12-26"
+    },
+    {
+      "site": "Archana's Kitchen",
+      "title": "Baingan Bharta Recipe - Smoked Roasted Eggplant with Green Chillies and Ginger",
+      "url": "https://www.archanaskitchen.com/recipe/baingan-bharta-smoked-roasted-eggplant-with-green-chillies-and-ginger",
+      "note": "Reviewed the individual North Indian recipe for char-roasting and mashing brinjal with ginger, green chillies, tomato and coriander. The tofu addition and measured-oil formulation remain original to World Wellbeing Kitchen.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed-2026-12-26"
     }
   ],
   "editorialStatus": "draft-requires-kitchen-testing",
@@ -48,5 +56,5 @@
   "image": null,
   "imagePath": null,
   "imageStatus": "approved-ai-image-awaiting-binary-upload",
-  "imagePendingReason": "AI-generated illustrative image generated 2026-12-11; current local candidate 960x640 WebP, 173962 bytes, SHA-256 acfe91066f079bc62b802f90bc2284e93cda5519fde3207677e1145dd3a138c0; generation ID c8001ecf-ae17-4fec-81ab-06011ab3293f. Baingan Tofu Bharta with smoky mashed eggplant and visible tofu; AI-generated illustration, not an actual cooked-batch photograph. Awaiting verified GitHub binary upload."
+  "imagePendingReason": "A previously generated AI illustrative candidate is recorded in the repository, but no verified matching binary was integrated during this run. Do not represent this as a photograph of an actual cooked batch."
 }
