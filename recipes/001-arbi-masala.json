@@ -4,10 +4,10 @@
   "category": "UP Classics · Protein-Forward",
   "servings": 2,
   "vegan": true,
-  "protein": 23,
-  "carbs": 29,
-  "fiber": 7,
-  "fat": 8,
+  "protein": 24,
+  "carbs": 50,
+  "fiber": 12,
+  "fat": 10,
   "prep": 15,
   "cook": 20,
   "ingredients": [
@@ -41,9 +41,9 @@
       "site": "Dassana's Veg Recipes",
       "title": "Arbi Sabji | Arbi Recipe | Ghuiya Ki Sabji",
       "url": "https://www.vegrecipesofindia.com/sukhi-arbi-recipe-sukhi-arbi/",
-      "note": "Traditional arbi preparation, parboiling, texture control and ajwain-amchur seasoning; our tofu-soy version is an original adaptation.",
+      "note": "Opened and reviewed the individual North Indian arbi page for parboiling without making the taro mushy, peeling after cooling, and finishing with ajwain, coriander, chilli and amchur. The Kitchen's tofu-soy crumble and measured-oil formula are independently developed.",
       "referenceType": "culinary-inspiration",
-      "linkCheck": "loaded-ok"
+      "linkCheck": "opened-and-reviewed-2026-12-26"
     },
     {
       "site": "vismaifood.com",
@@ -63,8 +63,8 @@
     }
   ],
   "editorialStatus": "draft-requires-kitchen-testing",
-  "nutritionStatus": "estimate",
-  "cal": 280,
+  "nutritionStatus": "ingredient-level-estimate",
+  "cal": 364,
   "mins": 35,
   "inspirationStatus": "verified-individual-references",
   "imageStatus": "ai-generated-local-active",
@@ -82,5 +82,116 @@
     "validation": "WebP decoded successfully; dimensions and SHA-256 verified; committed as a local repository asset.",
     "generationId": "839a6514-c2c1-4012-8b19-3263d8f66e33"
   },
-  "imagePath": "/assets/images/recipes/001.webp"
+  "imagePath": "/assets/images/recipes/001.webp",
+  "eggFree": true,
+  "nutFree": true,
+  "allergens": [
+    "Contains soy. Check packaged soy granules and hing for cross-contact or additional allergens."
+  ],
+  "saturatedFat": 1.3,
+  "calorieCalculation": "fiber-adjusted-atwater",
+  "nutritionBreakdown": [
+    {
+      "ingredient": "Taro (arbi), 150 g raw edible weight per serving",
+      "caloriesKcal": 168,
+      "proteinG": 2.3,
+      "carbohydrateG": 39.8,
+      "fiberG": 6.2,
+      "fatG": 0.3,
+      "saturatedFatG": 0,
+      "basis": "USDA FoodData Central SR Legacy, Taro, raw (FDC 169308), scaled from 112 kcal, 1.5 g protein, 26.5 g carbohydrate and 4.1 g fibre per 100 g. Recipe weight is measured before boiling."
+    },
+    {
+      "ingredient": "Firm tofu, 75 g per serving",
+      "caloriesKcal": 108,
+      "proteinG": 13,
+      "carbohydrateG": 2.1,
+      "fiberG": 1.7,
+      "fatG": 6.5,
+      "saturatedFatG": 1,
+      "basis": "USDA FoodData Central firm tofu prepared with calcium sulfate (FDC 172475), scaled to 75 g; tofu brands and coagulants vary."
+    },
+    {
+      "ingredient": "Dry textured soy granules, 15 g per serving",
+      "caloriesKcal": 52,
+      "proteinG": 7.7,
+      "carbohydrateG": 5.1,
+      "fiberG": 2.6,
+      "fatG": 0.2,
+      "saturatedFatG": 0.1,
+      "basis": "Approximate generic dry textured-soy composition; use the package nutrition panel for the specific product."
+    },
+    {
+      "ingredient": "Canola or mustard oil, 2.5 ml per serving",
+      "caloriesKcal": 20,
+      "proteinG": 0,
+      "carbohydrateG": 0,
+      "fiberG": 0,
+      "fatG": 2.3,
+      "saturatedFatG": 0.2,
+      "basis": "Measured allocation of 5 ml for the two-serving batch; actual retained oil may vary."
+    },
+    {
+      "ingredient": "Tomato, approximately 40 g per serving",
+      "caloriesKcal": 7,
+      "proteinG": 0.4,
+      "carbohydrateG": 1.6,
+      "fiberG": 0.5,
+      "fatG": 0.1,
+      "saturatedFatG": 0,
+      "basis": "Approximate generic raw tomato composition scaled to the stated portion."
+    },
+    {
+      "ingredient": "Spinach or methi greens, approximately 15 g per serving",
+      "caloriesKcal": 4,
+      "proteinG": 0.4,
+      "carbohydrateG": 0.6,
+      "fiberG": 0.3,
+      "fatG": 0.1,
+      "saturatedFatG": 0,
+      "basis": "Small-quantity estimate; spinach and fenugreek leaves differ, and washed yield varies."
+    },
+    {
+      "ingredient": "Ginger, chilli, spices, coriander and lemon",
+      "caloriesKcal": 5,
+      "proteinG": 0.2,
+      "carbohydrateG": 1,
+      "fiberG": 0.3,
+      "fatG": 0.1,
+      "saturatedFatG": 0,
+      "basis": "Combined approximate contribution from small measured seasoning and garnish quantities."
+    }
+  ],
+  "nutritionReferences": [
+    {
+      "source": "USDA FoodData Central — Taro, raw (FDC 169308)",
+      "url": "https://fdc.nal.usda.gov/food-details/169308/nutrients",
+      "note": "Reference composition for raw edible taro, scaled to the recipe's raw weight before boiling."
+    },
+    {
+      "source": "USDA FoodData Central — Tofu, raw, firm, prepared with calcium sulfate (FDC 172475)",
+      "url": "https://fdc.nal.usda.gov/food-details/172475/nutrients",
+      "note": "Reference composition for firm tofu; actual tofu nutrition varies by brand and coagulant."
+    },
+    {
+      "source": "ICMR-NIN Dietary Guidelines for Indians 2024",
+      "url": "https://nin.res.in/dietaryguidelines/pdfjs/locale/DGI_2024.pdf",
+      "note": "General context for dietary variety, vegetables, pulses and portion-aware balanced meals."
+    },
+    {
+      "source": "American Diabetes Association — Plan Your Plate",
+      "url": "https://professional.diabetes.org/sites/dpro/files/2025-05/PE25-Plan-Your-Plate-FINAL-5-22-25.pdf",
+      "note": "General plate-balance reference; taro is counted as a starchy carbohydrate contributor."
+    }
+  ],
+  "nutritionMethod": "Approximate ingredient-level values are scaled from USDA FoodData Central SR Legacy entries for raw taro (FDC 169308) and firm tofu (FDC 172475). Dry textured-soy granules use a generic composition estimate; the product label should replace it when available. Taro is weighed as raw edible root before boiling. Greens and small seasoning quantities are estimates. Per-serving rows total approximately 364 kcal, 23.9 g protein, 50.2 g carbohydrate, 11.6 g fibre and 9.6 g fat; displayed macros are rounded to 24 g, 50 g, 12 g and 10 g. Brand, variety, edible yield and cooking moisture affect results; these are not laboratory analyses.",
+  "portionSize": "One serving contains approximately 150 g raw-weight-equivalent taro plus tofu and soy granules. Taro is a starchy root and supplies most of the carbohydrate; serve with additional non-starchy vegetables and add roti or another grain only as a separately measured portion.",
+  "servingGuidance": "Taro is a starchy root, not a free vegetable portion. Count it toward the meal's carbohydrate contribution alongside any grains or roti. Fill the remaining plate with non-starchy vegetables; tofu and soy granules contribute protein but do not remove taro's carbohydrate.",
+  "veganOption": "Vegan as written when the oil is plant-derived and hing is checked for ingredients; no dairy garnish is required. Contains soy.",
+  "testingStatus": "not-yet-kitchen-tested",
+  "originalDevelopment": "Original protein-forward adaptation of a North Indian arbi sabzi, combining taro with tofu, soy granules and greens. The cited individual page informs parboiling, texture control and ajwain-amchur seasoning; ingredient proportions and protein additions are independently developed.",
+  "adaptationNotes": "Spinach or methi can be used for the greens; their moisture and nutrition differ. Use the package label for dry soy granules when available. Keep the raw taro weight measured before boiling and drain well so the pieces hold their shape.",
+  "totalTime": "35 minutes",
+  "totalElapsedMinutes": 35,
+  "activeTimeMinutes": 35
 }
