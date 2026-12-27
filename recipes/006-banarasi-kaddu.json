@@ -75,6 +75,14 @@
       "note": "Reviewed the individual Banaras-style pumpkin recipe for the regional flavour profile built around mustard oil, methi, fennel, kalonji, ginger, chillies and amchur. The source includes jaggery; this Kitchen version intentionally omits added sugar and incorporates chana dal and soy granules.",
       "referenceType": "culinary-inspiration",
       "linkCheck": "opened-and-reviewed-2026-12-25"
+    },
+    {
+      "site": "Archana's Kitchen",
+      "title": "Achari Kaddu Ki Sabzi Recipe",
+      "url": "https://www.archanaskitchen.com/recipe/achari-kaddu-ki-sabzi-recipe",
+      "note": "Reviewed the individual North Indian pumpkin sabzi page for mustard, fenugreek, fennel, cumin and kalonji tempering, amchur and pickle-masala tang. The Kitchen recipe instead uses a Banarasi sweet-sour spice profile without pickle masala and adds chana dal and soy granules.",
+      "referenceType": "culinary-inspiration",
+      "linkCheck": "opened-and-reviewed-2026-12-27"
     }
   ],
   "editorialStatus": "draft-requires-kitchen-testing",
@@ -83,5 +91,6 @@
   "image": null,
   "imageStatus": "approved-ai-image-awaiting-binary-upload",
   "imagePath": null,
-  "imagePendingReason": "AI-generated illustrative image generated 2026-12-10; current local candidate 960x720 WebP, 157960 bytes, SHA-256 b75d470c067413c365a183158b38a0f72365a58dd6507f9ee7a077742030a83f; generation ID 79bf2209-6eee-4a01-804f-4af2fbb4e921. Banarasi Kaddu with pumpkin chunks, chana dal and soy granules; AI-generated illustration, not an actual cooked-batch photograph. Awaiting verified GitHub binary upload."
+  "imagePendingReason": "AI-generated illustrative image generated 2026-12-10; current local candidate 960x720 WebP, 157960 bytes, SHA-256 b75d470c067413c365a183158b38a0f72365a58dd6507f9ee7a077742030a83f; generation ID 79bf2209-6eee-4a01-804f-4af2fbb4e921. Banarasi Kaddu with pumpkin chunks, chana dal and soy granules; AI-generated illustration, not an actual cooked-batch photograph. Awaiting verified GitHub binary upload.",
+  "inspirationStatus": "researched-exact-page"
 }
