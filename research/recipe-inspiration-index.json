@@ -204,6 +204,30 @@
           "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
           "referenceType": "culinary-inspiration",
           "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Archana's Kitchen",
+          "title": "Yellow Pumpkin Dal Recipe",
+          "url": "https://www.archanaskitchen.com/recipe/yellow-pumpkin-dal",
+          "note": "Consulted for the pumpkin-and-lentil pairing and North Indian presentation of a substantial pumpkin-based dal; this recipe instead keeps pumpkin pieces in a Banarasi-style sabzi and adds chana dal and soy granules.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "loaded-ok"
+        },
+        {
+          "site": "Ranveer Brar",
+          "title": "Kaddu Ki Sabzi कद्दू की सब्जी रेसिपी",
+          "url": "https://ranveerbrar.com/recipes/kaddu-ki-sabzi/",
+          "note": "Reviewed the individual Banaras-style pumpkin recipe for the regional flavour profile built around mustard oil, methi, fennel, kalonji, ginger, chillies and amchur. The source includes jaggery; this Kitchen version intentionally omits added sugar and incorporates chana dal and soy granules.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed-2026-12-25"
+        },
+        {
+          "site": "Archana's Kitchen",
+          "title": "Achari Kaddu Ki Sabzi Recipe",
+          "url": "https://www.archanaskitchen.com/recipe/achari-kaddu-ki-sabzi-recipe",
+          "note": "Reviewed the individual North Indian pumpkin sabzi page for mustard, fenugreek, fennel, cumin and kalonji tempering, amchur and pickle-masala tang. The Kitchen recipe instead uses a Banarasi sweet-sour spice profile without pickle masala and adds chana dal and soy granules.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed-2026-12-27"
         }
       ],
       "inspirationStatus": "researched-exact-page"
