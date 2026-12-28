@@ -156,9 +156,10 @@
       "note": "General plate-balance reference; potato and roasted chana are counted as carbohydrate contributors."
     }
   ],
-  "nutritionMethod": "Ingredient estimates are calculated from approximate generic USDA FoodData Central or equivalent composition values scaled to the stated edible weights. Methi and roasted-chana values are generic estimates; brand, cleaning yield and cooking moisture affect results. Per-serving totals are rounded and not laboratory analyses. Macro totals reconcile to the displayed ingredient-level rows: approximately 19.7 g protein (rounded to 20 g) and 10.6 g fat (rounded to 11 g) per serving.",
+  "nutritionMethod": "Ingredient estimates are calculated from approximate generic USDA FoodData Central or equivalent composition values scaled to the stated edible weights. Methi and roasted-chana values are generic estimates; brand, cleaning yield and cooking moisture affect results. Per-serving totals are rounded and not laboratory analyses. Macro totals reconcile to the displayed ingredient-level rows: approximately 19.7 g protein (rounded to 20 g) and 10.6 g fat (rounded to 11 g) per serving. Calorie cross-check uses 4 kcal/g protein, 4 kcal/g available carbohydrate (total carbohydrate less fibre), 2 kcal/g fibre and 9 kcal/g fat; the rounded ingredient-row energy total is 270 kcal and the macro-derived cross-check is approximately 275 kcal, within rounding tolerance.",
   "servingGuidance": "Potato and roasted chana both contribute carbohydrate. For a balanced plate, serve with additional non-starchy vegetables and a measured grain or roti portion if desired; do not treat the tofu as eliminating the carbohydrate contribution of the other ingredients.",
   "veganOption": "Vegan as written when using plant-derived hing and checking packaged ingredients; no dairy garnish is included. Soy is an allergen.",
   "testingStatus": "not-yet-kitchen-tested",
-  "originalDevelopment": "Original protein-forward adaptation of Punjabi aloo methi using tofu and roasted chana; the dry-sabzi technique and light methi seasoning are informed by the cited individual pages."
+  "originalDevelopment": "Original protein-forward adaptation of Punjabi aloo methi using tofu and roasted chana; the dry-sabzi technique and light methi seasoning are informed by the cited individual pages.",
+  "calorieCalculation": "fiber-adjusted-atwater"
 }
