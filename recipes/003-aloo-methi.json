@@ -69,7 +69,7 @@
     "format": "webp",
     "width": 1536,
     "height": 1024,
-    "bytes": 0,
+    "bytes": 346666,
     "sha256": "7803ca59b4b10db71f18860c8bb9d568c3ee18c780abf4fb53606cb2b0a171ec",
     "note": "Illustrative AI-generated image of aloo methi with potato, fenugreek greens, tofu and roasted chana; not a photograph of an actual cooked batch.",
     "validation": "PNG source decoded successfully and converted to WebP locally; WebP file signature and SHA-256 verified. GitHub binary upload and live-site rendering remain pending.",
