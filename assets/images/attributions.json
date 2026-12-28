@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-25",
+  "updatedOn": "2026-12-28",
   "policy": "Every prior external image reference is retained here for audit. Only unique exact images with complete creator, source and licence metadata remain active on the site. filePath null means the image has not been mirrored locally.",
   "summary": {
     "recipeCount": 305,
@@ -17,11 +17,11 @@
     "sourcedAndIndividuallyVerifiedThisRun": 0,
     "validatedThisRun": 0,
     "localFilesAddedThisRun": 0,
-    "note": "Run 16 (25 Dec 2026): generated one usable, distinct AI illustrative candidate for recipe 005 Kathal Soy Masala. Its WebP binary was not integrated into the GitHub tree, so it remains pending and inactive. Two additional generated jackfruit outputs were rejected as near-duplicates and were not assigned to other recipes. Recipe 005 and 006 individual-page culinary inspiration references were updated.",
-    "lastRunDate": "2026-12-25",
+    "note": "Run 17 (28 Dec 2026): generated one distinct AI illustrative candidate for recipe 003 Aloo Methi with Tofu and Roasted Chana. Converted locally to WebP and verified file signature and SHA-256. Binary is not yet committed to GitHub; image remains inactive and pending. No sourced images or live image validations were completed.",
+    "lastRunDate": "2026-12-28",
     "exactLocalFilesAddedThisRun": 0,
     "similarLocalFilesAddedThisRun": 0,
-    "acceptedGeneratedAwaitingUpload": 12,
+    "acceptedGeneratedAwaitingUpload": 13,
     "heldOrRejectedGeneratedCandidates": 10,
     "uploadedGeneratedThisRun": 0
   },
@@ -3762,6 +3762,21 @@
       "generationId": "e2cdc0e9-29dc-4a0d-ba07-d1c89a2d6f2e",
       "match": "dish-specific-illustrative-candidate",
       "matchNote": "Depicts raw jackfruit and soy-chunk-like pieces in a tomato-onion masala. AI-generated illustration, not an actual cooked-batch photograph. Binary not yet committed."
+    },
+    {
+      "recipeId": 3,
+      "filePath": "assets/images/recipes/003.webp",
+      "creator": "OpenAI image generation",
+      "sourceUrl": null,
+      "licenseName": "AI-generated; not an external reused image",
+      "licenseUrl": null,
+      "match": "recipe-specific-ai-illustration",
+      "status": "ai-generated-local-validated-awaiting-binary-upload",
+      "activeOnSite": false,
+      "generatedOn": "2026-12-28",
+      "generationId": "a91b93ad-7f05-4b4b-b60d-ce83473a8872",
+      "localSha256": "7803ca59b4b10db71f18860c8bb9d568c3ee18c780abf4fb53606cb2b0a171ec",
+      "note": "Illustrative aloo methi with potato, methi, tofu and roasted chana; not a photograph of an actual cooked batch."
     }
   ]
 }
