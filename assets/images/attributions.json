@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-28",
+  "updatedOn": "2026-12-29",
   "policy": "Every prior external image reference is retained here for audit. Only unique exact images with complete creator, source and licence metadata remain active on the site. filePath null means the image has not been mirrored locally.",
   "summary": {
     "recipeCount": 305,
@@ -17,11 +17,11 @@
     "sourcedAndIndividuallyVerifiedThisRun": 0,
     "validatedThisRun": 0,
     "localFilesAddedThisRun": 0,
-    "note": "Run 17 (28 Dec 2026): generated one distinct AI illustrative candidate for recipe 003 Aloo Methi with Tofu and Roasted Chana. Converted locally to WebP and verified file signature and SHA-256. Binary is not yet committed to GitHub; image remains inactive and pending. No sourced images or live image validations were completed.",
-    "lastRunDate": "2026-12-28",
+    "note": "Run 18 (29 Dec 2026): generated one distinct AI illustrative candidate for recipe 008 Aloo Chana Rasedar. Converted locally to WebP and verified format, dimensions and SHA-256. Binary is not committed to GitHub; image remains inactive and pending.",
+    "lastRunDate": "2026-12-29",
     "exactLocalFilesAddedThisRun": 0,
     "similarLocalFilesAddedThisRun": 0,
-    "acceptedGeneratedAwaitingUpload": 13,
+    "acceptedGeneratedAwaitingUpload": 14,
     "heldOrRejectedGeneratedCandidates": 10,
     "uploadedGeneratedThisRun": 0
   },
@@ -3777,6 +3777,25 @@
       "generationId": "a91b93ad-7f05-4b4b-b60d-ce83473a8872",
       "localSha256": "7803ca59b4b10db71f18860c8bb9d568c3ee18c780abf4fb53606cb2b0a171ec",
       "note": "Illustrative aloo methi with potato, methi, tofu and roasted chana; not a photograph of an actual cooked batch."
+    },
+    {
+      "recipeId": 8,
+      "filePath": null,
+      "creator": "AI-generated with OpenAI image generation",
+      "sourceUrl": null,
+      "licenseName": "AI-generated; not an externally sourced/licensed photograph",
+      "licenseUrl": null,
+      "sourceTitle": "Aloo Chana Rasedar — AI illustrative candidate",
+      "match": "exact-dish-illustrative",
+      "status": "generated-ai-candidate-awaiting-binary-upload",
+      "activeOnSite": false,
+      "generationDate": "2026-12-29",
+      "generationId": "ca138f4e-033c-4ea0-bc71-533a15ca2358",
+      "format": "WebP",
+      "dimensions": "1536x1024",
+      "fileBytes": 232460,
+      "fileSha256": "867798b0e20cdfd4aeb79b93131ff1ece6870b5bbe150f8c7d973af3d5f7e126",
+      "note": "Depicts kala chana and potato in tomato-spiced gravy. AI-generated illustration, not a photograph of an actual cooked batch."
     }
   ]
 }
