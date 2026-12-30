@@ -4,63 +4,71 @@
   "category": "Dal & Beans",
   "servings": 2,
   "vegan": true,
-  "protein": 13,
-  "cal": 195,
-  "carbs": 25,
-  "fiber": 8,
-  "fat": 5,
-  "prep": 12,
-  "cook": 23,
-  "mins": 35,
+  "protein": 15,
+  "cal": 297,
+  "carbs": 50,
+  "fiber": 13,
+  "fat": 7,
+  "prep": 15,
+  "cook": 35,
+  "mins": 95,
   "ingredients": [
-    "300 g bottle gourd",
-    "½ cup dry chana dal, soaked",
-    "1 tomato and ginger",
-    "Jeera, hing, turmeric and 1 tsp oil"
+    "120 g dry chana dal (Bengal gram), rinsed and soaked 45 minutes; drain",
+    "350 g tender bottle gourd (lauki), peeled if needed and cut into 1.5 cm cubes; discard if it tastes bitter",
+    "80 g onion, finely chopped",
+    "120 g ripe tomato, finely chopped",
+    "10 g fresh ginger, finely grated",
+    "1 green chilli (about 5 g), slit or finely chopped",
+    "5 ml canola or rice-bran oil",
+    "¾ tsp cumin seeds",
+    "¼ tsp turmeric",
+    "½ tsp ground coriander",
+    "¼ tsp Kashmiri chilli powder, or to taste",
+    "⅛ tsp asafoetida (use wheat-free hing if required)",
+    "¼ tsp garam masala",
+    "¼ tsp fine salt, or to taste",
+    "450–550 ml hot water, added gradually",
+    "10 g fresh coriander leaves, chopped",
+    "1 tsp lemon juice, optional"
   ],
   "steps": [
-    "Soak chana dal 30–60 minutes.",
-    "Pressure-cook with lauki, turmeric and water until tender.",
-    "Prepare a light tomato-ginger tempering.",
-    "Combine, simmer and finish with coriander and lemon."
+    "Rinse the chana dal until the water is mostly clear. Cover with plenty of water and soak for 45 minutes; drain. Keep the lauki, onion, tomato and aromatics prepared before heating the pan.",
+    "Heat the measured oil in a heavy saucepan or kadai over medium heat. Add cumin seeds and let them sizzle. Add asafoetida, onion and ginger; cook for 3–4 minutes until the onion softens but does not need to brown deeply.",
+    "Add tomato, green chilli, turmeric, ground coriander and chilli powder. Cook for 4–5 minutes, stirring, until the tomato collapses into a coarse masala. Add a spoonful of water if the spices catch.",
+    "Stir in the drained chana dal and lauki. Add 450 ml hot water and salt. Bring to a gentle boil, then cover partially and simmer on low for 25–30 minutes, stirring occasionally. Add more hot water in small amounts if needed.",
+    "Check that the chana dal is tender but still holds its shape and the lauki is soft. If the dal remains firm, continue simmering and add water as needed; cooking time varies with dal age and soaking.",
+    "Uncover and simmer briefly to reach a medium, spoonable consistency. Stir in garam masala and half the coriander. Taste and adjust salt and chilli.",
+    "Turn off the heat. Finish with the remaining coriander and optional lemon juice. Rest for 5 minutes before serving so the gravy settles."
   ],
-  "note": "A useful everyday combination of lentils, vegetables and fibre.",
+  "note": "A North Indian home-style lauki and chana-dal curry. Chana dal should be tender but retain some shape while the bottle gourd softens into the gravy.",
   "inspirationReferences": [
     {
       "site": "Dassana's Veg Recipes",
       "title": "Lauki Chana Dal | Dudhi Chana Dal",
       "url": "https://www.vegrecipesofindia.com/lauki-chana-dal-curry-recipe/",
-      "note": "Bottle-gourd and split-chickpea pairing, pressure-cooker/pan options and medium gravy consistency.",
+      "note": "Opened the individual North Indian recipe page and reviewed the soaked chana dal, bottle-gourd proportion, cumin-onion-ginger-tomato base and pressure-cooker or open-pan options. The Kitchen version uses its own measured batch, low-oil stovetop method and ingredient-level estimates.",
       "referenceType": "culinary-inspiration",
-      "linkCheck": "loaded-ok"
+      "linkCheck": "opened-and-reviewed-2026-12-30"
     },
     {
-      "site": "abhasbiharichowka.wordpress.com",
-      "title": "Lauki Chana Dal | Biharirasoi",
-      "url": "https://abhasbiharichowka.wordpress.com/2012/01/31/lauki-chana-dal/",
-      "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+      "site": "Hebbars Kitchen",
+      "title": "Lauki Chana Dal Recipe | Healthy Dudhi Chana Dal In Pressure Cooker",
+      "url": "https://hebbarskitchen.com/lauki-chana-dal-recipe-healthy-dudhi/",
+      "note": "Opened the individual recipe page and reviewed its two-in-one dal-and-lauki framing, chana dal texture guidance and option to cook the lentils separately before combining. The Kitchen method and proportions are independently written and omit the source's ghee-heavy tempering.",
       "referenceType": "culinary-inspiration",
-      "linkCheck": "loaded-ok"
+      "linkCheck": "opened-and-reviewed-2026-12-30"
     },
     {
-      "site": "juntoplan.com",
-      "title": "Lauki chana dal · JuntoPlan recipe",
-      "url": "https://juntoplan.com/recipes/lauki-chana-dal",
-      "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+      "site": "Archana's Kitchen",
+      "title": "Lauki Chana Dal Recipe | Dudhi Chana Dal | High Protein Bottle Gourd Lentil Curry",
+      "url": "https://www.archanaskitchen.com/recipe/doodhi-lauki-channa-dal-bottle-gourd-cooked-in-a-lentil-curry",
+      "note": "Reviewed the individual Gujarati lauki-chana dal page for separately cooked dal, bottle-gourd masala and cumin tempering. It is recorded as a regional comparison, not as evidence that the Kitchen's North Indian seasoning is Gujarati.",
       "referenceType": "culinary-inspiration",
-      "linkCheck": "loaded-ok"
-    },
-    {
-      "site": "cookwithambarish.com",
-      "title": "Lauki Chana Dal - Cook with Ambarish",
-      "url": "https://www.cookwithambarish.com/recipes/lauki-chana-dal",
-      "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
-      "referenceType": "culinary-inspiration",
-      "linkCheck": "loaded-ok"
+      "linkCheck": "opened-and-reviewed-2026-12-30"
     }
   ],
   "editorialStatus": "draft-requires-kitchen-testing",
-  "nutritionStatus": "estimate",
+  "nutritionStatus": "ingredient-level estimate; not laboratory-tested",
   "image": "/assets/images/recipes/010.webp",
   "imageStatus": "licensed-commons-local-validated",
   "imageAttribution": {
@@ -69,5 +77,122 @@
     "licenseName": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "match": "exact"
-  }
+  },
+  "imagePath": "/assets/images/recipes/010.webp",
+  "cuisine": "North Indian home cooking",
+  "region": "North India; lauki-chana dal is also prepared in neighbouring regional home kitchens",
+  "eggFree": true,
+  "nutFree": true,
+  "allergens": [
+    "No intentional egg or tree nuts; check packaged asafoetida and spice blends for cross-contact."
+  ],
+  "methodLabel": "Stovetop, covered saucepan or kadai",
+  "equipment": [
+    "Kitchen scale and measuring spoons",
+    "Mixing bowl for soaking dal",
+    "Heavy saucepan or deep kadai with lid",
+    "Knife and chopping board",
+    "Wooden spoon"
+  ],
+  "adaptationNotes": [
+    "Soak the chana dal for 45 minutes; older dal may need longer soaking and simmering.",
+    "Keep the dal intact rather than cooking it to a puree; add hot water gradually because lauki releases moisture.",
+    "Bottle gourd should taste mild. Discard it if it tastes bitter; do not try to mask bitterness with spices.",
+    "For a thicker gravy, lightly mash one spoonful of cooked dal against the side of the pan and stir it back in.",
+    "The stovetop method is the tested-on-paper editorial method; no pressure-cooker or appliance timing is claimed."
+  ],
+  "veganOption": "Vegan as written when using plant-derived asafoetida and oil; no dairy or ghee is required.",
+  "servingGuidance": "Chana dal is a carbohydrate contributor as well as a protein source. This bowl already contains a substantial pulse portion; pair it with non-starchy vegetables and choose a modest roti or rice portion rather than treating the dal as carbohydrate-free. Use the ADA plate framework as a general visual guide, not an individualized prescription.",
+  "nutritionMethod": "Approximate ingredient-level estimates use generic USDA FoodData Central composition entries scaled to edible weights: 120 g dry chana dal, 350 g raw bottle gourd, onion, tomato, ginger, chilli, 5 ml canola oil and small spice quantities. Chana-dal composition is represented by a dry Bengal-gram/split-chickpea entry; exact cultivar and cooking yield vary. Values are rounded estimates, not laboratory analysis. Per-serving headline macros are rounded from batch estimates and use a fibre-adjusted calorie cross-check.",
+  "testingStatus": "not-kitchen-tested",
+  "calorieCalculation": "fiber-adjusted-atwater",
+  "saturatedFat": 0.8,
+  "ingredientNutrition": [
+    {
+      "ingredient": "Dry chana dal, 120 g",
+      "basis": "USDA FoodData Central dry Bengal gram/split chickpea composition proxy, scaled by weight",
+      "caloriesPerBatch": 436,
+      "proteinGPerBatch": 24.7,
+      "carbsGPerBatch": 72,
+      "fiberGPerBatch": 20.4,
+      "fatGPerBatch": 7.2
+    },
+    {
+      "ingredient": "Bottle gourd, 350 g",
+      "basis": "USDA FoodData Central raw bottle-gourd composition estimate",
+      "caloriesPerBatch": 53,
+      "proteinGPerBatch": 2.1,
+      "carbsGPerBatch": 12.3,
+      "fiberGPerBatch": 2.1,
+      "fatGPerBatch": 0.35
+    },
+    {
+      "ingredient": "Onion, 80 g",
+      "basis": "USDA FoodData Central raw onion entry, scaled by weight",
+      "caloriesPerBatch": 32,
+      "proteinGPerBatch": 0.9,
+      "carbsGPerBatch": 7.5,
+      "fiberGPerBatch": 1.4,
+      "fatGPerBatch": 0.1
+    },
+    {
+      "ingredient": "Tomato, 120 g",
+      "basis": "USDA FoodData Central raw tomato entry, scaled by weight",
+      "caloriesPerBatch": 22,
+      "proteinGPerBatch": 1.1,
+      "carbsGPerBatch": 4.7,
+      "fiberGPerBatch": 1.4,
+      "fatGPerBatch": 0.2
+    },
+    {
+      "ingredient": "Ginger and green chilli, 15 g",
+      "basis": "USDA generic raw ingredient estimates",
+      "caloriesPerBatch": 10,
+      "proteinGPerBatch": 0.3,
+      "carbsGPerBatch": 2.3,
+      "fiberGPerBatch": 0.4,
+      "fatGPerBatch": 0.1
+    },
+    {
+      "ingredient": "Canola oil, 5 ml",
+      "basis": "USDA FoodData Central canola oil entry; measured amount",
+      "caloriesPerBatch": 40,
+      "proteinGPerBatch": 0,
+      "carbsGPerBatch": 0,
+      "fiberGPerBatch": 0,
+      "fatGPerBatch": 4.5
+    },
+    {
+      "ingredient": "Coriander, spices and optional lemon",
+      "basis": "USDA generic ingredient estimates; small quantities approximated",
+      "caloriesPerBatch": 12,
+      "proteinGPerBatch": 0.5,
+      "carbsGPerBatch": 1.2,
+      "fiberGPerBatch": 0.7,
+      "fatGPerBatch": 0.1
+    }
+  ],
+  "nutritionReferences": [
+    {
+      "publisher": "USDA Agricultural Research Service",
+      "title": "FoodData Central",
+      "url": "https://fdc.nal.usda.gov/",
+      "referenceType": "ingredient-nutrition-data",
+      "note": "Generic dry Bengal gram/split chickpea, raw bottle gourd, onion, tomato, aromatics and canola-oil composition estimates scaled to stated edible weights."
+    },
+    {
+      "publisher": "ICMR-National Institute of Nutrition",
+      "title": "Dietary Guidelines for Indians (2024)",
+      "url": "https://nin.res.in/dietaryguidelines/pdfjs/locale/DGI_2024.pdf",
+      "referenceType": "dietary-guidance",
+      "note": "General guidance on dietary variety, pulses, vegetables and moderation of added fats."
+    },
+    {
+      "publisher": "American Diabetes Association",
+      "title": "Plan Your Diabetes Plate",
+      "url": "https://diabetes.org/food-nutrition/eating-healthy/diabetes-plate-method",
+      "referenceType": "dietary-guidance",
+      "note": "General plate-balance framework; chana dal is counted as a carbohydrate-containing pulse as well as a protein source."
+    }
+  ]
 }
