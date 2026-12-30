@@ -341,33 +341,25 @@
           "site": "Dassana's Veg Recipes",
           "title": "Lauki Chana Dal | Dudhi Chana Dal",
           "url": "https://www.vegrecipesofindia.com/lauki-chana-dal-curry-recipe/",
-          "note": "Bottle-gourd and split-chickpea pairing, pressure-cooker/pan options and medium gravy consistency.",
+          "note": "Opened the individual North Indian recipe page and reviewed the soaked chana dal, bottle-gourd proportion, cumin-onion-ginger-tomato base and pressure-cooker or open-pan options. The Kitchen version uses its own measured batch, low-oil stovetop method and ingredient-level estimates.",
           "referenceType": "culinary-inspiration",
-          "linkCheck": "loaded-ok"
+          "linkCheck": "opened-and-reviewed-2026-12-30"
         },
         {
-          "site": "abhasbiharichowka.wordpress.com",
-          "title": "Lauki Chana Dal | Biharirasoi",
-          "url": "https://abhasbiharichowka.wordpress.com/2012/01/31/lauki-chana-dal/",
-          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "site": "Hebbars Kitchen",
+          "title": "Lauki Chana Dal Recipe | Healthy Dudhi Chana Dal In Pressure Cooker",
+          "url": "https://hebbarskitchen.com/lauki-chana-dal-recipe-healthy-dudhi/",
+          "note": "Opened the individual recipe page and reviewed its two-in-one dal-and-lauki framing, chana dal texture guidance and option to cook the lentils separately before combining. The Kitchen method and proportions are independently written and omit the source's ghee-heavy tempering.",
           "referenceType": "culinary-inspiration",
-          "linkCheck": "loaded-ok"
+          "linkCheck": "opened-and-reviewed-2026-12-30"
         },
         {
-          "site": "juntoplan.com",
-          "title": "Lauki chana dal · JuntoPlan recipe",
-          "url": "https://juntoplan.com/recipes/lauki-chana-dal",
-          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+          "site": "Archana's Kitchen",
+          "title": "Lauki Chana Dal Recipe | Dudhi Chana Dal | High Protein Bottle Gourd Lentil Curry",
+          "url": "https://www.archanaskitchen.com/recipe/doodhi-lauki-channa-dal-bottle-gourd-cooked-in-a-lentil-curry",
+          "note": "Reviewed the individual Gujarati lauki-chana dal page for separately cooked dal, bottle-gourd masala and cumin tempering. It is recorded as a regional comparison, not as evidence that the Kitchen's North Indian seasoning is Gujarati.",
           "referenceType": "culinary-inspiration",
-          "linkCheck": "loaded-ok"
-        },
-        {
-          "site": "cookwithambarish.com",
-          "title": "Lauki Chana Dal - Cook with Ambarish",
-          "url": "https://www.cookwithambarish.com/recipes/lauki-chana-dal",
-          "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
-          "referenceType": "culinary-inspiration",
-          "linkCheck": "loaded-ok"
+          "linkCheck": "opened-and-reviewed-2026-12-30"
         }
       ],
       "inspirationStatus": "researched-exact-page"
@@ -7268,5 +7260,5 @@
       "inspirationStatus": "researched-exact-page"
     }
   ],
-  "updatedOn": "2026-12-22"
+  "updatedOn": "2026-12-30"
 }
