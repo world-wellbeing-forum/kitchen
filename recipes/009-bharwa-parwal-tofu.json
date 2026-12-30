@@ -4,27 +4,44 @@
   "category": "Sabzi",
   "servings": 2,
   "vegan": true,
-  "protein": 14,
-  "cal": 180,
-  "carbs": 15,
+  "protein": 15,
+  "cal": 177,
+  "carbs": 13,
   "fiber": 5,
-  "fat": 7,
+  "fat": 9,
   "prep": 12,
   "cook": 23,
   "mins": 35,
   "ingredients": [
-    "6 medium parwal",
-    "150 g firm tofu",
-    "1 tomato",
-    "Saunf, amchur, turmeric and 1 tsp oil"
+    "250 g small-to-medium parwal (pointed gourd), washed, lightly scraped and trimmed",
+    "150 g firm tofu, drained and pressed for 10 minutes, then finely crumbled",
+    "60 g onion, finely chopped",
+    "60 g ripe tomato, finely chopped",
+    "8 g fresh ginger, finely grated",
+    "1 green chilli (about 5 g), finely chopped",
+    "5 ml (1 tsp) canola or rice-bran oil, divided",
+    "½ tsp cumin seeds",
+    "½ tsp fennel seeds, lightly crushed",
+    "½ tsp ground coriander",
+    "¼ tsp ground turmeric",
+    "¼ tsp Kashmiri chilli powder, or to taste",
+    "¼ tsp amchur (dry mango powder)",
+    "⅛ tsp garam masala",
+    "⅛ tsp asafoetida; choose a wheat-free product if required",
+    "¼ tsp fine salt, or to taste",
+    "2–3 tbsp water, as needed",
+    "1 tbsp chopped fresh coriander leaves"
   ],
   "steps": [
-    "Scrape and slit parwal lengthwise.",
-    "Mash tofu with spices and stuff parwal.",
-    "Cook covered with tomato and a little water.",
-    "Turn gently until tender."
+    "Pat the parwal dry. Trim both ends and scrape only the rough outer ridges if needed. Make one lengthwise slit in each gourd without cutting it in half. Use the tip of a small spoon to remove only large, hard seeds; keep the walls intact. Reserve any tender scooped flesh and chop it finely.",
+    "Heat half the measured oil in a small pan over medium-low heat. Add the crumbled tofu and cook for 3–4 minutes, stirring, until excess moisture evaporates and the crumbs begin to look lightly dry. Transfer to a bowl.",
+    "In the same pan add the remaining oil, cumin and fennel. When aromatic, add asafoetida, onion, ginger and green chilli. Cook for 3–4 minutes until the onion softens without becoming deeply browned.",
+    "Add the chopped tomato, reserved parwal flesh, coriander, turmeric, chilli powder and salt. Cook for 3–4 minutes until the tomato softens and the mixture is no longer watery. Stir in the tofu, amchur and garam masala; cook for 1–2 minutes. Cool until easy to handle.",
+    "Carefully spoon the tofu masala into each parwal slit. Do not overfill; reserve any extra filling to cook alongside the gourds.",
+    "Arrange the stuffed parwal in a single layer in the same wide kadai. Add 2 tablespoons water around (not over) the gourds, cover and cook on low heat for 7–9 minutes. Turn each gourd gently with two spoons, add the remaining water only if the pan is dry, cover and cook another 7–9 minutes until tender but still holding its shape.",
+    "Uncover and cook for 1–2 minutes to evaporate excess moisture. Add any reserved filling to the pan and heat through. Finish with coriander leaves and serve."
   ],
-  "note": "Tofu filling avoids a heavy, high-saturated-fat filling.",
+  "note": "A North Indian stuffed-pointed-gourd sabzi developed for World Wellbeing Kitchen. The intact slit parwal and gently covered pan-cooking follow familiar bharwa-parwal technique; the filling is an original tofu, onion, tomato and aromatic-spice adaptation rather than the besan-and-peanut filling used in some versions.",
   "inspirationReferences": [
     {
       "site": "Dassana's Veg Recipes",
@@ -38,9 +55,9 @@
       "site": "Indian Cooking Manual",
       "title": "Bharwan (stuff) Parwal – Indian Cooking Manual",
       "url": "https://www.indiancookingmanual.com/bharwan-stuff-parwal/",
-      "note": "Page found in the original recipe research for this dish; used for technique and regional context. Our recipe is an independent adaptation.",
+      "note": "Opened the individual Bihar stuffed-parwal page and reviewed its onion-ginger filling, slit-and-scoop preparation and low-heat covered cooking. Its larger oil quantity and filling formula were not copied; the Kitchen tofu filling and measured-oil method are original.",
       "referenceType": "culinary-inspiration",
-      "linkCheck": "loaded-ok"
+      "linkCheck": "opened-and-reviewed-2026-12-28"
     },
     {
       "site": "zh-hant.decentespresso.com",
@@ -62,15 +79,121 @@
       "site": "Archana's Kitchen",
       "title": "Bharwa Parwal Sabzi Recipe -Stuffed Pointed Gourd Dry Vegetable",
       "url": "https://www.archanaskitchen.com/recipe/bharwa-parwal-sabzi-stuffed-pointed-gourd-dry-vegetable",
-      "note": "Reviewed the individual stuffed-parwal page for keeping the pointed gourd intact, making a dry spiced filling, stuffing through a lengthwise slit and gently covered pan-cooking. This Kitchen version uses tofu instead of besan-peanut stuffing.",
+      "note": "Reviewed the individual North Indian stuffed-parwal page for keeping the pointed gourd intact, preparing a dry spiced filling, stuffing through a lengthwise slit and covered low-heat pan-cooking. The Kitchen version replaces the source's besan-and-peanut stuffing with tofu and writes its own measured formula.",
       "referenceType": "culinary-inspiration",
-      "linkCheck": "opened-and-reviewed"
+      "linkCheck": "opened-and-reviewed-2026-12-28"
     }
   ],
   "editorialStatus": "draft-requires-kitchen-testing",
-  "nutritionStatus": "estimate",
+  "nutritionStatus": "ingredient-level estimate; not laboratory-tested",
   "image": null,
   "imagePath": null,
   "imageStatus": "approved-ai-image-awaiting-binary-upload",
-  "imagePendingReason": "AI-generated illustrative image generated 2026-12-14; current local candidate 960x720 WebP, 196478 bytes, SHA-256 0fd415124d494c9c9a5f13a551e5c6dddcf03b4d0fbfd837534c0e5234394d69; generation ID e4f6d37b-b879-4444-88cc-57fa0d3c32c0. Bharwa Parwal Tofu with pointed gourds slit and filled with tofu-spice crumble, cooked in tomato masala; AI-generated illustration, not an actual cooked-batch photograph. Awaiting verified GitHub binary upload."
+  "imagePendingReason": "AI-generated illustrative image generated 2026-12-14; current local candidate 960x720 WebP, 196478 bytes, SHA-256 0fd415124d494c9c9a5f13a551e5c6dddcf03b4d0fbfd837534c0e5234394d69; generation ID e4f6d37b-b879-4444-88cc-57fa0d3c32c0. Bharwa Parwal Tofu with pointed gourds slit and filled with tofu-spice crumble, cooked in tomato masala; AI-generated illustration, not an actual cooked-batch photograph. Awaiting verified GitHub binary upload.",
+  "cuisine": "North Indian home cooking",
+  "region": "Uttar Pradesh and neighbouring North Indian regions",
+  "portionSize": "Half the batch: 3 stuffed parwal per serving",
+  "eggFree": true,
+  "nutFree": true,
+  "allergens": [
+    "Contains soy (tofu); check packaged asafoetida for wheat-containing fillers and cross-contact."
+  ],
+  "methodLabel": "Stovetop, covered kadai",
+  "equipment": [
+    "Kitchen scale and measuring spoons",
+    "Small mixing bowl",
+    "Paring knife and small spoon",
+    "Wide lidded kadai or heavy skillet",
+    "Spatula and serving plate"
+  ],
+  "adaptationNotes": [
+    "Parwal sizes vary; choose small-to-medium gourds of similar thickness so they soften at roughly the same rate.",
+    "Press tofu sufficiently to keep the filling crumbly. If it is wet, cook it a little longer before stuffing.",
+    "Amchur supplies the dry tang common in North Indian sabzi; add it near the end so its flavour remains distinct.",
+    "Use a wheat-free asafoetida product when gluten avoidance is needed; check all packaged spice labels.",
+    "The recipe is vegan as written. No dairy, ghee or egg is required."
+  ],
+  "veganOption": "The base recipe is naturally vegan; use plant-based tofu and oil as listed.",
+  "servingGuidance": "Three stuffed parwal make one serving. Parwal contributes carbohydrate, and tofu also contributes a small amount; count this dish within the meal's carbohydrate and protein portions rather than assuming it is carbohydrate-free. Pair with a generous non-starchy vegetable salad or cooked greens. If serving with roti or rice, count that grain separately and adjust the portion to individual needs.",
+  "nutritionMethod": "Approximate per-serving values are estimated from weighed ingredients using USDA FoodData Central generic entries, including firm tofu (FDC 172475), and standard raw-vegetable and oil entries. The batch contains 250 g parwal, 150 g firm tofu, onion, tomato, aromatics and 5 ml oil; spice quantities are small and estimated. Values are rounded and will vary with tofu firmness, parwal size and actual oil retained. These are estimates, not laboratory analyses. Headline per-serving macros were reconciled against the listed ingredientNutrition batch totals and rounded after division by two servings.",
+  "testingStatus": "not-kitchen-tested",
+  "calorieCalculation": "fiber-adjusted-atwater",
+  "saturatedFat": 1.1,
+  "ingredientNutrition": [
+    {
+      "ingredient": "Parwal, 250 g",
+      "basis": "USDA raw pointed-gourd/related raw gourd composition proxy; local varieties vary",
+      "caloriesPerBatch": 50,
+      "proteinGPerBatch": 2.5,
+      "carbsGPerBatch": 12,
+      "fiberGPerBatch": 4,
+      "fatGPerBatch": 0.3
+    },
+    {
+      "ingredient": "Firm tofu, 150 g",
+      "basis": "USDA FoodData Central FDC 172475, scaled by weight",
+      "caloriesPerBatch": 216,
+      "proteinGPerBatch": 26,
+      "carbsGPerBatch": 4.2,
+      "fiberGPerBatch": 3.5,
+      "fatGPerBatch": 13.1
+    },
+    {
+      "ingredient": "Onion and tomato, 120 g total",
+      "basis": "USDA FoodData Central raw ingredient entries, approximate",
+      "caloriesPerBatch": 35,
+      "proteinGPerBatch": 1.3,
+      "carbsGPerBatch": 8,
+      "fiberGPerBatch": 1.8,
+      "fatGPerBatch": 0.2
+    },
+    {
+      "ingredient": "Canola oil, 5 ml",
+      "basis": "USDA FoodData Central canola oil entry; measured amount",
+      "caloriesPerBatch": 40,
+      "proteinGPerBatch": 0,
+      "carbsGPerBatch": 0,
+      "fiberGPerBatch": 0,
+      "fatGPerBatch": 4.5
+    },
+    {
+      "ingredient": "Ginger, chilli, herbs and spices",
+      "basis": "USDA generic ingredient entries; small quantities approximated",
+      "caloriesPerBatch": 12,
+      "proteinGPerBatch": 0.5,
+      "carbsGPerBatch": 2,
+      "fiberGPerBatch": 0.7,
+      "fatGPerBatch": 0.2
+    }
+  ],
+  "nutritionReferences": [
+    {
+      "publisher": "USDA FoodData Central",
+      "title": "Tofu, raw, firm, prepared with calcium sulfate — FDC 172475",
+      "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/172475/nutrients",
+      "referenceType": "ingredient-nutrition-data",
+      "note": "Firm-tofu composition scaled to 150 g; tofu brand and coagulant affect values."
+    },
+    {
+      "publisher": "USDA Agricultural Research Service",
+      "title": "FoodData Central",
+      "url": "https://fdc.nal.usda.gov/",
+      "referenceType": "ingredient-nutrition-data",
+      "note": "Raw vegetable, aromatics and canola-oil composition estimates; ingredient weights are used for batch scaling."
+    },
+    {
+      "publisher": "ICMR-National Institute of Nutrition",
+      "title": "Dietary Guidelines for Indians (2024)",
+      "url": "https://nin.res.in/dietaryguidelines/pdfjs/locale/DGI_2024.pdf",
+      "referenceType": "dietary-guidance",
+      "note": "Guidance on dietary variety, vegetables, pulses and moderation of added fats."
+    },
+    {
+      "publisher": "American Diabetes Association",
+      "title": "Plan Your Diabetes Plate",
+      "url": "https://diabetes.org/food-nutrition/eating-healthy/diabetes-plate-method",
+      "referenceType": "dietary-guidance",
+      "note": "Used as a general portion framework for non-starchy vegetables, protein foods and carbohydrate foods; not an individualized prescription."
+    }
+  ]
 }
