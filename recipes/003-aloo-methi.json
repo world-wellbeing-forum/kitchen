@@ -168,5 +168,6 @@
   "servingGuidance": "Potato and roasted chana both contribute carbohydrate. For a balanced plate, serve with additional non-starchy vegetables and a measured grain or roti portion if desired; do not treat the tofu as eliminating the carbohydrate contribution of the other ingredients.",
   "veganOption": "Vegan as written when using plant-derived hing and checking packaged ingredients; no dairy garnish is included. Soy is an allergen.",
   "testingStatus": "not-yet-kitchen-tested",
-  "originalDevelopment": "Original protein-forward adaptation of Punjabi aloo methi using tofu and roasted chana; the dry-sabzi technique and light methi seasoning are informed by the cited individual pages."
+  "originalDevelopment": "Original protein-forward adaptation of Punjabi aloo methi using tofu and roasted chana; the dry-sabzi technique and light methi seasoning are informed by the cited individual pages.",
+  "calorieCalculation": "fiber-adjusted-atwater"
 }
