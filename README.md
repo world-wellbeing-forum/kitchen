@@ -10,7 +10,7 @@ A collection of 306 plant-forward vegetarian and vegan recipes and kitchen resou
 Live site: https://kitchen.worldwellbeingforum.com
 
 ## What is on the site
-- **16 collection pages**: Uttar Pradesh home classics, morning meals, soups, sabzi and curry, paneer and tofu, dals, grains and millets, bowls, snacks and chaat, oven, air-fryer, microwave, world dishes and sweets.
+- **17 collection pages**: Uttar Pradesh home classics, morning meals, soups, sabzi and curry, paneer and tofu, dals, grains and millets, bowls, snacks and chaat, oven, air-fryer, microwave, world dishes and sweets.
 - **306 recipe pages**, each with ingredients, a method written for its appliance, estimated nutrition, the six tastes (shad rasa) found in the dish, and cooking-inspiration links.
 - **Kitchen Wisdom**: the six tastes, the spice shelf, the rhythm of the day and eating with the seasons.
 - **Browse and search**, plus a **weekly planner, shopping list and protein tracker** (saved in the visitor's browser only).
