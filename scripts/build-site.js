@@ -12,7 +12,7 @@ const images=fs.existsSync(imgFile)?JSON.parse(fs.readFileSync(imgFile,'utf8')):
 const slugify=s=>s.toLowerCase().replace(/[’']/g,'').replace(/&/g,'and').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 
 const COLLECTIONS=[
- {slug:'up-home-classics',title:'Uttar Pradesh Home Classics',group:'everyday',range:[1,25],blurb:'Everyday sabzis, dals and chaat from the kitchens of Uttar Pradesh, rebuilt with more plant protein and far less oil.',tile:'linear-gradient(135deg,#b4532e,#d89a1b)',glyph:'अ'},
+ {slug:'up-home-classics',title:'Uttar Pradesh Home Classics',group:'everyday',range:[1,26],blurb:'Everyday sabzis, dals and chaat from the kitchens of Uttar Pradesh, rebuilt with more plant protein and far less oil.',tile:'linear-gradient(135deg,#b4532e,#d89a1b)',glyph:'अ'},
  {slug:'morning-meals',title:'Morning Meals',group:'everyday',range:[26,65],blurb:'Chillas, idlis, upma and porridges that carry protein into the first meal of the day.',tile:'linear-gradient(135deg,#d89a1b,#e9c46a)',glyph:'☀'},
  {slug:'soups-broths',title:'Soups & Broths',group:'everyday',range:[66,85],blurb:'Warm, gentle bowls of lentils, vegetables and spice. Light enough for evening, filling enough for a meal.',tile:'linear-gradient(135deg,#3d6350,#6b9080)',glyph:'♨'},
  {slug:'sabzi-curry',title:'Sabzi & Curry Classics',group:'everyday',range:[86,105],blurb:'Restaurant favourites and regional specialities, without the cream, butter or deep-frying.',tile:'linear-gradient(135deg,#8c3b1f,#c8693c)',glyph:'❋'},
@@ -27,7 +27,7 @@ const COLLECTIONS=[
  {slug:'world-kitchen',title:'From Around the World',group:'beyond',range:[266,285],blurb:'Plant-forward dishes from Thailand to Peru, kept free of nuts and eggs.',tile:'linear-gradient(135deg,#6a4c93,#a07bc0)',glyph:'✧'},
  {slug:'sweet-endings',title:'Sweet Endings',group:'beyond',range:[286,300],blurb:'Desserts sweetened with fruit, with no added sugar.',tile:'linear-gradient(135deg,#a64b6a,#d98aa3)',glyph:'❦'},
  {slug:'seasonal-greens',title:'Seasonal Regional Vegetables',group:'everyday',range:[301,303],blurb:'Seasonal greens, winter roots and regional flower-bud vegetables inspired by Indian home cooking, adapted with measured oil and added plant protein.',tile:'linear-gradient(135deg,#3d6350,#8ca77a)',glyph:'✿'},
- {slug:'bihari-eastern-classics',title:'Bihari & Eastern Indian Home Cooking',group:'everyday',range:[304,305],blurb:'Steamed rice-flour pithas and sattu-stuffed breads with pulse-rich regional home cooking from Bihar and eastern India.',tile:'linear-gradient(135deg,#8a5a3b,#c58b56)',glyph:'पि'}
+ {slug:'bihari-eastern-classics',title:'Bihari & Eastern Indian Home Cooking',group:'everyday',range:[304,306],blurb:'Steamed rice-flour pithas and sattu-stuffed breads with pulse-rich regional home cooking from Bihar and eastern India.',tile:'linear-gradient(135deg,#8a5a3b,#c58b56)',glyph:'पि'}
 ];
 const GROUPS={everyday:['Everyday Indian cooking','From the home kitchens of India, rebuilt for steady energy and plenty of plant protein.'],modern:['The modern kitchen','The same flavours, cooked the way many of us cook today: oven, air fryer and microwave.'],beyond:['Beyond the thali','Dishes from elsewhere, and a few sweet things.']};
 for(const r of recipes){const c=COLLECTIONS.find(c=>r.id>=c.range[0]&&r.id<=c.range[1]);r.collection=c;r.slug=slugify(r.name);const im=images[r.id];const photoUrl=r.imagePath||r.image||(im&&im.url);if(typeof photoUrl==='string'&&photoUrl.trim()){r.photo={...(im||{}),url:photoUrl}}}
@@ -125,12 +125,12 @@ COLLECTIONS.forEach(c=>{
 });
 // collections index
 write('collections/index.html',layout({title:'Recipe collections | World Wellbeing Kitchen',desc:'Sixteen collections of plant-forward home cooking: Indian classics, soups, dals, grains, snacks, and the modern oven, air-fryer and microwave kitchen.',depth:1,active:'collections',canonical:'/collections/',
- body:`<div class="page-head"><div class="wrap"><span class="eyebrow">305 recipes</span><h1>Collections</h1><p class="lead muted" style="max-width:40em">Choose a collection to explore: each has its own page, from everyday dals to oven bakes and desserts.</p></div></div>
+ body:`<div class="page-head"><div class="wrap"><span class="eyebrow">306 recipes</span><h1>Collections</h1><p class="lead muted" style="max-width:40em">Choose a collection to explore: each has its own page, from everyday dals to oven bakes and desserts.</p></div></div>
 ${Object.keys(GROUPS).map(g=>`<section class="block" style="padding:30px 0"><div class="wrap"><div class="section-head"><h2>${GROUPS[g][0]}</h2><p class="muted">${GROUPS[g][1]}</p></div><div class="grid cols-3">${COLLECTIONS.filter(c=>c.group===g).map(c=>`<a class="collection-card" style="--tile:${c.tile}" href="${c.slug}/"><div><h3>${esc(c.title)}</h3><p>${esc(c.blurb)}</p></div><span class="count">${c.items.length} recipes</span></a>`).join('')}</div></div></section>`).join('')}`}));
 
 // browse
-write('browse/index.html',layout({title:'Browse all recipes | World Wellbeing Kitchen',desc:'Search and filter all 305 recipes by collection, diet, protein and cooking method.',depth:1,active:'browse',canonical:'/browse/',
- body:`<div class="page-head"><div class="wrap"><span class="eyebrow">All 305 recipes</span><h1>Browse &amp; search</h1></div></div>
+write('browse/index.html',layout({title:'Browse all recipes | World Wellbeing Kitchen',desc:'Search and filter all 306 recipes by collection, diet, protein and cooking method.',depth:1,active:'browse',canonical:'/browse/',
+ body:`<div class="page-head"><div class="wrap"><span class="eyebrow">All 306 recipes</span><h1>Browse &amp; search</h1></div></div>
 <section class="block" style="padding-top:30px"><div class="wrap"><div class="toolbar"><input class="search" type="search" id="q" placeholder="Search by dish or ingredient…" aria-label="Search recipes">
 <button class="filter" aria-pressed="false" data-f="vegan">Vegan</button><button class="filter" aria-pressed="false" data-f="protein">15 g+ protein</button><button class="filter" aria-pressed="false" data-f="fibre">8 g+ fibre</button>
 <select class="filter" id="col" aria-label="Collection"><option value="">All collections</option>${COLLECTIONS.map(c=>`<option value="${c.slug}">${esc(c.title)}</option>`).join('')}</select>
@@ -184,7 +184,7 @@ write('about/index.html',layout({title:'Our approach | World Wellbeing Kitchen',
 // home
 const featured=['palak-tofu','light-dal-makhani','baked-falafel-with-yogurt-dip','moong-dal-chilla','mulligatawny-lentil-soup','air-fryer-gobi-and-tofu-65'].map(s=>bySlug[s]).filter(Boolean);
 const vegan=recipes.filter(r=>r.vegan).length,hp=recipes.filter(r=>r.protein>=15).length;
-write('index.html',layout({title:'World Wellbeing Kitchen | Traditional home cooking, redesigned for modern life',desc:'305 plant-forward recipes inspired by Indian home-cooking traditions and designed for modern life: high protein, fibre-rich, nut-free, egg-free, no added sugar.',depth:0,canonical:'/',
+write('index.html',layout({title:'World Wellbeing Kitchen | Traditional home cooking, redesigned for modern life',desc:'306 plant-forward recipes inspired by Indian home-cooking traditions and designed for modern life: high protein, fibre-rich, nut-free, egg-free, no added sugar.',depth:0,canonical:'/',
  body:`<section class="hero"><div class="wrap"><div><span class="eyebrow">Home cooking · Tradition · Modern life</span><h1>Traditional wisdom,<br><em style="color:var(--terracotta)">redesigned for today.</em></h1>
 <p class="lead">A collection of plant-forward recipes and kitchen resources inspired by Ayurvedic and regional home-cooking traditions, built for people with busy lives: protein-rich, fibre-rich, nut-free and made with very little oil.</p>
 <div class="hero-actions"><a class="btn primary" href="collections/">Explore the collections</a><a class="btn" href="kitchen-wisdom/">Kitchen Wisdom</a></div>
