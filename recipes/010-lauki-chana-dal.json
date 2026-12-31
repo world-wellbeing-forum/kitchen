@@ -11,7 +11,7 @@
   "fat": 6.3,
   "prep": 15,
   "cook": 35,
-  "mins": 95,
+  "mins": 50,
   "ingredients": [
     "120 g dry chana dal (Bengal gram), rinsed and soaked 45 minutes; drain",
     "350 g tender bottle gourd (lauki), peeled if needed and cut into 1.5 cm cubes; discard if it tastes bitter",
@@ -194,5 +194,10 @@
       "referenceType": "dietary-guidance",
       "note": "General plate-balance framework; chana dal is counted as a carbohydrate-containing pulse as well as a protein source."
     }
-  ]
+  ],
+  "soakTimeMinutes": 45,
+  "soakTimeLabel": "45-minute soak",
+  "activeTimeMinutes": 50,
+  "totalElapsedMinutes": 95,
+  "totalElapsedLabel": "95 minutes, including a 45-minute soak"
 }
