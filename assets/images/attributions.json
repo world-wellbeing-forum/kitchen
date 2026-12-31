@@ -17,13 +17,17 @@
     "sourcedAndIndividuallyVerifiedThisRun": 0,
     "validatedThisRun": 0,
     "localFilesAddedThisRun": 0,
-    "note": "Run 19 (31 Dec 2026): eight AI image outputs generated. Four distinct dish-specific WebP candidates selected for recipes 003, 004, 008 and 009; four redundant or already-covered outputs held/rejected. All selected candidates decoded and verified locally (639x426); no binary was committed or activated on the website. AI images are illustrative, not photographs of actual cooked batches.",
+    "note": "Run 19 (31 Dec 2026): eight AI image outputs generated. Four distinct dish-specific WebP candidates selected for recipes 003, 004, 008 and 009; four redundant or already-covered outputs held/rejected. The four selected WebP files decoded successfully and their dimensions, signatures and SHA-256 values were verified locally. No image binary was committed or activated on the website. AI images are illustrative, not photographs of actual cooked batches.",
     "lastRunDate": "2026-12-31",
     "exactLocalFilesAddedThisRun": 0,
     "similarLocalFilesAddedThisRun": 0,
     "acceptedGeneratedAwaitingUpload": 14,
     "heldOrRejectedGeneratedCandidates": 14,
-    "uploadedGeneratedThisRun": 0
+    "uploadedGeneratedThisRun": 0,
+    "generatedCandidatesLocallyValidatedThisRun": 4,
+    "newDishSpecificCandidatesSelectedThisRun": 4,
+    "redundantOrAlreadyCoveredOutputsHeldThisRun": 4,
+    "liveImageFilesValidatedThisRun": 0
   },
   "records": [
     {
