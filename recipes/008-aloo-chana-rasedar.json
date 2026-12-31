@@ -63,6 +63,20 @@
   "nutritionStatus": "estimate",
   "image": null,
   "imagePath": null,
-  "imageStatus": "approved-ai-image-awaiting-binary-upload",
-  "imagePendingReason": "A distinct AI-generated illustrative image candidate was generated on 2026-12-29 for Aloo Chana Rasedar (generation ID ca138f4e-033c-4ea0-bc71-533a15ca2358). The image depicts kala chana and potato in a tomato-spiced gravy. A local WebP candidate was converted and validated at 1536x1024 (232460 bytes; SHA-256 867798b0e20cdfd4aeb79b93131ff1ece6870b5bbe150f8c7d973af3d5f7e126), but the binary has not been committed or activated on the website. This is an AI-generated illustration, not a photograph of an actual cooked batch."
+  "imageStatus": "ai-generated-webp-candidate-awaiting-github-upload",
+  "imagePendingReason": "A distinct AI-generated illustrative candidate was generated on 2026-12-31 (generation ID 167145c8-d578-40f8-bc42-a87c26248def) and converted locally to WebP at 639x426 (38922 bytes; SHA-256 13cd2a13375498e98129ce4ae8e9f2db3e05d287f46c8260f86ae8574216c82a). The file was decoded and its WebP signature verified locally. It is not yet committed to GitHub or active on the website. This is an AI-generated illustration, not a photograph of an actual cooked batch.",
+  "imageGeneration": {
+    "status": "ai-generated-illustrative-awaiting-github-upload",
+    "generatedOn": "2026-12-31",
+    "generatedBy": "OpenAI image generation",
+    "generationId": "167145c8-d578-40f8-bc42-a87c26248def",
+    "repositoryPath": "assets/images/recipes/008.webp",
+    "format": "webp",
+    "width": 639,
+    "height": 426,
+    "bytes": 38922,
+    "sha256": "13cd2a13375498e98129ce4ae8e9f2db3e05d287f46c8260f86ae8574216c82a",
+    "note": "Kala chana and potato chunks in tomato-spiced rasedar gravy. AI-generated illustration, not a photograph of an actual cooked batch.",
+    "validation": "WebP file decoded successfully; dimensions, file signature and SHA-256 verified locally. GitHub binary upload and live-site rendering remain pending."
+  }
 }
