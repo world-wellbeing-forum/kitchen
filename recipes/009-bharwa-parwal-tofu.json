@@ -71,6 +71,20 @@
   "nutritionStatus": "estimate",
   "image": null,
   "imagePath": null,
-  "imageStatus": "approved-ai-image-awaiting-binary-upload",
-  "imagePendingReason": "AI-generated illustrative image generated 2026-12-14; current local candidate 960x720 WebP, 196478 bytes, SHA-256 0fd415124d494c9c9a5f13a551e5c6dddcf03b4d0fbfd837534c0e5234394d69; generation ID e4f6d37b-b879-4444-88cc-57fa0d3c32c0. Bharwa Parwal Tofu with pointed gourds slit and filled with tofu-spice crumble, cooked in tomato masala; AI-generated illustration, not an actual cooked-batch photograph. Awaiting verified GitHub binary upload."
+  "imageStatus": "ai-generated-webp-candidate-awaiting-github-upload",
+  "imagePendingReason": "A distinct AI-generated illustrative candidate was generated on 2026-12-31 (generation ID 1a90a017-66ee-48f8-b10c-9f848c7c1880) and converted locally to WebP at 639x426 (45130 bytes; SHA-256 508a457310a7f31ddb3583ac9ee63a039e932fe545b8675b720fcfae3eda23e0). The file was decoded and its WebP signature verified locally. It is not yet committed to GitHub or active on the website. This is an AI-generated illustration, not a photograph of an actual cooked batch.",
+  "imageGeneration": {
+    "status": "ai-generated-illustrative-awaiting-github-upload",
+    "generatedOn": "2026-12-31",
+    "generatedBy": "OpenAI image generation",
+    "generationId": "1a90a017-66ee-48f8-b10c-9f848c7c1880",
+    "repositoryPath": "assets/images/recipes/009.webp",
+    "format": "webp",
+    "width": 639,
+    "height": 426,
+    "bytes": 45130,
+    "sha256": "508a457310a7f31ddb3583ac9ee63a039e932fe545b8675b720fcfae3eda23e0",
+    "note": "Intact pointed gourds slit and stuffed with tofu-spice filling, gently cooked and garnished. AI-generated illustration, not a photograph of an actual cooked batch.",
+    "validation": "WebP file decoded successfully; dimensions, file signature and SHA-256 verified locally. GitHub binary upload and live-site rendering remain pending."
+  }
 }
