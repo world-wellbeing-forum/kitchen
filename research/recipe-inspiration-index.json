@@ -7258,7 +7258,30 @@
         }
       ],
       "inspirationStatus": "researched-exact-page"
+    },
+    {
+      "id": "306",
+      "name": "Agra-Mathura Arbi Rasa with Tofu",
+      "inspirationReferences": [
+        {
+          "site": "Nisha Madhulika",
+          "title": "Arbi in Curd gravy - Agra Mathura Special Recipe",
+          "url": "https://www.nishamadhulika.com/en/2130-arbi_in_curd_gravy_agra_mathura_special_recipe.html",
+          "note": "Opened and reviewed the individual Agra–Mathura recipe page for the regional arbi-rasa identity, curd-and-besan gravy, ajwain tempering and the sequence of boiling and peeling the taro before simmering. The Kitchen version uses unsweetened soy yogurt and tofu, measured oil and independently developed quantities and steps.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed-2026-12-31"
+        },
+        {
+          "site": "Archana's Kitchen",
+          "title": "Arbi Jhol Recipe -Uttar Pradesh Style Colocasia & Lotus Seeds Sabzi",
+          "url": "https://www.archanaskitchen.com/recipe/arbi-jhol-recipe-uttar-pradesh-style-colocasia-lotus-seeds-sabzi",
+          "note": "Opened and reviewed the Uttar Pradesh arbi-jhol page for the no-onion, no-garlic regional gravy approach, tomato-ginger-chilli base, cumin and hing tempering, and the use of a thickening accompaniment. The Kitchen recipe is a separate Agra–Mathura curd-style rasa with tofu; no source quantities or steps are copied.",
+          "referenceType": "culinary-inspiration",
+          "linkCheck": "opened-and-reviewed-2026-12-31"
+        }
+      ],
+      "inspirationStatus": "researched-exact-page"
     }
   ],
-  "updatedOn": "2026-12-30"
+  "updatedOn": "2026-12-31"
 }
