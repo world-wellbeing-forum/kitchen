@@ -12,7 +12,7 @@ const images=fs.existsSync(imgFile)?JSON.parse(fs.readFileSync(imgFile,'utf8')):
 const slugify=s=>s.toLowerCase().replace(/[’']/g,'').replace(/&/g,'and').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 
 const COLLECTIONS=[
- {slug:'up-home-classics',title:'Uttar Pradesh Home Classics',group:'everyday',range:[1,26],blurb:'Everyday sabzis, dals and chaat from the kitchens of Uttar Pradesh, rebuilt with more plant protein and far less oil.',tile:'linear-gradient(135deg,#b4532e,#d89a1b)',glyph:'अ'},
+ {slug:'up-home-classics',title:'Uttar Pradesh Home Classics',group:'everyday',range:[1,25],blurb:'Everyday sabzis, dals and chaat from the kitchens of Uttar Pradesh, rebuilt with more plant protein and far less oil.',tile:'linear-gradient(135deg,#b4532e,#d89a1b)',glyph:'अ'},
  {slug:'morning-meals',title:'Morning Meals',group:'everyday',range:[26,65],blurb:'Chillas, idlis, upma and porridges that carry protein into the first meal of the day.',tile:'linear-gradient(135deg,#d89a1b,#e9c46a)',glyph:'☀'},
  {slug:'soups-broths',title:'Soups & Broths',group:'everyday',range:[66,85],blurb:'Warm, gentle bowls of lentils, vegetables and spice. Light enough for evening, filling enough for a meal.',tile:'linear-gradient(135deg,#3d6350,#6b9080)',glyph:'♨'},
  {slug:'sabzi-curry',title:'Sabzi & Curry Classics',group:'everyday',range:[86,105],blurb:'Restaurant favourites and regional specialities, without the cream, butter or deep-frying.',tile:'linear-gradient(135deg,#8c3b1f,#c8693c)',glyph:'❋'},
@@ -27,6 +27,7 @@ const COLLECTIONS=[
  {slug:'world-kitchen',title:'From Around the World',group:'beyond',range:[266,285],blurb:'Plant-forward dishes from Thailand to Peru, kept free of nuts and eggs.',tile:'linear-gradient(135deg,#6a4c93,#a07bc0)',glyph:'✧'},
  {slug:'sweet-endings',title:'Sweet Endings',group:'beyond',range:[286,300],blurb:'Desserts sweetened with fruit, with no added sugar.',tile:'linear-gradient(135deg,#a64b6a,#d98aa3)',glyph:'❦'},
  {slug:'seasonal-greens',title:'Seasonal Regional Vegetables',group:'everyday',range:[301,303],blurb:'Seasonal greens, winter roots and regional flower-bud vegetables inspired by Indian home cooking, adapted with measured oil and added plant protein.',tile:'linear-gradient(135deg,#3d6350,#8ca77a)',glyph:'✿'},
+ {slug:'agra-mathura-specialities',title:'Agra-Mathura & Braj Specialities',group:'everyday',range:[306,306],blurb:'Braj-region home cooking from Agra and Mathura, including arbi rasa and curd-style vegetable gravies adapted with measured oil and plant protein.',tile:'linear-gradient(135deg,#8a5a3b,#b77b4b)',glyph:'ब्र'},
  {slug:'bihari-eastern-classics',title:'Bihari & Eastern Indian Home Cooking',group:'everyday',range:[304,306],blurb:'Steamed rice-flour pithas and sattu-stuffed breads with pulse-rich regional home cooking from Bihar and eastern India.',tile:'linear-gradient(135deg,#8a5a3b,#c58b56)',glyph:'पि'}
 ];
 const GROUPS={everyday:['Everyday Indian cooking','From the home kitchens of India, rebuilt for steady energy and plenty of plant protein.'],modern:['The modern kitchen','The same flavours, cooked the way many of us cook today: oven, air fryer and microwave.'],beyond:['Beyond the thali','Dishes from elsewhere, and a few sweet things.']};
