@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-29",
+  "updatedOn": "2026-12-31",
   "policy": "Every prior external image reference is retained here for audit. Only unique exact images with complete creator, source and licence metadata remain active on the site. filePath null means the image has not been mirrored locally.",
   "summary": {
     "recipeCount": 305,
@@ -13,16 +13,16 @@
     "metadataIncompleteRecords": 4,
     "recipesWithNoImageReferenceBeforeCleanup": 70,
     "pendingRecipesAfterCleanup": 147,
-    "generatedThisRun": 1,
+    "generatedThisRun": 8,
     "sourcedAndIndividuallyVerifiedThisRun": 0,
     "validatedThisRun": 0,
     "localFilesAddedThisRun": 0,
-    "note": "Run 18 (29 Dec 2026): generated one distinct AI illustrative candidate for recipe 008 Aloo Chana Rasedar. Converted locally to WebP and verified format, dimensions and SHA-256. Binary is not committed to GitHub; image remains inactive and pending.",
-    "lastRunDate": "2026-12-29",
+    "note": "Run 19 (31 Dec 2026): eight AI image outputs generated. Four distinct dish-specific WebP candidates selected for recipes 003, 004, 008 and 009; four redundant or already-covered outputs held/rejected. All selected candidates decoded and verified locally (639x426); no binary was committed or activated on the website. AI images are illustrative, not photographs of actual cooked batches.",
+    "lastRunDate": "2026-12-31",
     "exactLocalFilesAddedThisRun": 0,
     "similarLocalFilesAddedThisRun": 0,
     "acceptedGeneratedAwaitingUpload": 14,
-    "heldOrRejectedGeneratedCandidates": 10,
+    "heldOrRejectedGeneratedCandidates": 14,
     "uploadedGeneratedThisRun": 0
   },
   "records": [
@@ -3403,14 +3403,15 @@
       "licenseUrl": null,
       "sourceTitle": "Gobhi Matar — AI-generated illustration",
       "match": "exact",
-      "status": "approved-awaiting-binary-upload",
+      "status": "superseded-by-newer-ai-candidate",
       "activeOnSite": false,
       "generatedOn": "2026-12-07",
       "generationId": "cf7f00c7-c429-49f3-81db-09a7286a2ad3",
       "sha256": "8241e2eea5a1956f830344952648bb718f7e34b99a12202795f18500fab91850",
       "dimensions": "320x240",
       "bytes": 25292,
-      "note": "AI-generated illustrative image depicting cauliflower florets, green peas and tofu cubes in a light tomato masala; not a photograph of an actual cooked batch."
+      "note": "AI-generated illustrative image depicting cauliflower florets, green peas and tofu cubes in a light tomato masala; not a photograph of an actual cooked batch.",
+      "supersededOn": "2026-12-31"
     },
     {
       "recipeId": 5,
@@ -3486,7 +3487,7 @@
       "licenseUrl": null,
       "sourceTitle": null,
       "match": "exact",
-      "status": "approved-ai-image-awaiting-binary-upload",
+      "status": "superseded-by-newer-ai-candidate",
       "activeOnSite": false,
       "sourceType": "ai-generated",
       "generatedOn": "2026-12-13",
@@ -3498,7 +3499,8 @@
         "width": 960,
         "height": 720
       },
-      "note": "Aloo Chana Rasedar with kala chana and potato in tomato-ginger gravy; AI-generated illustration, not an actual cooked-batch photograph."
+      "note": "Aloo Chana Rasedar with kala chana and potato in tomato-ginger gravy; AI-generated illustration, not an actual cooked-batch photograph.",
+      "supersededOn": "2026-12-31"
     },
     {
       "recipeId": 4,
@@ -3509,7 +3511,7 @@
       "licenseUrl": null,
       "sourceTitle": null,
       "match": "exact",
-      "status": "approved-ai-image-awaiting-binary-upload",
+      "status": "superseded-by-newer-ai-candidate",
       "activeOnSite": false,
       "sourceType": "ai-generated",
       "generatedOn": "2026-12-07",
@@ -3521,7 +3523,8 @@
         "width": 320,
         "height": 240
       },
-      "note": "Gobhi Matar with cauliflower, peas and visible tofu; AI-generated illustration, not an actual cooked-batch photograph."
+      "note": "Gobhi Matar with cauliflower, peas and visible tofu; AI-generated illustration, not an actual cooked-batch photograph.",
+      "supersededOn": "2026-12-31"
     },
     {
       "recipeId": 5,
@@ -3578,7 +3581,7 @@
       "licenseUrl": null,
       "sourceTitle": null,
       "match": "exact",
-      "status": "approved-ai-image-awaiting-binary-upload",
+      "status": "superseded-by-newer-ai-candidate",
       "activeOnSite": false,
       "sourceType": "ai-generated",
       "generatedOn": "2026-12-14",
@@ -3590,7 +3593,8 @@
         "width": 960,
         "height": 720
       },
-      "note": "Bharwa Parwal Tofu with pointed gourds slit and filled with tofu-spice crumble, cooked in tomato masala; AI-generated illustration, not an actual cooked-batch photograph."
+      "note": "Bharwa Parwal Tofu with pointed gourds slit and filled with tofu-spice crumble, cooked in tomato masala; AI-generated illustration, not an actual cooked-batch photograph.",
+      "supersededOn": "2026-12-31"
     },
     {
       "recipeId": 11,
@@ -3735,7 +3739,7 @@
       "licenseUrl": null,
       "sourceTitle": "Aloo Methi with Tofu and Roasted Chana — AI-generated illustration",
       "match": "exact",
-      "status": "ai-generated-local-validated-awaiting-binary-upload",
+      "status": "superseded-by-newer-ai-candidate",
       "activeOnSite": false,
       "sourceType": "ai-generated",
       "generatedOn": "2026-12-23",
@@ -3747,7 +3751,8 @@
         "width": 320,
         "height": 213
       },
-      "note": "Illustrative AI-generated image of aloo methi with golden potato cubes, fenugreek greens, tofu crumble and roasted chana; not a photograph of an actual cooked batch."
+      "note": "Illustrative AI-generated image of aloo methi with golden potato cubes, fenugreek greens, tofu crumble and roasted chana; not a photograph of an actual cooked batch.",
+      "supersededOn": "2026-12-31"
     },
     {
       "recipeId": 5,
@@ -3771,12 +3776,13 @@
       "licenseName": "AI-generated; not an external reused image",
       "licenseUrl": null,
       "match": "recipe-specific-ai-illustration",
-      "status": "ai-generated-local-validated-awaiting-binary-upload",
+      "status": "superseded-by-newer-ai-candidate",
       "activeOnSite": false,
       "generatedOn": "2026-12-28",
       "generationId": "a91b93ad-7f05-4b4b-b60d-ce83473a8872",
       "localSha256": "7803ca59b4b10db71f18860c8bb9d568c3ee18c780abf4fb53606cb2b0a171ec",
-      "note": "Illustrative aloo methi with potato, methi, tofu and roasted chana; not a photograph of an actual cooked batch."
+      "note": "Illustrative aloo methi with potato, methi, tofu and roasted chana; not a photograph of an actual cooked batch.",
+      "supersededOn": "2026-12-31"
     },
     {
       "recipeId": 8,
@@ -3787,7 +3793,7 @@
       "licenseUrl": null,
       "sourceTitle": "Aloo Chana Rasedar — AI illustrative candidate",
       "match": "exact-dish-illustrative",
-      "status": "generated-ai-candidate-awaiting-binary-upload",
+      "status": "superseded-by-newer-ai-candidate",
       "activeOnSite": false,
       "generationDate": "2026-12-29",
       "generationId": "ca138f4e-033c-4ea0-bc71-533a15ca2358",
@@ -3795,7 +3801,100 @@
       "dimensions": "1536x1024",
       "fileBytes": 232460,
       "fileSha256": "867798b0e20cdfd4aeb79b93131ff1ece6870b5bbe150f8c7d973af3d5f7e126",
-      "note": "Depicts kala chana and potato in tomato-spiced gravy. AI-generated illustration, not a photograph of an actual cooked batch."
+      "note": "Depicts kala chana and potato in tomato-spiced gravy. AI-generated illustration, not a photograph of an actual cooked batch.",
+      "supersededOn": "2026-12-31"
+    },
+    {
+      "recipeId": 3,
+      "filePath": null,
+      "creator": "OpenAI image generation",
+      "sourceUrl": null,
+      "licenseName": "AI-generated illustration (not a third-party licensed photograph)",
+      "licenseUrl": null,
+      "sourceTitle": "Aloo Methi with Tofu and Roasted Chana — AI-generated illustration",
+      "match": "exact-dish-illustrative",
+      "status": "ai-generated-webp-candidate-awaiting-github-upload",
+      "activeOnSite": false,
+      "sourceType": "ai-generated",
+      "generatedOn": "2026-12-31",
+      "generationId": "8c4bed46-4352-4103-b7a2-2db462d35e1a",
+      "localCandidate": {
+        "fileName": "003.webp",
+        "sha256": "779263eaced437527e3fb131dc124ae5c3073e402c7bcb8ce9c4f138a35f724f",
+        "bytes": 47600,
+        "width": 639,
+        "height": 426
+      },
+      "note": "Depicts dry aloo methi with potato, fenugreek, tofu-like crumbles and roasted chana. AI-generated illustration, not a photograph of an actual cooked batch."
+    },
+    {
+      "recipeId": 4,
+      "filePath": null,
+      "creator": "OpenAI image generation",
+      "sourceUrl": null,
+      "licenseName": "AI-generated illustration (not a third-party licensed photograph)",
+      "licenseUrl": null,
+      "sourceTitle": "Gobhi Matar — AI-generated illustration",
+      "match": "exact-dish-illustrative",
+      "status": "ai-generated-webp-candidate-awaiting-github-upload",
+      "activeOnSite": false,
+      "sourceType": "ai-generated",
+      "generatedOn": "2026-12-31",
+      "generationId": "506381dd-27cc-4df0-beed-56e6768c9e29",
+      "localCandidate": {
+        "fileName": "004.webp",
+        "sha256": "c7b11f0b6205f3335ec2bbcdec5e6ed11a31d1855f07dccb3fcb7393167422bd",
+        "bytes": 38038,
+        "width": 639,
+        "height": 426
+      },
+      "note": "Depicts cauliflower florets and green peas in tomato-onion masala. AI-generated illustration, not a photograph of an actual cooked batch."
+    },
+    {
+      "recipeId": 8,
+      "filePath": null,
+      "creator": "OpenAI image generation",
+      "sourceUrl": null,
+      "licenseName": "AI-generated illustration (not a third-party licensed photograph)",
+      "licenseUrl": null,
+      "sourceTitle": "Aloo Chana Rasedar — AI-generated illustration",
+      "match": "exact-dish-illustrative",
+      "status": "ai-generated-webp-candidate-awaiting-github-upload",
+      "activeOnSite": false,
+      "sourceType": "ai-generated",
+      "generatedOn": "2026-12-31",
+      "generationId": "167145c8-d578-40f8-bc42-a87c26248def",
+      "localCandidate": {
+        "fileName": "008.webp",
+        "sha256": "13cd2a13375498e98129ce4ae8e9f2db3e05d287f46c8260f86ae8574216c82a",
+        "bytes": 38922,
+        "width": 639,
+        "height": 426
+      },
+      "note": "Depicts kala chana and potato chunks in tomato-spiced rasedar gravy. AI-generated illustration, not a photograph of an actual cooked batch."
+    },
+    {
+      "recipeId": 9,
+      "filePath": null,
+      "creator": "OpenAI image generation",
+      "sourceUrl": null,
+      "licenseName": "AI-generated illustration (not a third-party licensed photograph)",
+      "licenseUrl": null,
+      "sourceTitle": "Bharwa Parwal Tofu — AI-generated illustration",
+      "match": "exact-dish-illustrative",
+      "status": "ai-generated-webp-candidate-awaiting-github-upload",
+      "activeOnSite": false,
+      "sourceType": "ai-generated",
+      "generatedOn": "2026-12-31",
+      "generationId": "1a90a017-66ee-48f8-b10c-9f848c7c1880",
+      "localCandidate": {
+        "fileName": "009.webp",
+        "sha256": "508a457310a7f31ddb3583ac9ee63a039e932fe545b8675b720fcfae3eda23e0",
+        "bytes": 45130,
+        "width": 639,
+        "height": 426
+      },
+      "note": "Depicts intact pointed gourds slit and stuffed with tofu-spice filling, gently cooked and garnished. AI-generated illustration, not a photograph of an actual cooked batch."
     }
   ]
 }
