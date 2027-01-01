@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-31",
+  "updatedOn": "2027-01-01",
   "policy": "Every prior external image reference is retained here for audit. Only unique exact images with complete creator, source and licence metadata remain active on the site. filePath null means the image has not been mirrored locally.",
   "summary": {
-    "recipeCount": 305,
+    "recipeCount": 306,
     "originalImageReferences": 231,
     "activeUniqueExactImages": 157,
     "uniqueExactImageSources": 163,
@@ -12,21 +12,21 @@
     "duplicateAssignmentsRemoved": 18,
     "metadataIncompleteRecords": 4,
     "recipesWithNoImageReferenceBeforeCleanup": 70,
-    "pendingRecipesAfterCleanup": 147,
-    "generatedThisRun": 8,
+    "pendingRecipesAfterCleanup": 148,
+    "generatedThisRun": 0,
     "sourcedAndIndividuallyVerifiedThisRun": 0,
     "validatedThisRun": 0,
     "localFilesAddedThisRun": 0,
-    "note": "Run 19 (31 Dec 2026): eight AI image outputs generated. Four distinct dish-specific WebP candidates selected for recipes 003, 004, 008 and 009; four redundant or already-covered outputs held/rejected. The four selected WebP files decoded successfully and their dimensions, signatures and SHA-256 values were verified locally. No image binary was committed or activated on the website. AI images are illustrative, not photographs of actual cooked batches.",
-    "lastRunDate": "2026-12-31",
+    "note": "Run 20 (1 Jan 2027): re-read the live main-branch manifest and confirmed recipe 306 (Agra-Mathura Arbi Rasa with Tofu) has been added since the prior 305-recipe audit. Its image is pending and no new image binaries were generated, sourced, uploaded or validated in this run. Existing four AI candidates for recipes 003, 004, 008 and 009 remain uncommitted and inactive. Counts are repository-recorded; no fresh full binary audit was performed.",
+    "lastRunDate": "2027-01-01",
     "exactLocalFilesAddedThisRun": 0,
     "similarLocalFilesAddedThisRun": 0,
     "acceptedGeneratedAwaitingUpload": 14,
     "heldOrRejectedGeneratedCandidates": 14,
     "uploadedGeneratedThisRun": 0,
-    "generatedCandidatesLocallyValidatedThisRun": 4,
-    "newDishSpecificCandidatesSelectedThisRun": 4,
-    "redundantOrAlreadyCoveredOutputsHeldThisRun": 4,
+    "generatedCandidatesLocallyValidatedThisRun": 0,
+    "newDishSpecificCandidatesSelectedThisRun": 0,
+    "redundantOrAlreadyCoveredOutputsHeldThisRun": 0,
     "liveImageFilesValidatedThisRun": 0
   },
   "records": [
@@ -3899,6 +3899,20 @@
         "height": 426
       },
       "note": "Depicts intact pointed gourds slit and stuffed with tofu-spice filling, gently cooked and garnished. AI-generated illustration, not a photograph of an actual cooked batch."
+    },
+    {
+      "recipeId": 306,
+      "filePath": null,
+      "creator": null,
+      "sourceUrl": null,
+      "licenseName": null,
+      "licenseUrl": null,
+      "sourceTitle": "Agra-Mathura Arbi Rasa with Tofu",
+      "match": "pending-no-dish-specific-image",
+      "status": "pending-no-image-candidate",
+      "activeOnSite": false,
+      "sourceType": null,
+      "note": "Recipe 306 was added to the manifest on 2027-01-01. No dish-specific image candidate was generated or sourced in this run."
     }
   ]
 }
