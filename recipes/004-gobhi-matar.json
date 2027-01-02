@@ -54,21 +54,21 @@
   "editorialStatus": "draft-requires-kitchen-testing",
   "nutritionStatus": "estimate",
   "imageStatus": "ai-generated-webp-candidate-awaiting-github-upload",
-  "imagePendingReason": "A distinct AI-generated illustrative candidate was generated on 2026-12-31 (generation ID 506381dd-27cc-4df0-beed-56e6768c9e29) and converted locally to WebP at 639x426 (38038 bytes; SHA-256 c7b11f0b6205f3335ec2bbcdec5e6ed11a31d1855f07dccb3fcb7393167422bd). The file was decoded and its WebP signature verified locally. It is not yet committed to GitHub or active on the website. This is an AI-generated illustration, not a photograph of an actual cooked batch.",
+  "imagePendingReason": "A distinct dish-specific AI-generated illustration was generated on 2027-01-02 (generation ID 506381dd-27cc-4df0-beed-56e6768c9e29) and converted locally to 004.webp (1536x1024, 375538 bytes; SHA-256 9e67106751991e9519b78e10a0cefd097503f088e70d2c71e2d791a902173c02). The WebP file was decoded and its signature and checksum verified locally. The binary is not yet committed to GitHub or active on the website. This is an AI-generated illustration, not a photograph of an actual cooked batch.",
   "image": null,
   "imagePath": null,
   "imageGeneration": {
     "status": "ai-generated-illustrative-awaiting-github-upload",
-    "generatedOn": "2026-12-31",
+    "generatedOn": "2027-01-02",
     "generatedBy": "OpenAI image generation",
     "generationId": "506381dd-27cc-4df0-beed-56e6768c9e29",
     "repositoryPath": "assets/images/recipes/004.webp",
     "format": "webp",
-    "width": 639,
-    "height": 426,
-    "bytes": 38038,
-    "sha256": "c7b11f0b6205f3335ec2bbcdec5e6ed11a31d1855f07dccb3fcb7393167422bd",
-    "note": "Cauliflower florets and green peas in tomato-onion masala. AI-generated illustration, not a photograph of an actual cooked batch.",
-    "validation": "WebP file decoded successfully; dimensions, file signature and SHA-256 verified locally. GitHub binary upload and live-site rendering remain pending."
+    "width": 1536,
+    "height": 1024,
+    "bytes": 375538,
+    "sha256": "9e67106751991e9519b78e10a0cefd097503f088e70d2c71e2d791a902173c02",
+    "note": "Cauliflower florets and green peas in a tomato-spice masala with coriander. AI-generated illustration, not a photograph of an actual cooked batch.",
+    "validation": "WebP decoded successfully and local SHA-256 verified; GitHub binary upload and live-site rendering remain pending."
   }
 }
