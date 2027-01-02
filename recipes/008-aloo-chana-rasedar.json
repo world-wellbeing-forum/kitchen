@@ -64,19 +64,19 @@
   "image": null,
   "imagePath": null,
   "imageStatus": "ai-generated-webp-candidate-awaiting-github-upload",
-  "imagePendingReason": "A distinct AI-generated illustrative candidate was generated on 2026-12-31 (generation ID 167145c8-d578-40f8-bc42-a87c26248def) and converted locally to WebP at 639x426 (38922 bytes; SHA-256 13cd2a13375498e98129ce4ae8e9f2db3e05d287f46c8260f86ae8574216c82a). The file was decoded and its WebP signature verified locally. It is not yet committed to GitHub or active on the website. This is an AI-generated illustration, not a photograph of an actual cooked batch.",
+  "imagePendingReason": "A distinct dish-specific AI-generated illustration was generated on 2027-01-02 (generation ID 167145c8-d578-40f8-bc42-a87c26248def) and converted locally to 008.webp (1536x1024, 283926 bytes; SHA-256 f279fb6b28c2b6dcccd8d6544d49e2a393eedf8a5149bb1d171c84ac7e999b8a). The WebP file was decoded and its signature and checksum verified locally. The binary is not yet committed to GitHub or active on the website. This is an AI-generated illustration, not a photograph of an actual cooked batch.",
   "imageGeneration": {
     "status": "ai-generated-illustrative-awaiting-github-upload",
-    "generatedOn": "2026-12-31",
+    "generatedOn": "2027-01-02",
     "generatedBy": "OpenAI image generation",
     "generationId": "167145c8-d578-40f8-bc42-a87c26248def",
     "repositoryPath": "assets/images/recipes/008.webp",
     "format": "webp",
-    "width": 639,
-    "height": 426,
-    "bytes": 38922,
-    "sha256": "13cd2a13375498e98129ce4ae8e9f2db3e05d287f46c8260f86ae8574216c82a",
-    "note": "Kala chana and potato chunks in tomato-spiced rasedar gravy. AI-generated illustration, not a photograph of an actual cooked batch.",
-    "validation": "WebP file decoded successfully; dimensions, file signature and SHA-256 verified locally. GitHub binary upload and live-site rendering remain pending."
+    "width": 1536,
+    "height": 1024,
+    "bytes": 283926,
+    "sha256": "f279fb6b28c2b6dcccd8d6544d49e2a393eedf8a5149bb1d171c84ac7e999b8a",
+    "note": "Whole kala chana and potato chunks in tomato-ginger rasedar gravy. AI-generated illustration, not a photograph of an actual cooked batch.",
+    "validation": "WebP decoded successfully and local SHA-256 verified; GitHub binary upload and live-site rendering remain pending."
   }
 }
