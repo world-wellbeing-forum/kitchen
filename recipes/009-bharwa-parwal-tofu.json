@@ -72,19 +72,19 @@
   "image": null,
   "imagePath": null,
   "imageStatus": "ai-generated-webp-candidate-awaiting-github-upload",
-  "imagePendingReason": "A distinct AI-generated illustrative candidate was generated on 2026-12-31 (generation ID 1a90a017-66ee-48f8-b10c-9f848c7c1880) and converted locally to WebP at 639x426 (45130 bytes; SHA-256 508a457310a7f31ddb3583ac9ee63a039e932fe545b8675b720fcfae3eda23e0). The file was decoded and its WebP signature verified locally. It is not yet committed to GitHub or active on the website. This is an AI-generated illustration, not a photograph of an actual cooked batch.",
+  "imagePendingReason": "A distinct dish-specific AI-generated illustration was generated on 2027-01-02 (generation ID 1a90a017-66ee-48f8-b10c-9f848c7c1880) and converted locally to 009.webp (1536x1024, 361416 bytes; SHA-256 f7c078ce65b27b304b8165d0d8c132bf843816ce9ca13765cedae0e97f81cf92). The WebP file was decoded and its signature and checksum verified locally. The binary is not yet committed to GitHub or active on the website. This is an AI-generated illustration, not a photograph of an actual cooked batch.",
   "imageGeneration": {
     "status": "ai-generated-illustrative-awaiting-github-upload",
-    "generatedOn": "2026-12-31",
+    "generatedOn": "2027-01-02",
     "generatedBy": "OpenAI image generation",
     "generationId": "1a90a017-66ee-48f8-b10c-9f848c7c1880",
     "repositoryPath": "assets/images/recipes/009.webp",
     "format": "webp",
-    "width": 639,
-    "height": 426,
-    "bytes": 45130,
-    "sha256": "508a457310a7f31ddb3583ac9ee63a039e932fe545b8675b720fcfae3eda23e0",
-    "note": "Intact pointed gourds slit and stuffed with tofu-spice filling, gently cooked and garnished. AI-generated illustration, not a photograph of an actual cooked batch.",
-    "validation": "WebP file decoded successfully; dimensions, file signature and SHA-256 verified locally. GitHub binary upload and live-site rendering remain pending."
+    "width": 1536,
+    "height": 1024,
+    "bytes": 361416,
+    "sha256": "f7c078ce65b27b304b8165d0d8c132bf843816ce9ca13765cedae0e97f81cf92",
+    "note": "Whole pointed gourds slit lengthwise and stuffed with tofu-spice filling, gently cooked. AI-generated illustration, not a photograph of an actual cooked batch.",
+    "validation": "WebP decoded successfully and local SHA-256 verified; GitHub binary upload and live-site rendering remain pending."
   }
 }
