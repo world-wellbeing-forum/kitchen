@@ -5,19 +5,19 @@
   "cuisine": "Bihari; Eastern Indian home cooking",
   "region": "Bihar and eastern Uttar Pradesh, India",
   "servings": 6,
-  "portionSize": "1 small stuffed paratha with approximately 67 g tofu-cucumber raita per serving; 6 servings total",
+  "portionSize": "1 small stuffed paratha with approximately 125 g tofu-cucumber raita per serving; 6 servings total",
   "vegan": true,
   "eggFree": true,
   "nutFree": true,
   "allergens": [
     "Contains soy and wheat/gluten. Check packaged sattu, soy yogurt and asafoetida for cross-contact and added ingredients."
   ],
-  "protein": 22.7,
-  "cal": 331,
-  "carbs": 40,
-  "fiber": 8,
-  "fat": 10.7,
-  "saturatedFat": 1.6,
+  "protein": 21.7,
+  "cal": 318,
+  "carbs": 39.2,
+  "fiber": 7.8,
+  "fat": 10,
+  "saturatedFat": 1.5,
   "calorieCalculation": "fiber-adjusted-atwater",
   "prep": 25,
   "cook": 20,
@@ -75,8 +75,8 @@
     "Keep the filling only slightly moist. Excess water can make the paratha split during rolling."
   ],
   "veganOption": "The recipe is vegan as written: the raita uses tofu and unsweetened soy yogurt, and the tawa uses measured canola oil rather than ghee. For a dairy vegetarian version, plain low-fat curd may replace the soy yogurt, but the nutrition estimate will change.",
-  "servingGuidance": "Serve one small paratha with approximately 67 g tofu-cucumber raita and a generous portion of non-starchy vegetables. The six-serving yield reduces the carbohydrate portion compared with a larger single paratha. Count both atta and sattu as carbohydrate foods; sattu also supplies protein and fibre. Do not automatically add rice or another roti to the same meal. Individual carbohydrate needs vary.",
-  "nutritionMethod": "Approximate per-serving ingredient-level values are recalculated from the same weighed batch ingredients divided into six smaller paratha-and-raita servings rather than four larger servings. Generic USDA FoodData Central composition is used for whole-wheat flour, firm tofu, cucumber, onion and vegetable oils; roasted chana sattu is estimated from roasted chickpea/gram flour composition and should be replaced with the package label when available; soy-yogurt values vary by brand. Values are rounded and checked using a fibre-adjusted Atwater calculation. These are estimates, not laboratory measurements.",
+  "servingGuidance": "Serve one small paratha with approximately 125 g tofu-cucumber raita and a generous portion of non-starchy vegetables. The six-serving yield reduces the carbohydrate portion compared with a larger single paratha. Count both atta and sattu as carbohydrate foods; sattu also supplies protein and fibre. Do not automatically add rice or another roti to the same meal. Individual carbohydrate needs vary.",
+  "nutritionMethod": "Approximate per-serving ingredient-level values are recalculated from the weighed batch ingredients divided into six smaller paratha-and-raita servings. The soy-yogurt calculation was reconciled to the actual 150 g batch quantity (25 g per serving), rather than the earlier over-stated 75 g per-serving breakdown. Generic USDA FoodData Central composition is used for whole-wheat flour, firm tofu, cucumber, onion and vegetable oils; roasted chana sattu is estimated from roasted chickpea/gram flour composition and should be replaced with the package label when available; soy-yogurt values vary by brand. Values are rounded and checked using a fibre-adjusted Atwater calculation. These are estimates, not laboratory measurements.",
   "nutritionStatus": "ingredient-level estimate; not laboratory-tested",
   "editorialStatus": "draft-requires-kitchen-testing",
   "testingStatus": "not-kitchen-tested",
@@ -134,7 +134,7 @@
       "carbohydrateG": 21.6,
       "fiberG": 3.2,
       "fatG": 0.7,
-      "basis": "Approximate USDA FoodData Central generic whole-wheat flour values scaled to 45 g."
+      "basis": "Approximate USDA FoodData Central generic whole-wheat flour values scaled to 30 g per serving."
     },
     {
       "ingredient": "Roasted chana sattu, 20 g per serving",
@@ -152,16 +152,16 @@
       "carbohydrateG": 1.9,
       "fiberG": 1.5,
       "fatG": 5.8,
-      "basis": "Approximate USDA FoodData Central firm-tofu entry scaled to 100 g; calcium-set and other brands vary."
+      "basis": "Approximate USDA FoodData Central firm-tofu entry scaled to 66.7 g per serving; calcium-set and other brands vary."
     },
     {
       "ingredient": "Plain unsweetened soy yogurt, 25 g per serving",
-      "caloriesKcal": 25.3,
-      "proteinG": 2,
-      "carbohydrateG": 1.7,
-      "fiberG": 0.4,
-      "fatG": 1.3,
-      "basis": "Generic unsweetened soy-yogurt estimate; replace with the product label because formulations vary."
+      "caloriesKcal": 12.7,
+      "proteinG": 1,
+      "carbohydrateG": 0.8,
+      "fiberG": 0.2,
+      "fatG": 0.7,
+      "basis": "Generic unsweetened soy-yogurt estimate reconciled to the actual 150 g batch quantity divided across six servings; use the product label because formulations vary."
     },
     {
       "ingredient": "Cucumber, 33.3 g per serving",
@@ -170,7 +170,7 @@
       "carbohydrateG": 1.2,
       "fiberG": 0.2,
       "fatG": 0.1,
-      "basis": "Approximate USDA FoodData Central raw cucumber values scaled to 50 g."
+      "basis": "Approximate USDA FoodData Central raw cucumber values scaled to 33.3 g per serving."
     },
     {
       "ingredient": "Mustard and canola oils, 1.7 ml combined per serving",
@@ -179,7 +179,7 @@
       "carbohydrateG": 0,
       "fiberG": 0,
       "fatG": 1.5,
-      "basis": "Measured total oil allocation across the batch; actual retained oil can vary."
+      "basis": "Measured 10 ml combined mustard and canola oil across the six-serving batch; actual retained oil can vary."
     },
     {
       "ingredient": "Onion, 10 g per serving",
@@ -188,7 +188,7 @@
       "carbohydrateG": 0.9,
       "fiberG": 0.2,
       "fatG": 0,
-      "basis": "Approximate USDA FoodData Central raw onion values scaled to 15 g."
+      "basis": "Approximate USDA FoodData Central raw onion values scaled to 10 g per serving."
     },
     {
       "ingredient": "Ginger, chilli, coriander, lemon and spices",
