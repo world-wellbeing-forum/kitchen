@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2027-01-01",
+  "updatedOn": "2027-01-02",
   "policy": "Every prior external image reference is retained here for audit. Only unique exact images with complete creator, source and licence metadata remain active on the site. filePath null means the image has not been mirrored locally.",
   "summary": {
     "recipeCount": 306,
@@ -13,20 +13,20 @@
     "metadataIncompleteRecords": 4,
     "recipesWithNoImageReferenceBeforeCleanup": 70,
     "pendingRecipesAfterCleanup": 148,
-    "generatedThisRun": 0,
+    "generatedThisRun": 10,
     "sourcedAndIndividuallyVerifiedThisRun": 0,
-    "validatedThisRun": 0,
+    "validatedThisRun": 4,
     "localFilesAddedThisRun": 0,
-    "note": "Run 20 (1 Jan 2027): re-read the live main-branch manifest and confirmed recipe 306 (Agra-Mathura Arbi Rasa with Tofu) has been added since the prior 305-recipe audit. Its image is pending and no new image binaries were generated, sourced, uploaded or validated in this run. Existing four AI candidates for recipes 003, 004, 008 and 009 remain uncommitted and inactive. Counts are repository-recorded; no fresh full binary audit was performed.",
-    "lastRunDate": "2027-01-01",
+    "note": "Run 21 (2 Jan 2027): generated 10 original food-image outputs. Four dish-specific candidates for recipes 003, 004, 008 and 009 were selected, converted to WebP, decoded and SHA-256 validated locally. Six outputs were held because they were mismatched or redundant. Candidate binaries are not yet committed to GitHub; recipe image paths remain inactive. Recipe count remains 306; repository-recorded pending recipe count remains 148.",
+    "lastRunDate": "2027-01-02",
     "exactLocalFilesAddedThisRun": 0,
     "similarLocalFilesAddedThisRun": 0,
     "acceptedGeneratedAwaitingUpload": 14,
     "heldOrRejectedGeneratedCandidates": 14,
     "uploadedGeneratedThisRun": 0,
-    "generatedCandidatesLocallyValidatedThisRun": 0,
-    "newDishSpecificCandidatesSelectedThisRun": 0,
-    "redundantOrAlreadyCoveredOutputsHeldThisRun": 0,
+    "generatedCandidatesLocallyValidatedThisRun": 4,
+    "newDishSpecificCandidatesSelectedThisRun": 4,
+    "redundantOrAlreadyCoveredOutputsHeldThisRun": 6,
     "liveImageFilesValidatedThisRun": 0
   },
   "records": [
@@ -3817,7 +3817,7 @@
       "licenseUrl": null,
       "sourceTitle": "Aloo Methi with Tofu and Roasted Chana — AI-generated illustration",
       "match": "exact-dish-illustrative",
-      "status": "ai-generated-webp-candidate-awaiting-github-upload",
+      "status": "superseded-by-2027-01-02-candidate",
       "activeOnSite": false,
       "sourceType": "ai-generated",
       "generatedOn": "2026-12-31",
@@ -3829,7 +3829,8 @@
         "width": 639,
         "height": 426
       },
-      "note": "Depicts dry aloo methi with potato, fenugreek, tofu-like crumbles and roasted chana. AI-generated illustration, not a photograph of an actual cooked batch."
+      "note": "Depicts dry aloo methi with potato, fenugreek, tofu-like crumbles and roasted chana. AI-generated illustration, not a photograph of an actual cooked batch.",
+      "supersededOn": "2027-01-02"
     },
     {
       "recipeId": 4,
@@ -3840,7 +3841,7 @@
       "licenseUrl": null,
       "sourceTitle": "Gobhi Matar — AI-generated illustration",
       "match": "exact-dish-illustrative",
-      "status": "ai-generated-webp-candidate-awaiting-github-upload",
+      "status": "superseded-by-2027-01-02-candidate",
       "activeOnSite": false,
       "sourceType": "ai-generated",
       "generatedOn": "2026-12-31",
@@ -3852,7 +3853,8 @@
         "width": 639,
         "height": 426
       },
-      "note": "Depicts cauliflower florets and green peas in tomato-onion masala. AI-generated illustration, not a photograph of an actual cooked batch."
+      "note": "Depicts cauliflower florets and green peas in tomato-onion masala. AI-generated illustration, not a photograph of an actual cooked batch.",
+      "supersededOn": "2027-01-02"
     },
     {
       "recipeId": 8,
@@ -3863,7 +3865,7 @@
       "licenseUrl": null,
       "sourceTitle": "Aloo Chana Rasedar — AI-generated illustration",
       "match": "exact-dish-illustrative",
-      "status": "ai-generated-webp-candidate-awaiting-github-upload",
+      "status": "superseded-by-2027-01-02-candidate",
       "activeOnSite": false,
       "sourceType": "ai-generated",
       "generatedOn": "2026-12-31",
@@ -3875,7 +3877,8 @@
         "width": 639,
         "height": 426
       },
-      "note": "Depicts kala chana and potato chunks in tomato-spiced rasedar gravy. AI-generated illustration, not a photograph of an actual cooked batch."
+      "note": "Depicts kala chana and potato chunks in tomato-spiced rasedar gravy. AI-generated illustration, not a photograph of an actual cooked batch.",
+      "supersededOn": "2027-01-02"
     },
     {
       "recipeId": 9,
@@ -3886,7 +3889,7 @@
       "licenseUrl": null,
       "sourceTitle": "Bharwa Parwal Tofu — AI-generated illustration",
       "match": "exact-dish-illustrative",
-      "status": "ai-generated-webp-candidate-awaiting-github-upload",
+      "status": "superseded-by-2027-01-02-candidate",
       "activeOnSite": false,
       "sourceType": "ai-generated",
       "generatedOn": "2026-12-31",
@@ -3898,7 +3901,8 @@
         "width": 639,
         "height": 426
       },
-      "note": "Depicts intact pointed gourds slit and stuffed with tofu-spice filling, gently cooked and garnished. AI-generated illustration, not a photograph of an actual cooked batch."
+      "note": "Depicts intact pointed gourds slit and stuffed with tofu-spice filling, gently cooked and garnished. AI-generated illustration, not a photograph of an actual cooked batch.",
+      "supersededOn": "2027-01-02"
     },
     {
       "recipeId": 306,
@@ -3913,6 +3917,98 @@
       "activeOnSite": false,
       "sourceType": null,
       "note": "Recipe 306 was added to the manifest on 2027-01-01. No dish-specific image candidate was generated or sourced in this run."
+    },
+    {
+      "recipeId": 3,
+      "filePath": null,
+      "creator": "OpenAI image generation",
+      "sourceUrl": null,
+      "licenseName": "AI-generated illustration (not a third-party licensed photograph)",
+      "licenseUrl": null,
+      "sourceTitle": "Dry aloo methi with golden potato cubes, fenugreek leaves, tofu crumbles and roasted chana. — AI-generated illustration",
+      "match": "exact-dish-illustrative",
+      "status": "ai-generated-webp-candidate-awaiting-github-upload",
+      "activeOnSite": false,
+      "sourceType": "ai-generated",
+      "generatedOn": "2027-01-02",
+      "generationId": "8c4bed46-4352-4103-b7a2-2db462d35e1a",
+      "localCandidate": {
+        "fileName": "003.webp",
+        "sha256": "eadeb65f71326dce1fae1ac1eeba9e15bf2f910e6842d429c4c08b341716204f",
+        "bytes": 372362,
+        "width": 1536,
+        "height": 1024
+      },
+      "note": "Dry aloo methi with golden potato cubes, fenugreek leaves, tofu crumbles and roasted chana. This is an AI-generated illustration, not a photograph of an actual cooked batch."
+    },
+    {
+      "recipeId": 4,
+      "filePath": null,
+      "creator": "OpenAI image generation",
+      "sourceUrl": null,
+      "licenseName": "AI-generated illustration (not a third-party licensed photograph)",
+      "licenseUrl": null,
+      "sourceTitle": "Cauliflower florets and green peas in a tomato-spice masala with coriander. — AI-generated illustration",
+      "match": "exact-dish-illustrative",
+      "status": "ai-generated-webp-candidate-awaiting-github-upload",
+      "activeOnSite": false,
+      "sourceType": "ai-generated",
+      "generatedOn": "2027-01-02",
+      "generationId": "506381dd-27cc-4df0-beed-56e6768c9e29",
+      "localCandidate": {
+        "fileName": "004.webp",
+        "sha256": "9e67106751991e9519b78e10a0cefd097503f088e70d2c71e2d791a902173c02",
+        "bytes": 375538,
+        "width": 1536,
+        "height": 1024
+      },
+      "note": "Cauliflower florets and green peas in a tomato-spice masala with coriander. This is an AI-generated illustration, not a photograph of an actual cooked batch."
+    },
+    {
+      "recipeId": 8,
+      "filePath": null,
+      "creator": "OpenAI image generation",
+      "sourceUrl": null,
+      "licenseName": "AI-generated illustration (not a third-party licensed photograph)",
+      "licenseUrl": null,
+      "sourceTitle": "Whole kala chana and potato chunks in tomato-ginger rasedar gravy. — AI-generated illustration",
+      "match": "exact-dish-illustrative",
+      "status": "ai-generated-webp-candidate-awaiting-github-upload",
+      "activeOnSite": false,
+      "sourceType": "ai-generated",
+      "generatedOn": "2027-01-02",
+      "generationId": "167145c8-d578-40f8-bc42-a87c26248def",
+      "localCandidate": {
+        "fileName": "008.webp",
+        "sha256": "f279fb6b28c2b6dcccd8d6544d49e2a393eedf8a5149bb1d171c84ac7e999b8a",
+        "bytes": 283926,
+        "width": 1536,
+        "height": 1024
+      },
+      "note": "Whole kala chana and potato chunks in tomato-ginger rasedar gravy. This is an AI-generated illustration, not a photograph of an actual cooked batch."
+    },
+    {
+      "recipeId": 9,
+      "filePath": null,
+      "creator": "OpenAI image generation",
+      "sourceUrl": null,
+      "licenseName": "AI-generated illustration (not a third-party licensed photograph)",
+      "licenseUrl": null,
+      "sourceTitle": "Whole pointed gourds slit lengthwise and stuffed with tofu-spice filling, gently cooked. — AI-generated illustration",
+      "match": "exact-dish-illustrative",
+      "status": "ai-generated-webp-candidate-awaiting-github-upload",
+      "activeOnSite": false,
+      "sourceType": "ai-generated",
+      "generatedOn": "2027-01-02",
+      "generationId": "1a90a017-66ee-48f8-b10c-9f848c7c1880",
+      "localCandidate": {
+        "fileName": "009.webp",
+        "sha256": "f7c078ce65b27b304b8165d0d8c132bf843816ce9ca13765cedae0e97f81cf92",
+        "bytes": 361416,
+        "width": 1536,
+        "height": 1024
+      },
+      "note": "Whole pointed gourds slit lengthwise and stuffed with tofu-spice filling, gently cooked. This is an AI-generated illustration, not a photograph of an actual cooked batch."
     }
   ]
 }
